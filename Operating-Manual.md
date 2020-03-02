@@ -58,9 +58,9 @@ Based on the current active-devel firmware
 |Power + BAND+  |      | -           |Powerdown without saving config ||
 |Power + BAND-  |LCD Auto Blank != OFF    | -           |Toggles "Blank LCD" permanently ||
 |Power + BAND-  | Bootloader DF8OE, mcHF is off  | -           | Update firmware from USB pendrive | See [this page](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)|
-|BAND-         |      | Next Lower Band| - ||
-|BAND+         |      | Next Higher Band| - ||
-|M1            |      |Select Encoder 1 Value| - |   |
+|BAND-         |      | Next Lower Band| Jump down in frequency to the width of the panorama ||
+|BAND+         |      | Next Higher Band| Jump up in frequency to the width of the panorama ||
+|M1            |      |Select Encoder 1 Value| In developing ||
 |M2            | No Menu      |Select Encoder 2 Value| long press: toggle between Noise Blanker & AGC mode ||
 |M2            | Menu Mode      |Select Encoder 2 Value (no change via Encoder 2 possible)| long press: toggle between Noise Blanker & AGC mode |  |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | See below for explaination of line in channel labels |
@@ -163,6 +163,7 @@ A long press toggles to the alternative mode for the currently selected mode (Mo
 | TX | Off | Steady
 | Low Battery Voltage (only if shutdown enabled) | Blinking | *
 | RX with CW Decoder on| * | On when CW carrier
+| TX| * | Frequent flashing when SWR protection trips
 
 '*' == not related to other led's state, can be any state (On,Off,Blinking)
 
