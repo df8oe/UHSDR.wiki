@@ -75,7 +75,7 @@ Based on the current active-devel firmware
 |Power + BAND-  | Bootloader DF8OE, mcHF is off  | -           | Update firmware from USB pendrive | See [this page](https://github.com/df8oe/mchf-github/wiki/Firmware-Upgrades)|
 |BAND-         |      | Next Lower Band| Jump down in frequency to the width of the panorama ||
 |BAND+         |      | Next Higher Band| Jump up in frequency to the width of the panorama ||
-|M1            |      |Select Encoder 1 Value| CW Mems Work ||
+|M1            |      |Select Encoder 1 Value| CW/RTTY Macros Work ||
 |M2            | No Menu      |Select Encoder 2 Value| long press: toggle between Noise Blanker & AGC mode ||
 |M2            | Menu Mode      |Select Encoder 2 Value (no change via Encoder 2 possible)| long press: toggle between Noise Blanker & AGC mode |  |
 |M3            | No Menu        |Encoder 3 Value | Switch Line In Channel | See below for explanation of line in channel labels |
