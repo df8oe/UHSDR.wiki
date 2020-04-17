@@ -64,6 +64,8 @@ You can get a preview how it looks if mcHF selects new bands provided by future 
 
 With this feature, you can choose/enable/disable particular DSP option by pressing virtual button. For enable/disable mode(s) long press on its button. When the option is disabled it is omited in ring when pressing DSP mode button(G2). The "yellowish" button means warning of possible overall slowdown caused by intensive core load.
 
+Note: Some of the touch functionalities are different for the 3.5" version (480x320 display resolution). The proper documentation is on our TODO list, in the meantime please look at [the short info here](https://www.amateurfunk-sulingen.de/forum/index.php?board=19;action=display;threadid=1072).
+
 ### Key Press Map
 Based on the current active-devel firmware
 
