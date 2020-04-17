@@ -4,22 +4,6 @@ If you have not yet listed hardware using the firmware, feel free to add it to t
 
 Please visit the hardware designers' websites (if available) or get otherwise in touch with them to get informed about conditions of use for their hardware designs and design documents!
 
-## TRX SDR Eagle
-Designed by: Artur, SP3OSJ<br/>
-Design goal: very  small TRX SDR, compact and very low power consumption.<br/>
-General data: MCU: STM32F4xx,  RX sens.: -132dBm/300Hz TX out. power max: 20W -> all bands 3,5-28MHz<br/>
-Mechanical design: 2 PCBs in stack<br/>
-More information: http://www.sp3osj.pl<br/>
-Schematics: Published, see thread linked above<br/>
-PCB: yes, please contact: SP3OSJ<br/>
-Case: yes,<br/>
-Kits: no,<br/>
-Complete devices: No.<br/>
-[TRX movie](https://youtu.be/WpJv5xuZG04)<br/>
-
-and size<br/>
-![size](http://sp3osj.kooikerhondje.com.pl/eagle/eagle2.jpg)<br/>
-
 ## mcHF QRP Transceiver
 Designed by: Chris, M0NKA<br/>
 Design goal: A mega cheap High Frequency (mcHF) standalone QRP SDR Transceiver<br/>
@@ -61,6 +45,22 @@ Kits: UI kits: available see [Order page](https://www.amateurfunk-sulingen.de/ov
 Complete devices: Will be available<br/>
 
 OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
+
+## TRX SDR Eagle
+Designed by: Artur, SP3OSJ<br/>
+Design goal: very  small TRX SDR, compact and very low power consumption.<br/>
+General data: MCU: STM32F4xx,  RX sens.: -132dBm/300Hz TX out. power max: 20W -> all bands 3,5-28MHz<br/>
+Mechanical design: 2 PCBs in stack<br/>
+More information: http://www.sp3osj.pl<br/>
+Schematics: Published, see thread linked above<br/>
+PCB: yes, please contact: SP3OSJ<br/>
+Case: yes,<br/>
+Kits: no,<br/>
+Complete devices: No.<br/>
+[TRX movie](https://youtu.be/WpJv5xuZG04)<br/>
+
+and size<br/>
+![size](http://sp3osj.kooikerhondje.com.pl/eagle/eagle2.jpg)<br/>
 
 ## mcHF Autotuner add-on board [by Alexey UT0UM](https://mchf.at)
 - This internal automatic antenna tuner is designed specifically for mcHF SDR radio.
