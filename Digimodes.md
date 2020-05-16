@@ -25,9 +25,14 @@ Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most
  |----------------|--------|
  | `F1`           | Switch to TX |
  | `F2`           | Switch to RX |
- | `F5`           | Append text in Macro 1 to transmit buffer. |
- | `F6`           | Append text in Macro 2 to transmit buffer. |
- | `F7`           | Append text in Macro 3 to transmit buffer. |
+ | `F5`           | Append text in Macro 1 to transmit buffer |
+ | `F6`           | Append text in Macro 2 to transmit buffer |
+ | `F7`           | Append text in Macro 3 to transmit buffer |
+ | `F8`           | Toggle macro keyer mode on/off |
+ | `F5` + Left Shift           | Start Recording Macro 1 |
+ | `F6` + Left Shift           | Start Recording Macro 2 |
+ | `F7` + Left Shift           | Start Recording Macro 3 |
+ | `F8` + Left Shift           | Toggle between unbuffered and buffered transmit |
  | `ESC`          | Clear transmit buffer |
  | `Backspace`    | Clear text line on screen |
  | Printable character  | Put character in transmit buffer. Not all characters can be transmitted |
