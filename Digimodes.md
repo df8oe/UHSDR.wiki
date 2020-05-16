@@ -21,7 +21,21 @@ To TX in PSK, RTTY and CW the next methods are available.
 #### Using USB Keyboard Input
 Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most but not all USB keyboards work](https://github.com/df8oe/UHSDR/wiki/Compatible-USB-keyboards). Keyboard layout is QWERTY, no matter what the keyboard says. The recommended way to connect a keyboard is when TRX is OFF. Sometimes working keyboards are not identified when plugged in "hot"!
 
- * Select desired mode
+|USB Keyboard Key|Function|
+ |----------------|--------|
+ | `F1`           | Switch to TX |
+ | `F2`           | Switch to RX |
+ | `F5`           | Append text in Macro 1 to transmit buffer. |
+ | `F6`           | Append text in Macro 2 to transmit buffer. |
+ | `F7`           | Append text in Macro 3 to transmit buffer. |
+ | `ESC`          | Clear transmit buffer |
+ | `Backspace`    | Clear text line on screen |
+ | Printable character  | Put character in transmit buffer. Not all characters can be transmitted |
+ | `Enter`        | Add new line / linebreak |
+ | Other special keys     | No function |
+
+###### How to use the keyboard
+ * Select desired digital mode (PSK, RTTY or CW)
  * Hit F1 on keyboard to start TX (or press PTT).
  * In CW pressing F1 not necessary. 
  * Enter text, the text is immediately sent out, as long it has transmitted, it appears on the screen. (Read future plans below)
@@ -31,8 +45,7 @@ Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most
  * The buffer populated by macro F1-F3 or from the keyboard can be cleaned by pressing ESC on the keyboard
  * Text line on the screen can be cleared by pressing "Backspace" on the keyboard   
  
-
-Implemented modes:
+# Implemented modes:
 
 ## FreeDV (Rx & Tx)
 ### How to operate
@@ -56,7 +69,9 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 * adjust frequency until mark and space frequencies are accurately aligned with the vertical markers
 * if vertical markers are invisible, change their colour in Display Menu --> TX Carrier Colour
 * enjoy RTTY being decoded and displayed as running text
- 
+
+For transmitting, connect a USB keyboard, see above. Optionally you may use the macro buffers (USB Keyboard or CW input), see below for instructions.  
+
 **Ham RTTY:**
 * RTTY LSB mode = RT-L
 * shift 170 Hz
@@ -159,15 +174,33 @@ _**PSK demodulation**_ works as follows:
 - you should now see the PSK transmission text decoded in the text line
 
 _**PSK transmission**_ works as follows:
-Connect USB keyboard switch to digital mode PSK and type text. Use F1 and F2 to switch tx/rx. Or long press M1, while in CW mode record macro as described below, switch back to PSK mode and use TXRX to transmit. Long press TXRX switches from/to buffered/unbuffered mode. In buffered mode it returns to rx after finishing the message unless you keep typing. In unbuffered switch to rx manually.
+For transmitting, connect a USB keyboard, see instructions above. Optionally you may use the macro buffers (USB Keyboard or CW input), see below for instructions.  
+
+Or long press M1, while in CW mode record macro as described below, switch back to PSK mode and use TXRX to transmit. Long press TXRX switches from/to buffered/unbuffered mode. In buffered mode it returns to rx after finishing the message unless you keep typing. In unbuffered switch to rx manually.
 
 
-## Keyer functionality
+## Macro Keyer functionality
+Macros are "prerecorded" text blocks which can be transmitted automatically in CW, RTTY and PSK modes. Macros are stored permanently when turning off the device.
+
 ### How to operate
-After M1 long press function of buttons F1-F5 is changed. Use another M1 long press to return back to default functions. F1-F3 become buttons to record and play back a macro (just a text at this point). Long press on e.g. F1 enters recording mode - use iambic keyer or keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. F5 can be used to switch RX/TX.
+
+| UHSDR TRX button | Function |
+|------------------|----------|
+| M1 Long Press | (De)-Active Macro Keyer Mode |
+| F1 Long Press | Start recording Macro 1. [REC] shown in F1 button compartment |
+| F2 Long Press | Start recording Macro 2. [REC] shown in F2 button compartment |
+| F3 Long Press | Start recording Macro 3. [REC] shown in F3 button compartment |
+| F1 Short Press | Play Macro 1 / Stop recording Macro 1 if recording|
+| F2 Short Press | Play Macro 2 / Stop recording Macro 2 if recording|
+| F3 Short Press | Play Macro 3 / Stop recording Macro 3 if recording|
+| F5 Short Press | Switch between unbuffered [TX U] and buffered mode [TX B]. In  buffered mode, transmit stops once buffer has been transmitted. TRX returns to RX|
+| PTT / paddle   | Stop transmission of buffer.
+
+After M1 long press, the macro keyer mode is entered (or left if active). The function of buttons F1-F5 is changed in macro keyer mode. 
+The F1-F3 buttons become buttons to record and play back a macro (aka text to send). Long press on e.g. F1 enters recording mode - use iambic keyer or keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. 
 F4 are currently reserved for future use.
+
 F1-F3 macros also can be played back by pressing F5-F7 on the USB keyboard. 
-Macro can be played back in Cw, RTTY and PSK modes.
 
 ### Future improvements
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
