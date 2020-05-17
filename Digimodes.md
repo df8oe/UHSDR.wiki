@@ -206,6 +206,8 @@ After M1 long press, the macro keyer mode is entered (or left if active). The fu
 The F1-F3 buttons become buttons to record and play back a macro (aka text to send). Long press on e.g. F1 enters recording mode - now use the iambic/ultimate keyer paddles  or the USB keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. 
 F4 are currently reserved for future use.
 
+The first characters of the macro text are used to generate a label shown above the respective macro button on the TRX UI. Non-printable characters like `Enter` are shown as '_'. If nothing is stored in the macro, the label 'empty' is shown.
+
 F1-F3 macros also can be played back by pressing `F5`-`F7` on the USB keyboard. 
 
 ### Future improvements
