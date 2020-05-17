@@ -29,9 +29,9 @@ Simple TX via USB Keyboard now possible in all digi modes (except FreeDV), [most
  | `F6`           | Append text in Macro 2 to transmit buffer |
  | `F7`           | Append text in Macro 3 to transmit buffer |
  | `F8`           | Toggle macro keyer mode on/off |
- | `F5` + Left Shift           | Start Recording Macro 1 |
- | `F6` + Left Shift           | Start Recording Macro 2 |
- | `F7` + Left Shift           | Start Recording Macro 3 |
+ | `F5` + Left Shift           | Start recording Macro 1 |
+ | `F6` + Left Shift           | Start recording Macro 2 |
+ | `F7` + Left Shift           | Start recording Macro 3 |
  | `F8` + Left Shift           | Toggle between unbuffered and buffered transmit |
  | `ESC`          | Clear transmit buffer |
  | `Backspace`    | Clear text line on screen |
@@ -75,7 +75,7 @@ http://freedv.org/tiki-index.php?page=FreeDV+Specification
 * if vertical markers are invisible, change their colour in Display Menu --> TX Carrier Colour
 * enjoy RTTY being decoded and displayed as running text
 
-For transmitting, connect a USB keyboard, see above. Optionally you may use the macro buffers (USB Keyboard or CW input), see below for instructions.  
+For transmitting, connect a USB keyboard, see above for details. Optionally you may use the macro buffers (USB Keyboard or CW input), see below for instructions.  
 
 **Ham RTTY:**
 * RTTY LSB mode = RT-L
@@ -185,27 +185,28 @@ Or long press M1, while in CW mode record macro as described below, switch back 
 
 
 ## Macro Keyer functionality
-Macros are "prerecorded" text blocks which can be transmitted automatically in CW, RTTY and PSK modes. Macros are stored permanently when turning off the device.
+Macros are "prerecorded" text blocks which can be transmitted automatically in CW, RTTY and PSK modes. Macros are stored permanently when turning off the device. The macro keyer input can be from an USB keyboard or from CW paddles using any of the automatic keyer modes in the UHSDR. Input from straight CW key is not supported.
 
 ### How to operate
 
-| UHSDR TRX button | Function |
-|------------------|----------|
-| M1 Long Press | (De)-Active Macro Keyer Mode |
-| F1 Long Press | Start recording Macro 1. [REC] shown in F1 button compartment |
-| F2 Long Press | Start recording Macro 2. [REC] shown in F2 button compartment |
-| F3 Long Press | Start recording Macro 3. [REC] shown in F3 button compartment |
-| F1 Short Press | Play Macro 1 / Stop recording Macro 1 if recording|
-| F2 Short Press | Play Macro 2 / Stop recording Macro 2 if recording|
-| F3 Short Press | Play Macro 3 / Stop recording Macro 3 if recording|
-| F5 Short Press | Switch between unbuffered [TX U] and buffered mode [TX B]. In  buffered mode, transmit stops once buffer has been transmitted. TRX returns to RX|
-| PTT / paddle   | Stop transmission of buffer.
+| UHSDR TRX UI Button | Equivalent USB Keyboard Key | Function |
+|-----------------|------------------------------|----------|
+| M1 Long Press | `F8` | (De)-Activate Macro Keyer mode |
+| F1 Long Press | `F5` + Left Shift | Start recording Macro 1. [REC] shown in F1 button compartment |
+| F2 Long Press | `F6` + Left Shift | Start recording Macro 2. [REC] shown in F2 button compartment |
+| F3 Long Press | `F7` + Left Shift | Start recording Macro 3. [REC] shown in F3 button compartment |
+| F1 Short Press | `F5`  | Play Macro 1 / Stop recording Macro 1 if recording|
+| F2 Short Press | `F6` | Play Macro 2 / Stop recording Macro 2 if recording|
+| F3 Short Press | `F7` | Play Macro 3 / Stop recording Macro 3 if recording|
+| F5 Short Press | `F8` + Left Shift | Switch between unbuffered [TX U] and buffer mode [TX B]. In  buffer mode, transmit stops once buffer has been transmitted. TRX returns to RX|
+| PTT / paddle   | `F2` | Stop transmission of buffer|
+
 
 After M1 long press, the macro keyer mode is entered (or left if active). The function of buttons F1-F5 is changed in macro keyer mode. 
-The F1-F3 buttons become buttons to record and play back a macro (aka text to send). Long press on e.g. F1 enters recording mode - use iambic keyer or keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. 
+The F1-F3 buttons become buttons to record and play back a macro (aka text to send). Long press on e.g. F1 enters recording mode - now use the iambic/ultimate keyer paddles  or the USB keyboard to enter the macro. Short press on F1 while in recording saves the macro. Short press F1 will automatically send the saved macro. Touching any paddle or pressing Esc on the USB keyboard will stop sending. Label of the button changes to the first word of the macro. 
 F4 are currently reserved for future use.
 
-F1-F3 macros also can be played back by pressing F5-F7 on the USB keyboard. 
+F1-F3 macros also can be played back by pressing `F5`-`F7` on the USB keyboard. 
 
 ### Future improvements
 - radio stays in TX mode while sending the macro, it should return to RX between the symbols
