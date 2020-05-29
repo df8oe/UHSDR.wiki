@@ -62,7 +62,7 @@ Complete devices: No.<br/>
 and size<br/>
 ![size](http://sp3osj.kooikerhondje.com.pl/eagle/eagle2.jpg)<br/>
 
-## mcHF Autotuner add-on board [by Alexey UT0UM](https://mchf.at)
+## mcHF Autotuner add-on board [by Alexey UT0UM](https://www.mchf.at)
 - This internal automatic antenna tuner is designed specifically for mcHF SDR radio.
 - low profile and fits well in Chinese case for mcHF SDR radio.
 - Due to use of latching relays, the autotuner consumes energy only at the time of tuning. Power consumption of is about 35 mA for 5V. After completing the tuning process, the autotuner turns off.
