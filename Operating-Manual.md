@@ -45,6 +45,7 @@ Shows the name of the currently selected RX (!) audio filter. Top line is the up
 |Left side Waterfall/Scope bar| Toggle Waterfall/Scope/Dual| Toggle normal/big size mode visual for spectrum (i.e. (no) title bar) |RX,TX |Works also in big size mode with no bar shown|
 |Lower part Waterfall/Scope| Tune to the tapped frequency| |RX|Not if tuning frequency is locked, in AM and SAM 5khz grid is used|
 |Signal Meter|Show next measurement| |RX,TX| AUD, SWR, ALC|
+|Frequency display (most significant digits)| Band selection keypad| |RX||
 |Frequency display (three least significant digits)| Frequency set to KHz Boundary| |RX||
 |MODE Button Label| Toggle Menu Mode | |RX|Short Press Button F1|
 |Audio Signal Box| Next audio source| |RX,TX| See Encoder 3 & M3|
