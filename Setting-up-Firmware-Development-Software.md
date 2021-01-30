@@ -137,7 +137,7 @@ Do not forget to install the packs for the STM32F4 processor (or STM32F7 if you 
 If you upgrade your Eclipse installation during upgrade you will get a box which points to a new/different workspace folder. It is mandatory to choose a new workspace like it is proposed! Later you have to import UHSDR project again and all will work fine. If you use workspace which was created by a former Eclipse version you will run into trouble.
 
 
-#### EmBitz IDE (in search of a maintainer, builds may not work)
+#### EmBitz IDE (in search of a maintainer, builds will not work)
 
 See the instructions in the mchf-embitz [project folder of the repository](../blob/active-devel/mchf-embitz/Readme.md)
 
