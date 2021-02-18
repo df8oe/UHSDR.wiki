@@ -17,7 +17,7 @@ If you want to start building your ham SDR, the mcHF is a mature design with (pa
 The [OVI40 SDR](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/#start) has been designed by the OV I40 development team. Discussion forum [here](https://www.amateurfunk-sulingen.de/forum/), ordering [here](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page#start), wiki [here](https://www.amateurfunk-sulingen.de/wiki/).
  
 ## The mcHF
-There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [yahoo group](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/info) where most of the development discussion occurs.  The [files](https://uk.groups.yahoo.com/neo/groups/M0NKA-mcHF/files) section of the yahoo group contains a wealth of community supplied documentation and modifications.
+There are currently several good sources of information on the mcHF.  The first is of course Chris's [webpage](http://www.m0nka.co.uk).  There is also a [groups.io group](https://groups.io/g/mcHF/topics) where most of the development discussion occurs.  The [files](https://groups.io/g/mcHF/files) section of this group contains a wealth of community supplied documentation and modifications.
 
 Building your own mcHF is a lot of fun (and stress) and can be done by any motiviated ham. Yes, it is mostly SMD, but soldering SMD is no more complicated than soldering wires, tools for SMD soldering are not expensive (a good soldering iron is enough). Yes it is about 400 items and 1 of these has 100 pins, but if you buy a prepopulated kit from  Chris M0NKA, this goes down to a few dozen rather simple items to solder.
 
