@@ -45,7 +45,7 @@ Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSF
 
 2. Necessary external parts:
 
-Of course you will need a microfone with PTT and possibly also an external speaker.
+Of course you will need a microfone with PTT and optional also an external speaker.
 
 Mike/PTT/Speaker: --> Loudspeaker Handheld Microfone (e.g. BAOFENG Emote)
 
@@ -54,7 +54,7 @@ The audio jack on most microfones will not fit to the mcHF, so you'll have to bu
 You'll also need a power adaptor DC 12 V, up to 4 A. It should be a "low noise" type:
 --> Power adaptor 12 V DC, 4 A, low noise
 
-If this power adaptor has another DC jack than neede for the mcHF:
+If this power adaptor has another DC jack than needed for the mcHF:
 --> DC power jack, angled, 5,5 mm x 2,1 mm (for soldering)
 
 3. External parts for testing and tuning of the mcHF:
@@ -64,11 +64,11 @@ After completing the assembly you'll have to test and adjust the transceiver: --
 A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other.
 --> Set of 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes
 
+4. Special parts (not necessary):
 
+After completing the mcHF, it would be possible later to install an internal ATU (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later and the encoder has a flat axis, you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
-
-
-## Testing
+##Testing
 
 ### Running Just The UI Board
 It is possible to install bootloader and firmware with just the UI board finished. Please note, these instructions do not apply to the mcHF 0.7 hardware (they apply to all hardware featuring the original 30pin connector between UI and RF board). The mcHF uses 3 PCB and has different connectors. 
