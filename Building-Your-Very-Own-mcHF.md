@@ -77,6 +77,7 @@ Here my advice:
 - [Chris Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
 - From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. There is only one more interesting document "transformers_winding.pdf". You will find this important document in the 0.5 release file.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
+- Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
 - to be continued ...
 
 
