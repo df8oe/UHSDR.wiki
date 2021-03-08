@@ -14,7 +14,16 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly
 
-TBW
+This section describes the assembly of the mcHF kit bought from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit ist the actual version 0.6.3 with green boards.
+
+### What you get and what you'll need
+The mcHF 0.6.3 kit comes well packed and contains:
+- Black metal encosure with loudspeaker, screws, distance holders, 4 knobs, metal shield plate ...
+- Two main boards (UI and RF) with soldered SMD parts
+- The tested LCD (HY28B)
+- 16 small plastic bags with parts for the RF board
+- 8 small plastic bags with parts for the UI board
+
 
 ## Testing
 
