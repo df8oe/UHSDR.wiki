@@ -57,7 +57,12 @@ You'll also need a power adaptor DC 12 V, up to 4 A. It should be a "low noise" 
 If this power adaptor has another DC jack than neede for the mcHF:
 --> DC power jack, angled, 5,5 mm x 2,1 mm (for soldering)
 
-3. External parts for testing the mcHF:
+3. External parts for testing and tuning of the mcHF:
+
+After completing the assembly you'll have to test and adjust the transceiver: --> Dummy Load 25 W, 50 Ohm
+
+A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other.
+--> Set of 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes
 
 
 
