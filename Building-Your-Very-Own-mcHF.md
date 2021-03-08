@@ -12,11 +12,11 @@ The mcHF is composed of two main boards, the RF board and the UI board.  Both ar
 
 The original bill of materials (BOM) references parts from the electronics supplier [Farnell](http://www.farnell.com/), primarily supplying to the European part of the world.  Builders in the US can use Farnell part numbers with the electronics supplier [Newark](http://www.newark.com/).  Clint (KA7OEI) has also provided a BOM giving part numbers from [Mouser](http://www.mouser.com/), another major US electronics part supplier.
 
-## Soldering and Assembly
+## Soldering and Assembly ##
 
 This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit ist the actual version 0.6.3 with green boards.
 
-### What you get and what you'll need
+### What you get and what you'll need ###
 The mcHF 0.6.3 kit comes well packed and contains:
 - Black metal encosure with loudspeaker, speaker cable, screws, nuts, distance holders, 3 small and 1 larger knob, metal shield plate ...
 - Two main boards (UI and RF) with pre-soldered SMD parts
@@ -68,7 +68,7 @@ A lot of testing will be made without fixing the 2 boards in their enclosure. So
 
 After completing the mcHF, it would be possible later to install an internal ATU (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later and the encoder has a flat axis, you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
-##Testing
+## Testing
 
 ### Running Just The UI Board
 It is possible to install bootloader and firmware with just the UI board finished. Please note, these instructions do not apply to the mcHF 0.7 hardware (they apply to all hardware featuring the original 30pin connector between UI and RF board). The mcHF uses 3 PCB and has different connectors. 
