@@ -14,11 +14,11 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly ##
 
-This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit ist the actual version 0.6.3 with green boards.
+This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 with green boards.
 
 ### What you get and what you'll need ###
 The mcHF 0.6.3 kit comes well packed and contains:
-- Black metal encosure with loudspeaker, speaker cable, screws, nuts, distance holders, 3 small and 1 larger knob, metal shield plate ...
+- Black metal enclosure with loudspeaker, speaker cable, screws, nuts, distance holders, 3 small and 1 larger knob, metal shield plate ...
 - Two main boards (UI and RF) with pre-soldered SMD parts
 - The tested LCD (HY28B)
 - 16 small plastic bags with further parts for the RF board
@@ -34,6 +34,8 @@ If you want to use an electret microfone with your mcHF you'll have to solder th
 
 You should also add the missing temperature sensor U10 (RF board), used for measuring the temp of U8:
 --> IC MCP9801 SOIC-8 (e.g. Farnell 143-9486)
+
+The EEPROM U7 is a necessary part. On my UI board, U7 was already soldered. If it is not: --> EEPROM 24LC1025 SOIJ-8 1Mbit I2C (e.g. Farnell 133-1323)
 
 A good idea is to mount the LCD on a socket:
 --> 2 pcs. samtec CLT12001FD (e.g. Mouser 200-CLT12001FD)
@@ -59,14 +61,14 @@ If this power adaptor has another DC jack than needed for the mcHF:
 
 3. External parts for testing and tuning of the mcHF:
 
-After completing the assembly you'll have to test and adjust the transceiver: --> Dummy Load 25 W, 50 Ohm
+After completing the assembly you'll have to test and adjust the transceiver. For this purpose and testing the TX function you'll need: --> Dummy Load 25 W, 50 Ohm
 
-A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other.
+A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other:
 --> Set of 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes
 
 4. Special parts (not necessary):
 
-After completing the mcHF, it would be possible later to install an internal ATU (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later and the encoder has a flat axis, you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
+After completing the mcHF, it would be possible later to install an internal ATU (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a flat axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
 ## Testing
 
