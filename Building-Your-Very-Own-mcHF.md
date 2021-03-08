@@ -31,10 +31,13 @@ Now, what else do I need to start assembling my mcHF?
 
 If you want to use an electret microfone with your mcHF you'll have to solder the missing resistor R8 (UI board) for the microfone bias:
 --> Resistor SMD 0805 680 Ohm (e.g. Farnell 933-3460)
+
 You should also add the missing temperature sensor U10 (RF board), used for measuring the temp of U8:
 --> IC MCP9801 SOIC-8 (e.g. Farnell 143-9486)
+
 A good idea is to mount the LCD on a socket:
 --> 2 pcs. samtec CLT12001FD (e.g. Mouser 200-CLT12001FD)
+
 ... OR ...
 --> 2 pcs. true-components precision connector header female 2mm 20 pin
 
