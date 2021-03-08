@@ -68,7 +68,7 @@ A lot of testing will be made without fixing the 2 boards in their enclosure. So
 
 4. Special parts (not necessary):
 
-After completing the mcHF, it would be possible later to install an internal [ATU](mcHF Autotuner add-on board [by Alexey UT0UM](https://www.mchf.at)) (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a flat axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
+After completing the mcHF, it would be possible later to install an internal [ATU](mcHF Autotuner add-on board) (https://www.mchf.at/) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a flat axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
 ## Testing
 
