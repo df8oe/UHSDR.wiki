@@ -14,15 +14,27 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly
 
-This section describes the assembly of the mcHF kit bought from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit ist the actual version 0.6.3 with green boards.
+This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit ist the actual version 0.6.3 with green boards.
 
 ### What you get and what you'll need
 The mcHF 0.6.3 kit comes well packed and contains:
-- Black metal encosure with loudspeaker, screws, distance holders, 4 knobs, metal shield plate ...
-- Two main boards (UI and RF) with soldered SMD parts
+- Black metal encosure with loudspeaker, speaker cable, screws, nuts, distance holders, 3 small and 1 larger knob, metal shield plate ...
+- Two main boards (UI and RF) with pre-soldered SMD parts
 - The tested LCD (HY28B)
-- 16 small plastic bags with parts for the RF board
-- 8 small plastic bags with parts for the UI board
+- 16 small plastic bags with further parts for the RF board
+- 8 small plastic bags with further parts for the UI board
+- Some paper documents with building hints
+
+Now, what else do I need to start assembling my mcHF?
+1. Necessary parts:
+If you want to use an electret microfone with your mcHF you'll have to solder the missing resistor R8 (UI board) for the microfone bias:
+--> Resistor SMD 0805 680 Ohm (e.g. Farnell 933-3460)
+You should also add the missing temperature sensor U10 (RF board), used for measuring the temp of U8:
+--> IC MCP9801 SOIC-8 (e.g. Farnell 143-9486)
+A good idea is to mount the LCD on a socket:
+--> 2 pcs. samtec CLT12001FD (e.g. Mouser 200-CLT12001FD)
+... OR ...
+--> 2 pcs. true-components precision connector header female 2mm 20 pin
 
 
 ## Testing
