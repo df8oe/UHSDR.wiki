@@ -70,6 +70,15 @@ A lot of testing will be made without fixing the 2 boards in their enclosure. So
 
 After completing the mcHF, it would be possible later to install an internal [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a flat axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
+### What to do now (planning the next steps) ###
+If you are now waiting for some additional parts to arrive, you have plenty of time to read a lot, watch some videos, download some things and plan your work.
+
+Here my advice:
+- [Chris Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
+- From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. There is only one more interesting document "transformers_winding.pdf". You will find this important document in the 0.5 release file.
+- to be continued ...
+
+
 ## Testing
 
 ### Running Just The UI Board
