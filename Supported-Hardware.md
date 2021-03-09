@@ -33,18 +33,18 @@ The MiniTRX is mostly software compatible with the mcHF but uses only 7.4V input
 
 ![MiniTRX Front Top](https://user-images.githubusercontent.com/17237769/27770636-7dc8adf4-5f42-11e7-90b0-3cc4281abe5c.JPG)
 
-## OVI40
+## OVI40 UI
 Designed by: developer team at [Amateurfunk Sulingen OV I40](https://www.amateurfunk-sulingen.de)<br/>
 Design goal: powerful standalone SDR for 2200m...4m, designed for usage of STM32F7, ~60W RF output<br/>
-General data: MCU: STM32F767, 216Mhz<br/>
-Mechanical design: 3 PCBs in stack<br/>
+General data: MCU: STM32H743 (400Mhz) or STM32F767, 216Mhz<br/>
+Mechanical design: Stacked PCB<br/>
 More information: The project still is under development. The UI is ready, can be used with mcHF RF 0.4 - 0.6 boards, RF parts will follow soon. Please stay tuned and watch [OVI40 pages](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en)<br/>
 Schematics: Published for UI board under CERN OHL1.2, see [OVI40 pages](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-sdr-en)<br/>
 PCB: UI: available see [Order page](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page)<br/>
 Kits: UI kits: available see [Order page](https://www.amateurfunk-sulingen.de/ovi40-sdr-en/ovi40-order-page)<br/>
 Complete devices: Will be available<br/>
 
-OVI40 will be a powerful standalone SDR for portable/mobile and stationary use. It will be a mixer concept (like KX3, mcHF and many others) but moving forward a big step regarding digital and analog part. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
+OVI40 will be a powerful standalone SDR. It will be based on DDCDUC concepts for HF. You will find information on the Project Page of OV I40 (see link above) at given time. For now, have a look at the [forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=18).
 
 ## TRX SDR Eagle
 Designed by: Artur, SP3OSJ<br/>
