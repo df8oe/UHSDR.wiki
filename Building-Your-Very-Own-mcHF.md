@@ -96,7 +96,7 @@ There are four changes to be made (from left to right):
 - For the capacitors C32 and C32a (UI Board) the existing hole must be expanded to the top.
 
 That's all.   
-If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 45m.
+If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m and at 1h 45m.
 
 ## Testing
 
