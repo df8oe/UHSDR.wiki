@@ -81,6 +81,10 @@ Here my recommendation:
 - The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has it's own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
 - to be continued ...
 
+#### Preparing the metal shield ####
+
+![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
+
 
 ## Testing
 
