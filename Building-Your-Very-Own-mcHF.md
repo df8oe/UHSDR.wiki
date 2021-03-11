@@ -87,8 +87,9 @@ The following picture shows the "ready to use" metal shield.
 
 ![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
 
-There are four changes to be made:
-- 
+<br>
+There are four changes to be made (from left to right):
+- p1
 
 ## Testing
 
