@@ -76,13 +76,14 @@ If you are now waiting for some additional parts to arrive, you have plenty of t
 Here my recommendation:
 - [Chris Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
 - From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. There is only one more interesting document "transformers_winding.pdf". You will find this important document in the 0.5 release file.
+- Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary modifications.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
 - Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
 - The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has it's own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
 - to be continued ...
 
 #### Preparing the metal shield ####
-If you are still waiting for necessary parts, you could start working on the metal shield, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
+If you are still waiting for necessary parts, you could start working on the metal shield plate, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
 The following picture shows the "ready to use" metal shield.
 
 ![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
