@@ -86,10 +86,16 @@ If you are still waiting for necessary parts, you could start working on the met
 The following picture shows the "ready to use" metal shield.
 
 ![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
-
 <br>
+
 There are four changes to be made (from left to right):
-- p1
+- The neon lamp DS1 is placed best lying on the front side of the RF board. You have to cut out a rectangle 7,5 x 32 mm (see the picture!).
+- For a second distance holder you should drill a new 4 mm hole.
+- For the capacitor C74a (UI board) you have to drill a 9 mm hole.
+- For the capacitors C32 an C32a (UI Board) the existing hole must be expanded (upper edge of the hole 13 mm from the lower edge of the metal shield).
+
+That's all.   
+If you like videos, the [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the working on that metal plate.
 
 ## Testing
 
