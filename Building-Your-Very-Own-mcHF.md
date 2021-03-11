@@ -91,11 +91,11 @@ The following picture shows the "ready to use" metal shield.
 There are four changes to be made (from left to right):
 - The neon lamp DS1 is placed best lying on the front side of the RF board. You have to cut out a rectangle 7,5 x 32 mm (see the picture!).
 - For a second distance holder you should drill a new 4 mm hole.
-- For the capacitor C74a (UI board) you have to drill a 9 mm hole.
-- For the capacitors C32 an C32a (UI Board) the existing hole must be expanded (upper edge of the hole 13 mm from the lower edge of the metal shield).
+- For the capacitor C74a (UI board) you have to drill a 9 mm hole over an existing 4 mm hole.
+- For the capacitors C32 and C32a (UI Board) the existing hole must be expanded to the top.
 
 That's all.   
-If you like videos, the [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the working on that metal plate.
+If you like videos, the [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate.
 
 ## Testing
 
