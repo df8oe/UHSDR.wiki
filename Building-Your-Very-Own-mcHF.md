@@ -14,7 +14,7 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly ##
 
-This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 with green boards.
+This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 (25 March 2019) with green boards.
 
 ### What you get and what you'll need ###
 The mcHF 0.6.3 kit comes well packed and contains:
