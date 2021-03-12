@@ -93,7 +93,7 @@ There are four changes to be made (from left to right):
 - The neon lamp DS1 is placed best lying on the front side of the RF board. You have to cut out a rectangle 7,5 x 32 mm (see the picture!).
 - For a second distance holder you should drill a new 4 mm hole.
 - For the capacitor C74a (UI board) you have to drill a 9 mm hole over an existing 4 mm hole.
-- For the capacitors C32 and C32a (UI Board) the existing hole must be expanded to the top.
+- For the capacitors C32 and C32a (UI Board) the existing hole must be expanded about 2 mm to the top.
 
 That's all.   
 If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m.
