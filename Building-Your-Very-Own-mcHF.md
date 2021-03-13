@@ -99,6 +99,14 @@ That's all.
 If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m.
 
 ### Building the UI Board ###
+Let's start with the back side.
+
+#### UI Board - Back Side ####
+
+TBW
+
+#### UI Board - Front Side ####
+
 TBW
 
 ## Testing
