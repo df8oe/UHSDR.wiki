@@ -117,6 +117,11 @@ This is what you soldered successfully:
 - A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board. The speaker cable will be soldered to these pins on the back side of the RF board later.
 - A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards.
 
+So far, so easy.
+But we have to talk about some points. If you read forum threads about the above parts and their usage, you will find many opinions:
+- P1: There is a recommendation to solder a MALE header socket strip to the UI board.
+
+
 #### UI Board - Front Side ####
 
 TBW
