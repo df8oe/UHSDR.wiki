@@ -119,7 +119,7 @@ This is what you soldered successfully:
 
 So far, so easy.
 But we have to talk about two points. If you read forum threads about the above parts and their usage, you will find different opinions:
-- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a female header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P7 in a small plastic bag for the UI board).
+- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a female header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P1 in a small plastic bag for the UI board).
 - P7: The same as for P1 applies to P7. There is no certain recommendation for this header, but it makes sense to solder it the same way as P1.
 
 So YOU have to decide what to do with P1 and P7 for your mcHF.
