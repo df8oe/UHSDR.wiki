@@ -124,7 +124,9 @@ But we have to talk about two points. If you read forum threads about the above 
 
 So YOU have to decide what to do with P1 and P7 for your mcHF.
 
-If you have populated the above parts, you'll see still some empty soldering footprints on the back side of the UI board.
+If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board. These parts are not used and stay unpopulated.
+
+But there is a jumper P6, you will need for installing the bootloader.
 
 #### UI Board - Front Side ####
 
