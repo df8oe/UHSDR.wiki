@@ -101,7 +101,7 @@ If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/wat
 ### Building the UI Board ###
 Let's start with the back side.
 By the way: what is front and back side of the boards?
-On the FRONT SIDE of each board you'll find a white rectangle within the creator's name "Chris (M0NKA)" and the board version "0.6.3".
+On the FRONT SIDE of each board you'll find a white printed rectangle, within the creator's name "Chris (M0NKA)" and the board version "0.6.3".
 
 #### UI Board - Back Side ####
 After soldering all additional parts your UI board back side should look like the following picture.
@@ -114,8 +114,8 @@ This is what you soldered successfully:
 - Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
 - A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "Phones".
 - An USB-A female socket J10 (Lumberg 2410 02). This plug is used for "USB Host".
-- A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board for the speaker.
-- A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF board.
+- A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board. The speaker cable will be soldered to these pins on the back side of the RF board later.
+- A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards.
 
 #### UI Board - Front Side ####
 
