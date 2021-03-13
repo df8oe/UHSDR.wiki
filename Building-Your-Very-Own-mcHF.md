@@ -82,7 +82,7 @@ Here my recommendation:
 - The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has it's own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
 - to be continued ...
 
-#### Preparing the metal shield ####
+### Preparing the metal shield ###
 If you are still waiting for necessary parts, you could start working on the metal shield plate, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
 The following picture shows the "ready to use" metal shield.
 
@@ -97,6 +97,9 @@ There are four changes to be made (from left to right):
 
 That's all.   
 If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m.
+
+### Building the UI Board ###
+TBW
 
 ## Testing
 
