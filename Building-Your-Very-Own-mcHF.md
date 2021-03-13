@@ -104,11 +104,15 @@ By the way: what is front and back side of the boards?
 On the FRONT SIDE of each board you'll find a white rectangle within the creator's name "Chris (M0NKA)" and the board version "0.6.3".
 
 #### UI Board - Back Side ####
+After soldering all additional parts your UI board back side should look like the following picture.
 
 ![mcHF_UI-Back_populated_w](https://user-images.githubusercontent.com/63248534/111033050-a60a4980-840f-11eb-8a50-4850994e9469.jpg)
 <br>
 
-TBW
+This is what you soldered successfully:
+- Resistor R8 (SMD 0805 680 Ohm). Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
+- Three 3,5 mm audio jack plugs J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
+
 
 #### UI Board - Front Side ####
 
