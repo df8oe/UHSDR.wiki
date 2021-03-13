@@ -118,9 +118,10 @@ This is what you soldered successfully:
 - A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards.
 
 So far, so easy.
-But we have to talk about some points. If you read forum threads about the above parts and their usage, you will find many opinions:
-- P1: There is a recommendation to solder a MALE header socket strip to the UI board.
-
+But we have to talk about some points. If you read forum threads about the above parts and their usage, you will find many different opinions:
+- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a female header socket on the RF board). This recommendation is named "AG-xx-N-024" in the Recommended Modifications section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P7 in a small plastic bag for the UI board).
+- P7: The same as for P1 applies to P7. But there is no certain recommendation for this header.
+So YOU have to decide what to do for your mcHF.
 
 #### UI Board - Front Side ####
 
