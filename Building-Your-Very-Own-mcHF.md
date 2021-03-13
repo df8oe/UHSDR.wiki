@@ -100,6 +100,8 @@ If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/wat
 
 ### Building the UI Board ###
 Let's start with the back side.
+By the way: what is front and back side of the boards?
+On the FRONT SIDE of each board you'll find a white rectangle within the creator's name "Chris (M0NKA)" and the board version "0.6.3".
 
 #### UI Board - Back Side ####
 
