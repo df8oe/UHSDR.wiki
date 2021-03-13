@@ -110,8 +110,11 @@ After soldering all additional parts your UI board back side should look like th
 <br>
 
 This is what you soldered successfully:
-- Resistor R8 (SMD 0805 680 Ohm). Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
-- Three 3,5 mm audio jack plugs J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
+- Resistor R8 (SMD 0805 680 Ohm). Solder this resistor first. Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
+- Three 3,5 mm audio jack female socket J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
+- A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "Phones".
+- An USB-A female socket J10 (Lumberg 2410 02). This plug is used for "USB Host".
+
 
 
 #### UI Board - Front Side ####
