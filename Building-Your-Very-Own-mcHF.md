@@ -126,7 +126,7 @@ So YOU have to decide what to do with P1 and P7 for your mcHF.
 
 If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board. These parts are not used and stay unpopulated.
 
-But there is a jumper P6, you will need for installing the bootloader.
+The jumper P6 is also unpopulated, but you will need it (once) for installing the bootloader with the "P6-Jumper-Method" described [here](Bootloader-Installation). It is possible to solder cables to the 2 pins of P6 or an angled 2-pin male header socket strip 2,54 mm. 
 
 #### UI Board - Front Side ####
 
