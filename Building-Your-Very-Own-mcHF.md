@@ -114,15 +114,17 @@ This is what you soldered successfully:
 - Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
 - A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "Phones".
 - An USB-A female socket J10 (Lumberg 2410 02). This plug is used for "USB Host".
-- A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board. The speaker cable will be soldered to these pins on the back side of the RF board later.
+- A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board. The speaker cable will be soldered to the 2 pins of P7 on the back side of the RF board later.
 - A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards.
 
 So far, so easy.
-But we have to talk about some points. If you read forum threads about the above parts and their usage, you will find many different opinions:
-- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a female header socket on the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P7 in a small plastic bag for the UI board).
-- P7: The same as for P1 applies to P7. But there is no certain recommendation for this header.
+But we have to talk about two points. If you read forum threads about the above parts and their usage, you will find different opinions:
+- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a female header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P7 in a small plastic bag for the UI board).
+- P7: The same as for P1 applies to P7. There is no certain recommendation for this header, but it makes sense to solder it the same way as P1.
 
 So YOU have to decide what to do with P1 and P7 for your mcHF.
+
+If you have populated the above parts, you'll see still some empty soldering footprints on the back side of the UI board.
 
 #### UI Board - Front Side ####
 
