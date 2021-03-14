@@ -61,7 +61,7 @@ If this power adaptor has another DC jack than needed for the mcHF:
 
 3. External parts for testing and tuning of the mcHF:
 
-After completing the assembly you'll have to test and adjust the transceiver. For this purpose and testing the TX function you'll need: --> Dummy Load 25 W, 50 Ohm
+After completing the assembly you'll have to test and adjust the transceiver. For this purpose and testing the TX function you'll need: --> Dummy Load 25 W, 50 Ohm (possibly plus a coax adaptor between the dummy load and the mcHF's antenna plug P2)
 
 A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other:
 --> Set of 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes
