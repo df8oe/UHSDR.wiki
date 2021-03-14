@@ -110,7 +110,7 @@ After soldering all additional parts your UI board back side should look like th
 <br>
 
 This is what you soldered successfully:
-- Resistor R8 (SMD 0805 680 Ohm). Solder this resistor first. Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
+- Resistor R8 (SMD 0805 680 Ohm). You soldered this resistor first. Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
 - Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
 - A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "Phones".
 - An USB-A female socket J10 (Lumberg 2410 02). This plug is used for "USB Host".
@@ -125,7 +125,7 @@ But we have to talk about the two headers. If you read forum threads and this Wi
 So you have to decide what to do with P1 and P7 for YOUR mcHF.
 
 If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. Let's have a short look at P8: This 2x2-pin header in the middle of both boards seems to have no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
-1. As another distance holder between both boards (like P1 and P7)
+1. As another stabilizing "distance holder" between both boards (like P1 and P7).
 2. For modifications: if you need up to 4 additional electrical connections between UI and RF board, you could lead them over P8.
 
 The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short the 2 pins temporarily for the bootloader installation.
