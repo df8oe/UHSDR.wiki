@@ -124,7 +124,9 @@ But we have to talk about the two headers. If you read forum threads and this Wi
 
 So you have to decide what to do with P1 and P7 for YOUR mcHF.
 
-If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (...). These parts are not used and stay unpopulated.
+If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. Let's have a short look at P8: This 2x2-pin header in the middle of both boards seems to have no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
+1. As another distance holder between both boards (like P1 and P7)
+2. For modifications: if you need up to 4 additional electrical connections between UI and RF board, you could lead them over P8.
 
 The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short the 2 pins temporarily for the bootloader installation.
 
