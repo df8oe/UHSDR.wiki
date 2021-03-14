@@ -122,11 +122,11 @@ But we have to talk about the two headers. If you read forum threads and this Wi
 - P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a FEMALE header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P1 in a small plastic bag for use on the UI board).
 - P7: The same as for P1 applies to P7. There is no certain recommendation for this header, but it makes sense to solder it the same way as P1.
 
-So YOU have to decide what to do with P1 and P7 for your mcHF.
+So you have to decide what to do with P1 and P7 for YOUR mcHF.
 
-If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board. These parts are not used and stay unpopulated.
+If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (...). These parts are not used and stay unpopulated.
 
-The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short the 2 pins for bootloader installation.
+The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short the 2 pins temporarily for the bootloader installation.
 
 #### UI Board - Front Side ####
 
