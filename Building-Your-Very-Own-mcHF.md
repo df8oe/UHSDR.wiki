@@ -23,7 +23,7 @@ The mcHF 0.6.3 kit comes well packed and contains:
 - The tested LCD (HY28B)
 - 16 small plastic bags with further parts for the RF board
 - 8 small plastic bags with further parts for the UI board
-- Some paper documents with building hints
+- 2 sheets of paper listing the further parts for the UI and RF board
 
 Now, what else do I need to start assembling my mcHF?
 
