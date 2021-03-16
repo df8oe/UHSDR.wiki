@@ -130,6 +130,8 @@ If you have populated the above parts, you'll still see some empty soldering foo
 
 The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. You have the choice ...
 
+The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
+
 #### UI Board - Front Side ####
 
 TBW
