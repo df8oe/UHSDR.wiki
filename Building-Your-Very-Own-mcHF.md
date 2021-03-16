@@ -63,7 +63,7 @@ If this power adaptor has another DC jack than needed for the mcHF:
 
 After completing the assembly you'll have to test and adjust the transceiver. For this purpose and testing the TX function you'll need: --> Dummy Load 25 W, 50 Ohm (possibly plus a coax adaptor between the dummy load and the mcHF's antenna plug P2)
 
-A lot of testing will be made without fixing the 2 boards in their enclosure. So it is very useful (believe me!) to be able to connect both boards with their P1 headers, but not stacked on top of each other:
+A lot of testing has to be made before mounting the 2 boards in their enclosure. So it is very useful to be able to connect both boards with their P1 headers, but not stacked on top of each other:
 --> Set of 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes
 
 4. Special parts (not necessary):
@@ -74,7 +74,7 @@ After completing the mcHF, it would be possible later to install an internal [AT
 If you are now waiting for some additional parts to arrive, you have plenty of time to read a lot, watch some videos, download some things and plan your work.
 
 Here my recommendation:
-- [Chris Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
+- [Chris' Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
 - From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. There is only one more interesting document "transformers_winding.pdf". You will find this important document in the 0.5 release file.
 - Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary modifications, mostly relevant for the older mcHF versions.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
