@@ -80,7 +80,7 @@ Here my recommendation:
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
 - Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
 - The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has it's own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
-- ... of course this Wiki ...!
+- ... of course this [Wiki](https://github.com/df8oe/UHSDR/wiki) ...!
 
 ### Preparing the metal shield ###
 If you are still waiting for necessary parts, you could start working on the metal shield plate, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
