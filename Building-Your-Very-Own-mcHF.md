@@ -136,7 +136,7 @@ TBW
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
 
-Now if you want to test the finished UI board and install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
+Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
 
 #### RF Board - Back Side ####
 
