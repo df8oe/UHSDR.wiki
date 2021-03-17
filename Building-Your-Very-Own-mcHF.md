@@ -136,7 +136,7 @@ TBW
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
 
-Now before building the RF board you should test the finished UI board and install actual bootloader and firmware. Continue reading this [section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board) and come back to build your RF board.
+Now before building the RF board you should test the finished UI board and install actual bootloader and firmware. Continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board) and come back to build your RF board.
 
 #### RF Board - Back Side ####
 
@@ -170,5 +170,4 @@ Just follow the instructions for first time bootloader installation given [here]
 #### Running The Firmware With Just The UI Board
 Please be aware that due to missing power supply the EEPROM and also the audio codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3.3V from the RF board. If don't believe this, connect a 3.3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
 
-
-
+Now continue reading [here](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#rf-board---back-side) to build your RF board!
