@@ -14,7 +14,7 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly ##
 
-This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 (25 March 2019) with green boards.
+This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 (UI board: 11 March 2019, RF Board: 25 March 2019) with green boards.
 
 ### What you get and what you'll need ###
 The mcHF 0.6.3 kit comes well packed and contains:
@@ -101,7 +101,7 @@ If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/wat
 ### Building the UI Board ###
 Let's start with the back side.
 By the way: what is front and back side of the boards?
-On the FRONT SIDE of each board you'll find a white printed rectangle, within the creator's name "Chris (M0NKA)" and the board version "0.6.3".
+On the FRONT SIDE of each board you'll find a white printed rectangle, within the creator's callsign "M0NKA" and the board version "rev 0.6.3".
 
 #### UI Board - Back Side ####
 After soldering all additional parts your UI board back side should look like the following picture.
