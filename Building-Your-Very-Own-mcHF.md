@@ -144,6 +144,9 @@ These are the soldered parts:
 - A red LED LD2
 - Two precision connector headers female 2mm 20 pin (for LCD1 socket)
 
+Soldering the SMD buttons and encoders is easy,- of course you don't have to use a type with button for E3, as shown in the picture, if you don't plan to install the ATU later.
+The LEDs have to be mounted in a certain height above the UI board. As a thumb rule there should be 7 mm between the UI board and the LED's plastic body.
+
 <br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
 
