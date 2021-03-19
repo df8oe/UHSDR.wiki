@@ -132,6 +132,9 @@ The jumper P6 is also shown unpopulated on the above picture, but you will need 
 
 #### UI Board - Front Side ####
 
+![mcHF_UI-Front_populated_w](https://user-images.githubusercontent.com/63248534/111827364-19b5c600-88ea-11eb-97b0-ed2cce3cbf65.jpg)
+
+
 TBW
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
