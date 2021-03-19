@@ -138,7 +138,7 @@ The finished UI board front side (still without LCD) should look like this pictu
 
 These are the soldered parts:
 - Three incremental encoders E1, E2, E4
-- An incremental encoder with button E3
+- An incremental encoder with button E3 (ALPS EC12E2424407)
 - 17 buttons
 - A green LED
 - A red LED
