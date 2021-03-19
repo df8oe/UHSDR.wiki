@@ -139,10 +139,11 @@ The finished UI board front side (still without LCD) should look like this pictu
 These are the soldered parts:
 - Three incremental encoders E1, E2, E4
 - An incremental encoder with button E3 (ALPS EC12E2424407)
-- 17 buttons
-- A green LED
-- A red LED
-- Two 20-pin female header strips 2 mm (for LCD1)
+- 17 buttons S1..S17
+- A green LED LD1
+- A red LED LD2
+- Two 20-pin female header strips 2 mm (for LCD1 socket)
+
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
 
