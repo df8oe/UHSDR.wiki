@@ -147,6 +147,8 @@ These are the soldered parts:
 Soldering the SMD buttons and encoders is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the ATU later.
 The LEDs have to be mounted in a certain height above the UI board. As a thumb rule there should be 7 mm between the UI board and the LED's plastic body.
 
+Jumper P4 stays unpopulated.
+
 ##### Mounting the LCD #####
 
 TBW
