@@ -51,13 +51,13 @@ Of course you will need a microfone with PTT and optional also an external speak
 
 Mike/PTT/Speaker: --> Loudspeaker Handheld Microfone (e.g. BAOFENG Emote)
 
-The audio jack on most microfones will not fit to the mcHF, so you'll have to build an adaptor: --> 2 pcs. 3,5 mm audio jack, angled (for soldering)
+The audio jack on most microfones will not fit to the mcHF, so you'll have to build an adaptor: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
 
 You'll also need a power adaptor DC 12 V, up to 4 A. It should be a "low noise" type:
 --> Power adaptor 12 V DC, 4 A, low noise
 
-If this power adaptor has another DC jack than needed for the mcHF:
---> DC power jack, angled, 5,5 mm x 2,1 mm (for soldering)
+If this power adaptor has another DC power jack than needed for the mcHF:
+--> DC male coaxial power jack, angled, 5,5 mm x 2,1 mm (for soldering)
 
 3. External parts for testing and tuning of the mcHF:
 
