@@ -142,9 +142,9 @@ These are the soldered parts:
 - 17 buttons S1..S17
 - A green LED LD1
 - A red LED LD2
-- Two 20-pin female header strips 2 mm (for LCD1 socket)
+- Two precision connector headers female 2mm 20 pin (for LCD1 socket)
 
-
+<br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
 
 Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
