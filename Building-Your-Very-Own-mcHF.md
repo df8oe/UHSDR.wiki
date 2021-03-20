@@ -151,9 +151,22 @@ The LEDs have to be mounted in a certain height above the UI board. As a rule of
 Plug P4 (MCU direct programming connector) stays unpopulated.
 
 ##### Mounting the LCD #####
+You'll find many forum threads dealing with mounting the mcHF LCD. The following picture shows the height of the two male header strips of the HY28B LCD.
 
 ![Display_MaleHeader](https://user-images.githubusercontent.com/63248534/111874727-cbaacc00-8996-11eb-95d7-29cf51c7e47a.jpg)
 <br>
+
+So far there are three options described to mount the LCD.
+
+###### Option 1 - Direct Mount ######
+
+TBW
+
+###### Option 2 - With Samtec CLT12001FD Socket ######
+
+TBW
+
+###### Option 3 - With Female Precision Header Socket ######
 
 TBW
 
