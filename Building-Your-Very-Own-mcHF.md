@@ -165,7 +165,8 @@ Of course you may solder the LCD directly without socket. I cannot recommend thi
 
 ###### Option 2 - Samtec CLT12001FD Socket ######
 
-TBW
+[CLT12001FD](https://www.mouser.com/ProductDetail/200-CLT12001FD/)
+<br>
 
 ###### Option 3 - Female Precision Header Socket ######
 
