@@ -148,7 +148,7 @@ Soldering the SMD buttons and encoders is easy,- of course you don't have to use
 
 The LEDs have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the enclosure is to mark the 7 mm on the LEDs wires, solder only ONE wire of each LED (longer wire is +) in the marked distance to the UI board, cut the LED wires to 3 mm on the UI board back side, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. HINT: While you're at it measure the distance between the mounted UI board and the enclosure's front plate. This will be useful later to mount the LCD. I measured 9 mm here. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins. Done (and by the way already learned to mount the whole radio)!
 
-Jumper P4 (MCU direct programming connector) stays unpopulated.
+Plug P4 (MCU direct programming connector) stays unpopulated.
 
 ##### Mounting the LCD #####
 
