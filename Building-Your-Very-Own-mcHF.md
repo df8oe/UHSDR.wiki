@@ -166,7 +166,7 @@ Of course you may solder the LCD directly without socket. I cannot recommend thi
 ###### Option 2 - Samtec CLT12001FD Socket ######
 The samtec [CLT12001FD](https://www.mouser.com/ProductDetail/200-CLT12001FD/) socket is a 2-row 20-pin socket with the advantage of a height of only 2 mm. As you see on the above picture, the LCD's height is about 7,5 mm, so LCD and socket together have a height of 9,5 mm, fitting perfectly.
 Because the CLT12001FD sockets are 2-row, you have to pull out all contacts of the 2nd row. If you solder them to the UI board, their "empty" rows have to be positioned to the same (e.g. to the right) side.
-The LCD's header pins have to be shortened to fit into the socket.
+The LCD's header pins have to be shortened to fit completely into the socket.
 If you have a height in your enclosure of at least 9,5 mm for the display, option 2 is the best choice for installing the LCD on a socket.
 
 ###### Option 3 - Female Precision Header Socket ######
