@@ -152,6 +152,9 @@ Plug P4 (MCU direct programming connector) stays unpopulated.
 
 ##### Mounting the LCD #####
 
+![Display_MaleHeader](https://user-images.githubusercontent.com/63248534/111874727-cbaacc00-8996-11eb-95d7-29cf51c7e47a.jpg)
+<br>
+
 TBW
 
 <br><br>
