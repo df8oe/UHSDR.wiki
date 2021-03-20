@@ -171,6 +171,8 @@ If you have a height in your enclosure of at least 9,5 mm for the display, optio
 
 ###### Option 3 - Female Precision Header Socket ######
 
+[Female precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html)
+
 TBW
 
 <br><br>
