@@ -161,7 +161,7 @@ You'll find many forum threads dealing with mounting the mcHF LCD. The following
 So far there are three options described to mount the LCD to the UI board.
 
 ###### Option 1 - Direct Mount ######
-Of course you may solder the LCD directly without socket. I cannot recommend this, because exchanging the LCD in case of a malfunction is quite difficult. But the direct soldering is the easiest way to mount the LCD. If you go this way, you should not solder the LCD directly with the black plastic stripes of the LCD headers lying on the UI board. If you mount it about 1,5 or 2 mm above the black stripes, you could eventually cut the pins for removing the LCD. If you have a space of 9,5 mm above the UI board in your enclosure, this kind of mounting should be well possible.
+Of course you may solder the LCD directly without socket. I cannot recommend this, because exchanging the LCD in case of a malfunction is quite difficult. But the direct soldering is the easiest way to mount the LCD. If you go this way, you should not solder the LCD with the black plastic stripes of the LCD headers lying directly on the UI board. If you mount it about 1,5 or 2 mm above the black stripes, you could eventually cut the pins for removing the LCD. If you have a height of 9,5 mm above the UI board in your enclosure, this kind of mounting should be well possible.
 
 ###### Option 2 - Samtec CLT12001FD Socket ######
 
