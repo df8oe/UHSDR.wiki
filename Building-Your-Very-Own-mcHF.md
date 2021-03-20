@@ -170,8 +170,7 @@ The LCD's header pins have to be shortened to fit completely into the socket.
 If you have a height in your enclosure of at least 9,5 mm for the display, option 2 is the best choice for installing the LCD on a socket.
 
 ###### Option 3 - Female Precision Header Socket ######
-
-[Female precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html)
+The W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html) (1-row 20-pin) are another possibility to mount the mcHF LCD.
 
 TBW
 
