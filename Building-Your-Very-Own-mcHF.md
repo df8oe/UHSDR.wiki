@@ -146,7 +146,7 @@ These are the soldered parts:
 
 Soldering the SMD buttons and encoders is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the ATU later.
 
-The LEDs have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the encosure is to mark the 7 mm on the LEDs wires, solder only ONE LED wire of each LED in the marked distance to the UI board, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins. Done!
+The LEDs have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the enclosure is to mark the 7 mm on the LEDs wires, solder only ONE LED wire of each LED in the marked distance to the UI board, cut the LED wires to 3 mm on the UI board back side, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins. Done (and already learned to mount the whole radio)!
 
 Jumper P4 stays unpopulated.
 
