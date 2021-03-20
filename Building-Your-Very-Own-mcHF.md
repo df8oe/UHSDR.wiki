@@ -162,11 +162,11 @@ So far there are three options described to mount the LCD.
 
 TBW
 
-###### Option 2 - With Samtec CLT12001FD Socket ######
+###### Option 2 - Samtec CLT12001FD Socket ######
 
 TBW
 
-###### Option 3 - With Female Precision Header Socket ######
+###### Option 3 - Female Precision Header Socket ######
 
 TBW
 
