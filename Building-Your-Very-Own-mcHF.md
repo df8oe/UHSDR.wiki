@@ -158,7 +158,7 @@ You'll find many forum threads dealing with mounting the mcHF LCD. The following
 ![Display_MaleHeader](https://user-images.githubusercontent.com/63248534/111874727-cbaacc00-8996-11eb-95d7-29cf51c7e47a.jpg)
 <br>
 
-So far there are three options described to mount the LCD to the UI board.
+So far there are three options to mount the LCD to the UI board.
 
 ###### Option 1 - Direct Mount ######
 Of course you may solder the LCD directly without socket. I cannot recommend this, because exchanging the LCD in case of a malfunction is quite difficult. But the direct soldering is the easiest way to mount the LCD. If you go this way, you should not solder the LCD with the black plastic stripes of the LCD headers lying directly on the UI board. If you mount it with a distance of about 1,5 or 2 mm between the black stripes and the UI board, you could eventually cut the pins one by one for removing a soldered LCD. If you have a height of 9,5 mm above the UI board in your enclosure, this kind of mounting should be well possible.
@@ -171,6 +171,7 @@ If you have a height in your enclosure of 9,5 mm for the display, option 2 is th
 
 ###### Option 3 - Female Precision Header Socket ######
 The W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html) (1-row 20-pin) are another possibility to mount the mcHF LCD. Their height is 4,2 mm. I filed down the headers a bit to about 4,0 mm. If you look at the above picture of the UI board front side, you'll see these headers. The LCD cannot be mounted "as is" with these headers. But it is possible, to remove the black plastic stripes of the LCD headers. If you heat these stripes from both sides with hot air, they can be pulled off easily. The LCD should be protected with tinfoil against the heat. Then the LCD's height without pins and the plastic stripes is about 5,5 mm, so LCD and socket together have a height of 9,5 mm, fitting perfectly. The LCD's header pins have to be shortened to fit completely into the socket.
+If you have a height in your enclosure of 9,5 mm for the display, option 3 is the 2nd best choice for installing the LCD on a socket.
 
 <br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
