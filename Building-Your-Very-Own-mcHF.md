@@ -167,11 +167,10 @@ Of course you may solder the LCD directly without socket. I cannot recommend thi
 The samtec [CLT12001FD](https://www.mouser.com/ProductDetail/200-CLT12001FD/) socket is a 2-row 20-pin socket with the advantage of a height of only 2 mm. As you see on the above picture, the LCD's height without pins is about 7,5 mm, so LCD and socket together have a height of 9,5 mm, fitting perfectly.
 Because the CLT12001FD sockets are 2-row, you have to pull out all contacts of the 2nd row. If you solder them to the UI board, their "empty" rows have to be positioned to the same (e.g. to the right) side.
 The LCD's header pins have to be shortened to fit completely into the socket.
-If you have a height in your enclosure of at least 9,5 mm for the display, option 2 is the best choice for installing the LCD on a socket.
+If you have a height in your enclosure of 9,5 mm for the display, option 2 is the best choice for installing the LCD on a socket.
 
 ###### Option 3 - Female Precision Header Socket ######
-The W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html) (1-row 20-pin) are another possibility to mount the mcHF LCD.
-Their height is 4,2 mm. The LCD cannot be mounted "as is" with these headers. But it is possible, to remove the black plastic stripes of the LCD headers. If you heat these stripes from both sides with hot air, they can be pulled off easily. The LCD should be protected with tinfoil against the heat. Then the LCD's height without pins and the plastic stripes is about 5,5 mm, so LCD and socket together have a height of 9,7 mm, fitting quite good. The LCD's header pins have to be shortened to fit completely into the socket.
+The W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html) (1-row 20-pin) are another possibility to mount the mcHF LCD. Their height is 4,2 mm. I filed down the headers a bit to about 4,0 mm. If you look at the above picture of the UI board front side, you'll see these headers. The LCD cannot be mounted "as is" with these headers. But it is possible, to remove the black plastic stripes of the LCD headers. If you heat these stripes from both sides with hot air, they can be pulled off easily. The LCD should be protected with tinfoil against the heat. Then the LCD's height without pins and the plastic stripes is about 5,5 mm, so LCD and socket together have a height of 9,5 mm, fitting perfectly. The LCD's header pins have to be shortened to fit completely into the socket.
 
 <br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
