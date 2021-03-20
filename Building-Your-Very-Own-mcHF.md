@@ -171,8 +171,7 @@ If you have a height in your enclosure of at least 9,5 mm for the display, optio
 
 ###### Option 3 - Female Precision Header Socket ######
 The W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html) (1-row 20-pin) are another possibility to mount the mcHF LCD.
-
-TBW
+Their height is 4,2 mm. The LCD cannot be mounted "as is" with these headers. But it is possible, to remove the black plastic stripes of the LCD headers. If you heat these stripes from both sides with hot air, they can be pulled off easily. The LCD should be protected with tinfoil against the heat. Then the LCD's height without pins and the plastic stripes is about 5,5 mm, so LCD and socket together have a height of 9,7 mm, fitting quite good. The LCD's header pins have to be shortened to fit completely into the socket.
 
 <br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the soldering of the UI board, beginning at 1h 20m.
