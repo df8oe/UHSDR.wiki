@@ -40,7 +40,7 @@ The EEPROM U7 is a necessary part. On my UI board, U7 was already soldered. If i
 A good idea is to mount the LCD on a socket:
 --> 2 pcs. samtec CLT12001FD (e.g. Mouser 200-CLT12001FD)
 ... OR ...
---> 2 pcs. true-components precision connector header female 2mm 20 pin
+--> 2 pcs. female precision headers 2mm 20-pin
 
 Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSFETs Q5, Q6 to the metal enclosure. For a better heat dissipation (important!) you'll need:
 --> Thermal compound (e.g. ARCTIC MX-4)
@@ -142,7 +142,7 @@ These are the soldered parts:
 - 17 buttons S1..S17
 - A green LED LD1
 - A red LED LD2
-- Two precision connector headers female 2mm 20 pin (for LCD1 socket)
+- Two female precision headers 2mm 20-pin (for LCD1 socket)
 
 Soldering the SMD buttons and encoders is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) later. There are other possibilities to mount the LCD than with the shown female precision headers, have a look at [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-lcd)!
 
