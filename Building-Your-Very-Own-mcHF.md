@@ -40,7 +40,7 @@ The EEPROM U7 is a necessary part. On my UI board, U7 was already soldered. If i
 A good idea is to mount the LCD on a socket:
 --> 2 pcs. samtec CLT12001FD (e.g. Mouser 200-CLT12001FD)
 ... OR ...
---> 2 pcs. female precision headers 2mm 20-pin
+--> 2 pcs. female precision headers 2mm 20-pin (e.g. W+P [Straight Female Precision Headers](https://wppro.com/content/en/products/female-headers/2mm-pitch/product/257.html))
 
 Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSFETs Q5, Q6 to the metal enclosure. For a better heat dissipation (important!) you'll need:
 --> Thermal compound (e.g. ARCTIC MX-4)
