@@ -68,7 +68,7 @@ A lot of testing has to be made before mounting the 2 boards in their enclosure.
 
 4. Special parts (not necessary):
 
-After completing the mcHF, it would be possible later to install an internal [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a flat axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
+After completing the mcHF, it would be possible later to install an internal [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a D-type axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
 ### What to do now (planning the next steps) ###
 If you are now waiting for some additional parts to arrive, you have plenty of time to read a lot, watch some videos, download some things and plan your work.
