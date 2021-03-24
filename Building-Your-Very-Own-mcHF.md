@@ -182,6 +182,8 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows t
 
 Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
 
+### Building the RF Board ###
+
 #### RF Board - Back Side ####
 
 TBW
