@@ -216,4 +216,4 @@ Just follow the instructions for first time bootloader installation given [here]
 #### Running The Firmware With Just The UI Board
 Please be aware that due to missing power supply the EEPROM and also the audio codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3.3V from the RF board. If you don't believe this, connect a 3.3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
 
-Now continue reading [here](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#rf-board---back-side), if you want to build your RF board!
+Now continue reading [here](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#building-the-rf-board), if you want to build your RF board!
