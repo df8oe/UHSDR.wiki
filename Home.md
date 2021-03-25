@@ -58,6 +58,6 @@ The heart of any open source project is the contributions by individuals.  Sourc
 
 We have specific instructions for contributors collected in [guidelines for contributing](https://github.com/df8oe/mchf-github/blob/active-devel/CONTRIBUTING.md). 
 
-## [Setting Up a Firmware Build Enviroment](https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR-SW-Development)
+## [Setting Up a Firmware Build Environment](https://github.com/df8oe/UHSDR/wiki/Topics:-UHSDR-SW-Development)
 
 If you think, the UHSDR firmware is missing some cool feature, you could simply program it yourself. Start with setting up your development environment. It is easy and it can be done on Linux, Windows or even Mac OS X.
