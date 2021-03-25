@@ -192,6 +192,11 @@ TBW
 
 TBW
 
+### Mounting the Radio in it's Enclosure ###
+The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the mounting of the radio, beginning at 1h 32:36m.
+
+TBW
+
 ## Testing
 
 ### Running Just The UI Board
