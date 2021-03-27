@@ -88,6 +88,7 @@ Based on the current active-devel firmware
 |G3            |                |Switches Power Levels| -||
 |G4            |                |Switches Predefined Filters|Enables Filter Selection by Encoder 3||
 |G4            | Encoder 3 Filter Selection Active|Disables Encoder 3 Filter Selection||
+|G4            | TX in FM Mode||Generate Tone Burst (if freq is selected)||
 |F1            |                |Toggles Menu Mode|Save Config to EEPROM||
 |F2            |No Menu         |Snap Carrier | Change Meter (SWR,ALC,AUD)||
 |F2            |Menu            |Prev Menu Page|First Menu Page||         
