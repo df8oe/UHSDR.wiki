@@ -112,7 +112,7 @@ After soldering all additional parts your UI board back side should look like th
 This is what you soldered successfully:
 - Resistor R8 (SMD 0805 680 Ohm). You soldered this resistor first. Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
 - Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line OUT", "Line IN" and "MIC".
-- A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "PHONE".
+- A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for "PHONE".
 - An USB-A female socket J10 (Lumberg 2410 02). This plug is used for USB "HOST".
 - A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board, where it has no electrical contacts. The speaker cable will be soldered to the 2 pins of P7 on the back side of the RF board later. HINT: P7 is not easy to solder. Check each connection!
 - A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards. HINT: P1 is not easy to solder. Check each connection!
