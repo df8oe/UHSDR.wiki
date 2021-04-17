@@ -111,9 +111,9 @@ After soldering all additional parts your UI board back side should look like th
 
 This is what you soldered successfully:
 - Resistor R8 (SMD 0805 680 Ohm). You soldered this resistor first. Remember: only if you want to use an electret microphone and NOT a dynamic microphone!
-- Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line Out", "Line In" and "Mic".
-- A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "Phones".
-- An USB-A female socket J10 (Lumberg 2410 02). This plug is used for "USB Host".
+- Three 3,5 mm audio jack female sockets J1, J2, J3 (multicomp MX-387GL). These plugs are used for "Line OUT", "Line IN" and "MIC".
+- A 3,5 mm audio jack female socket J4 (Lumberg KLBR 4). This plug is used for the "PHONE".
+- An USB-A female socket J10 (Lumberg 2410 02). This plug is used for USB "HOST".
 - A 2-pin female header socket strip 2,54 mm P7. This plug is used as a connection to the RF board, where it has no electrical contacts. The speaker cable will be soldered to the 2 pins of P7 on the back side of the RF board later. HINT: P7 is not easy to solder. Check each connection!
 - A 30-pin female header socket strip 2,54 mm P1. This plug is used as the main connection between the UI and RF boards. HINT: P1 is not easy to solder. Check each connection!
 
@@ -150,7 +150,7 @@ The LEDs have to be mounted in a certain height above the UI board. As a rule of
 
 Done (and by the way already learned to mount the whole radio)!
 
-Plug P4 (MCU direct programming connector) stays unpopulated for now.
+Plug P4 (MCU direct programming/debugging connector) stays unpopulated for now.
 
 ##### Mounting the LCD #####
 You'll find many forum threads dealing with mounting the mcHF LCD. The following picture shows the height of the two male header strips of the HY28B LCD.
@@ -196,7 +196,7 @@ After soldering all parts, your RF board back side should look like this picture
 These are the soldered parts of Part 1:
 - An I2C temperature sensor IC U10 (SMD MCP9801 SOIC-8)
 - A DC female coaxial power plug 5,5 x 2,1 mm J1 (SMD FC68148S). This plug is used for "9-15V DC IN".
-- Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "Key" and "ACC".
+- Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "KEY" and "ACC".
 - A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ). This plug is used for "ANT".
 - A balun 1:4 1-500 MHz T1 (SMD CX2074NL)
 - A transformer 4:1 T5 (4:0,5-0,5T on BN-43-2402 ferrite core)
