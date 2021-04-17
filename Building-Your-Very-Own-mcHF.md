@@ -187,13 +187,13 @@ Now if you want to test the finished UI board stand-alone and to install the act
 #### RF Board - Back Side ####
 Let's divide the work on the back side of the RF board into two parts.
 
-##### Step 1 #####
-After soldering all parts of step 1, your RF board back side should look like this picture.
+##### Part 1 #####
+After soldering all parts, your RF board back side should look like this picture.
 
 ![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115115548-6649fb00-9f95-11eb-8691-9d36461f661a.jpg)
 <br>
 
-These are the soldered parts of step 1:
+These are the soldered parts of Part 1:
 - An I2C temperature sensor IC U10 (SMD MCP9801 SOIC-8)
 - A DC female coaxial power plug 5,5 x 2,1 mm J1 (SMD FC68148S). This plug is used for "9-15V DC IN".
 - Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "Key" and "ACC".
@@ -206,7 +206,7 @@ These are the soldered parts of step 1:
 
 TBW
 
-##### Step 2 #####
+##### Part 2 #####
 
 TBW
 
