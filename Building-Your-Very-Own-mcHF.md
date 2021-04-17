@@ -186,6 +186,13 @@ Now if you want to test the finished UI board stand-alone and to install the act
 
 #### RF Board - Back Side ####
 
+##### Step 1 #####
+After soldering all parts of step 1, your RF board should look like this picture.
+
+
+ 
+##### Step 2 #####
+
 TBW
 
 #### RF Board - Front Side ####
