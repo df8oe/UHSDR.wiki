@@ -185,13 +185,19 @@ Now if you want to test the finished UI board stand-alone and to install the act
 ### Building the RF Board ###
 
 #### RF Board - Back Side ####
+Let's divide the work on the back side of the RF board into two parts.
 
 ##### Step 1 #####
 After soldering all parts of step 1, your RF board should look like this picture.
 
 ![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115115548-6649fb00-9f95-11eb-8691-9d36461f661a.jpg)
 <br>
- 
+
+These are the soldered parts:
+- I2C-Temperature-Sensor U10 (MCP9801 SOIC-8)
+- Coaxial Power Plug J1 (SMD 5,5 x 2,1 mm FC68148S)
+
+
 ##### Step 2 #####
 
 TBW
