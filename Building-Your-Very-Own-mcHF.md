@@ -205,6 +205,7 @@ These are the soldered parts of Part 1:
 - A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
 
 Since December 2018 U10 (MCP9801) is an optional part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the LO frequency in order to stabilize it. This calculation is supported by the firmware, so adding U10 is a good choice. The LO correction function must be activated in the radio's settings with "TCXO On". Then the temperature (°C or F) will be shown in the upper left corner of the LCD. If U10 is not populated or doesn't work properly, you will see "SENSOR!" in red in this area.
+U10 will work best with a thermal couple to U8. This can be done with a piece of copper or aluminium as shown [here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=330;start=30).
 
 Soldering the 4 plugs should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
 
