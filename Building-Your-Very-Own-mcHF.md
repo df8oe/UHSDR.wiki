@@ -197,7 +197,7 @@ These are the soldered parts of Part 1:
 - An I2C temperature sensor IC U10 (SMD MCP9801 SOIC-8)
 - A DC female coaxial power plug 5,5 x 2,1 mm J1 (SMD FC68148S). This plug is used for "9-15V DC IN".
 - Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "Key" and "ACC".
-- A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ). This plug is used for "TX/RX antenna".
+- A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ). This plug is used for "ANT".
 - A balun 1:4 1-500 MHz T1 (SMD CX2074NL)
 - A transformer 4:1 T5 (4:0,5-0,5T on BN-43-2402 ferrite core)
 - A choke 1,4 uH RFC8 (1T on BN-43-2402 ferrite core)
