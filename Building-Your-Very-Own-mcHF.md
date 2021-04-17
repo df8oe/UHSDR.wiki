@@ -204,6 +204,11 @@ These are the soldered parts of Part 1:
 - A transformer 1:1 T6 (2:2T bifilar on BN-43-202 ferrite core)
 - A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
 
+U10 (MCP9801) is not a part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the local oszillator frequency in order to stabilize it. This calculation is supported by the firmware, so adding U10 is a good choice.
+
+Soldering the 4 plugs should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
+
+
 TBW
 
 ##### Part 2 #####
