@@ -189,7 +189,8 @@ Now if you want to test the finished UI board stand-alone and to install the act
 ##### Step 1 #####
 After soldering all parts of step 1, your RF board should look like this picture.
 
-
+![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115115548-6649fb00-9f95-11eb-8691-9d36461f661a.jpg)
+<br>
  
 ##### Step 2 #####
 
