@@ -194,7 +194,7 @@ After soldering all parts of step 1, your RF board should look like this picture
 <br>
 
 These are the soldered parts of step 1:
-- An I2C temperature sensor U10 (SMD MCP9801 SOIC-8)
+- An I2C temperature sensor IC U10 (SMD MCP9801 SOIC-8)
 - A DC female coaxial power plug 5,5 x 2,1 mm J1 (SMD FC68148S). This plug is used for "9-15V DC IN".
 - Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "Key" and "ACC".
 - A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ). This plug is used for "TX/RX antenna".
