@@ -193,10 +193,15 @@ After soldering all parts of step 1, your RF board should look like this picture
 ![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115115548-6649fb00-9f95-11eb-8691-9d36461f661a.jpg)
 <br>
 
-These are the soldered parts:
-- I2C-Temperature-Sensor U10 (MCP9801 SOIC-8)
-- Coaxial Power Plug J1 (SMD 5,5 x 2,1 mm FC68148S)
-
+These are the soldered parts of step 1:
+- An I2C temperature sensor U10 (MCP9801 SOIC-8)
+- A DC female coaxial power plug 5,5 x 2,1 mm J1 (SMD FC68148S). This plug is used for "9-15V DC IN".
+- Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "Key" and "ACC".
+- A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ)
+- A balun 1:4 1-500 MHz T1 (SMD CX2074NL)
+- A transformer 4:1 T5 (4:1-1T on BN-43-2402 ferrite core)
+- A transformer 1:1 T6 (2:2T bifilar on BN-43-202 ferrite core)
+- A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
 
 ##### Step 2 #####
 
