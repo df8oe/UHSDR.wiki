@@ -213,7 +213,7 @@ Soldering the 4 plugs J1, J2, J3, P2 should be no problem. Your mcHF kit might c
 T1 (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the RX mixer section, which is easy to solder.
 
 The winding of T5 is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 2 turns with central contact on the secondary side, wound with enameled copper wire 0,315 mm on a BN-43-2402 ferrite core.
-T5 is the central transformer of the PA driver section. Modifying this transformer T5 could possibly give more TX power. A recommendation for such a mod is named "RF-04-N-015" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. This mod implements another winding of T5 (4:2-2T with CuL 0,3 mm) on a different ferrite core (BN-43-2402).
+T5 is the central transformer of the PA driver section. Modifying this transformer T5 could possibly give more TX power. A recommendation for such a mod is named "RF-04-N-015" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. This mod implements another winding of T5 (5:2-2T with CuL 0,3 mm) on a different ferrite core (BN-43-2402).
 
 TBW
 
