@@ -210,6 +210,10 @@ Another possibility would be to mount U10 directly on top of U8, see [here](http
 
 Soldering the 4 plugs J1, J2, J3, P2 should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
 
+T1 (CX2074NL) is a "ready to use" SMD balun (or transformer), which is easy to solder.
+
+The winding of T5 is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 1 turn with central contact on the secondary side, wound with enameled copper wire 0,315 mm on a BN-43-2402 ferrite core.
+T5 is the central transformer of the PA driver Q3, Q4. 
 
 TBW
 
