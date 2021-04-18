@@ -199,7 +199,7 @@ These are the soldered parts of Part 1:
 - Two 3,5 mm audio jack female sockets J2, J3 (multicomp MX-387GL). These plugs are used for "KEY" and "ACC".
 - A coaxial BNC antenna plug P2 (BNC 13-60-2 DGZ). This plug is used for "ANT".
 - A balun 1:4 1-500 MHz T1 (SMD CX2074NL)
-- A transformer 4:1 T5 (4:0,5-0,5T on BN-43-2402 ferrite core)
+- A transformer 4:2 T5 (4:1-1T on BN-43-2402 ferrite core)
 - A choke 1,4 uH RFC8 (1T on BN-43-2402 ferrite core)
 - A transformer 1:1 T6 (2:2T bifilar on BN-43-202 ferrite core)
 - A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
@@ -210,10 +210,10 @@ Another possibility would be to mount U10 directly on top of U8, see [here](http
 
 Soldering the 4 plugs J1, J2, J3, P2 should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
 
-T1 (CX2074NL) is a "ready to use" SMD balun (or transformer), which is easy to solder.
+T1 (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the RX mixer section, which is easy to solder.
 
-The winding of T5 is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 1 turn with central contact on the secondary side, wound with enameled copper wire 0,315 mm on a BN-43-2402 ferrite core.
-T5 is the central transformer of the PA driver Q3, Q4. 
+The winding of T5 is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 2 turns with central contact on the secondary side, wound with enameled copper wire 0,315 mm on a BN-43-2402 ferrite core.
+T5 is the central transformer of the PA driver section. 
 
 TBW
 
