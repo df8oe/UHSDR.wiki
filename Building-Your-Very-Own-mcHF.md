@@ -208,7 +208,7 @@ Since December 2018 U10 (MCP9801) is an optional part of the mcHF kit and the mc
 U10 will work best with a thermal coupling to U8. This can be done with a thin piece of copper or aluminium as shown in the 1st post [here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=330;start=30).
 Another possibility would be to mount U10 directly on top of U8, see [here](https://groups.io/g/mcHF/message/1554).
 
-Soldering the 4 plugs should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
+Soldering the 4 plugs J1, J2, J3, P2 should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
 
 
 TBW
