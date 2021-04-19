@@ -217,6 +217,7 @@ T5 is the central transformer of the PA driver section. Modifying this transform
 
 HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, calibrated and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects._
 
+The winding of T6 is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
 TBW
 
