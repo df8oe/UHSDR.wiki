@@ -158,7 +158,7 @@ You'll find many forum threads dealing with mounting the mcHF **LCD**. The follo
 ![Display_MaleHeader](https://user-images.githubusercontent.com/63248534/111874727-cbaacc00-8996-11eb-95d7-29cf51c7e47a.jpg)
 <br>
 
-So far there are three options to mount the LCD to the UI board.
+So far there are three options to mount the LCD to the UI board,- two of them using a socket (recommendation named "UI-04/05/06-N-003" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki).
 
 ###### Option 1 - Direct Mount ######
 Of course you may solder the LCD directly without socket. I cannot recommend this, because exchanging the LCD in case of a malfunction is quite difficult. But the direct soldering is the easiest way to mount the LCD. If you go this way, you should not solder the LCD with the black plastic stripes of the LCD headers lying directly on the UI board. If you mount it with a distance of about 1,5 or 2 mm between the black stripes and the UI board, you could eventually cut the pins one by one for removing a broken LCD. If you have a height of 9,5 mm above the UI board in your enclosure, this kind of mounting should be well possible.
