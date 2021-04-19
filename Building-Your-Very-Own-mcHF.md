@@ -223,7 +223,7 @@ The winding of **T6** is described in chapter "Winding of T6 (original mcHF tran
 
 The winding of **T7** is described in chapter "Winding of T7 (original mcHF transformer)" in the "transformers_winding.pdf" document. T7 has 2 turns on the primary and 3 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
-Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years in order to reach more TX power and/or to improve signal quality.
+Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years (for different mcHF board versions!) in order to reach more TX power and/or to improve signal quality.
 
 TBW
 
