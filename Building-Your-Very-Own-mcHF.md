@@ -68,7 +68,7 @@ A lot of testing has to be made before mounting the 2 boards in their enclosure.
 
 4. Special parts (not necessary):
 
-After completing the mcHF, it would be possible later to install an internal [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) into the mcHF enclosure. The supplied incremental encoder E3 (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a D-type axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
+After completing the mcHF, it would be possible later to install an internal [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) into the mcHF enclosure. The supplied incremental encoder **E3** (UI board) then has to be exchanged for an encoder with BUTTON. If you don't want to desolder this part later in order to install the ATU and the supplied encoders have a D-type axis, then you can solder this encoder for E3: --> ALPS EC12E2424407 (e.g. Farnell 152-0813)
 
 ### What to do now (planning the next steps) ###
 If you are now waiting for some additional parts to arrive, you have plenty of time to read a lot, watch some videos, download some things and plan your work.
@@ -90,10 +90,10 @@ The following picture shows the "ready to use" metal shield.
 <br>
 
 There are four changes to be made (from left to right):
-- The neon lamp DS1 is placed best lying on the front side of the RF board. You have to cut out a rectangle 7,5 x 32 mm (see the picture!).
-- For a second distance holder you should drill a new 4 mm hole.
-- For the capacitor C74a (UI board) you have to drill a 9 mm hole over an existing 4 mm hole.
-- For the capacitors C32 and C32a (UI Board) the existing hole must be expanded about 2 mm to the top.
+- The neon lamp **DS1** is placed best lying on the front side of the RF board. You have to cut out a rectangle 7,5 x 32 mm (see the picture!).
+- For a **second distance holder** you should drill a new 4 mm hole.
+- For the capacitor **C74a** (UI board) you have to drill a 9 mm hole over an existing 4 mm hole.
+- For the capacitors **C32** and **C32a** (UI Board) the existing hole must be expanded about 2 mm to the top.
 
 That's all.   
 If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m.
@@ -119,16 +119,16 @@ This is what you soldered successfully:
 
 So far, so easy.
 But we have to talk about the two headers. If you read forum threads and this Wiki about P1 and P7, you will find different opinions:
-- P1: There is a recommendation to solder a MALE header socket strip to the UI board (and a FEMALE header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P1 in a small plastic bag for use on the UI board).
-- P7: The same as for P1 applies to P7. There is no certain recommendation for this header, but it makes sense to solder it the same way as P1.
+- **P1:** There is a recommendation to solder a MALE header socket strip to the UI board (and a FEMALE header socket to the RF board). This recommendation is named "AG-xx-N-024" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. My description here is based on Chris' recommendation (he packs the FEMALE header for P1 in a small plastic bag for use on the UI board).
+- **P7:** The same as for P1 applies to P7. There is no certain recommendation for this header, but it makes sense to solder it the same way as P1.
 
 So you have to decide what to do with P1 and P7 for YOUR mcHF.
 
-If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. Let's have a short look at P8: This 2x2-pin header in the middle of both boards seems to make no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
+If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. Let's have a short look at **P8**: This 2x2-pin header in the middle of both boards seems to make no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
 1. As another stabilizing "distance holder" between both boards (like P1 and P7).
 2. For modifications: if you need up to 4 additional electrical connections between UI and RF board, you could lead them over P8.
 
-The jumper P6 is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. You have the choice ...
+The jumper **P6** is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. You have the choice ...
 
 #### UI Board - Front Side ####
 The finished UI board front side (still without LCD) should look like this picture.
@@ -144,13 +144,13 @@ These are the soldered parts:
 - A red LED LD2
 - Two female precision headers 2mm 20-pin (for LCD1 socket)
 
-Soldering the SMD buttons and encoders is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) later. There are other possibilities to mount the LCD than with the shown female precision headers, have a look at [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-lcd)!
+Soldering the **SMD buttons and encoders** is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) later. There are other possibilities to mount the LCD than with the shown female precision headers, have a look at [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-lcd)!
 
-The LEDs have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the enclosure is to mark the 7 mm on the LEDs wires, solder only ONE wire of each LED (longer wire is +) in the marked distance to the UI board, cut the LED wires to 3 mm on the UI board back side, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. HINT: While you're at it measure the distance between the mounted UI board and the enclosure's front plate. This will be useful later to mount the LCD. I measured 9,5 mm here. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins.
+The **LEDs** have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the enclosure is to mark the 7 mm on the LEDs wires, solder only ONE wire of each LED (longer wire is +) in the marked distance to the UI board, cut the LED wires to 3 mm on the UI board back side, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. HINT: While you're at it measure the distance between the mounted UI board and the enclosure's front plate. This will be useful later to mount the LCD. I measured 9,5 mm here. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins.
 
 Done (and by the way already learned to mount the whole radio)!
 
-Plug P4 (MCU direct programming/debugging connector) stays unpopulated for now.
+Plug **P4** (MCU direct programming/debugging connector) stays unpopulated for now.
 
 ##### Mounting the LCD #####
 You'll find many forum threads dealing with mounting the mcHF LCD. The following picture shows the height of the two male header strips of the HY28B LCD.
@@ -204,20 +204,20 @@ These are the soldered parts of Part 1:
 - A transformer 1:1 T6 (2:2T bifilar on BN-43-202 ferrite core)
 - A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
 
-Since December 2018 U10 (MCP9801) is an optional part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the LO frequency in order to stabilize it. This calculation is supported by the firmware, so adding U10 is a good choice. If U10 is not detected automatically by the firmware, the LO correction function can be activated in the radio's settings with "TCXO On". Then the temperature (°C or F) will be shown in the upper left corner of the LCD. If U10 is not populated or doesn't work properly, you will see "SENSOR!" in red in this area.
+Since December 2018 **U10** (MCP9801) is an optional part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the LO frequency in order to stabilize it. This calculation is supported by the firmware, so adding U10 is a good choice. If U10 is not detected automatically by the firmware, the LO correction function can be activated in the radio's settings with "TCXO On". Then the temperature (°C or F) will be shown in the upper left corner of the LCD. If U10 is not populated or doesn't work properly, you will see "SENSOR!" in red in this area.
 U10 will work best with a thermal coupling to U8. This can be done with a thin piece of copper or aluminium as shown in the 1st post [here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=330;start=30).
 Another possibility would be to mount U10 directly on top of U8, see [here](https://groups.io/g/mcHF/message/1554).
 
-Soldering the 4 plugs J1, J2, J3, P2 should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
+Soldering the 4 plugs **J1, J2, J3, P2** should be no problem. Your mcHF kit might contain a female SMA plug instead of the BNC plug P2 shown on the above picture.
 
-T1 (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the RX mixer section, which is easy to solder.
+**T1** (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the RX mixer section, which is easy to solder.
 
-The winding of T5 is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 2 turns with center tap on the secondary side, wound with enameled copper wire (CuL) 0,315 mm on a BN-43-2402 ferrite core.
+The winding of **T5** is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 2 turns with center tap on the secondary side, wound with enameled copper wire (CuL) 0,315 mm on a BN-43-2402 ferrite core.
 T5 is the central transformer of the PA driver section. Modifying this transformer T5 could possibly give more TX power. A recommendation for such a mod is named "RF-04-N-015" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. This mod (originally for the version 0.4 mcHF boards) implements another winding of T5 (5:2-2T with CuL 0,3 mm).
 
 HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, calibrated and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects._
 
-The winding of T6 is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
+The winding of **T6** is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
 TBW
 
