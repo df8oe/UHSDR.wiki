@@ -75,7 +75,7 @@ If you are now waiting for some additional parts to arrive, you have plenty of t
 
 Here my recommendation:
 - [Chris' Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
-- From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. A necessary document here is "transformers_winding.pdf".
+- From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. Necessary documents here are "transformers_winding.pdf" and "LPF Torroid winding guide.pdf".
 - Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary modifications, mostly relevant for the older mcHF versions.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
 - Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
@@ -217,7 +217,7 @@ T5 is the central transformer of the PA driver section. Modifying this transform
 
 **HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
 
-The choke **RFC8** is a part of the PA section and has one turn of enameled copper wire (CuL) 0,450 mm on a BN-43-2402 ferrite core, if you look at page 9 of the RF board schematic. The "LPF Torroid winding guide.pdf" document mentions 3-4 windings for RFC8. So with the "standard" PA design anything between 1 and 4 turns should be ok for RFC8. This choke is a small RF resistor and there are some mods for it: The suggestions reach from "1 turn" to "as many turns as possible". There is no proof whether any of these mods improves anything.
+The choke **RFC8** is a part of the PA section and has one turn of enameled copper wire (CuL) 0,450 mm on a BN-43-2402 ferrite core, if you look at page 9 of the RF board schematic. The "LPF Torroid winding guide.pdf" document mentions 3-4 turns for RFC8. So with the "standard" PA design anything between 1 and 4 turns should be ok for RFC8. This choke is a small RF resistor and there are some mods for it: The suggestions reach from "1 turn" to "as many turns as possible". There is no proof whether any of these mods improves anything.
 
 The winding of **T6** is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound bifilar with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
