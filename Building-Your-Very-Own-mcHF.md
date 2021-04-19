@@ -14,7 +14,7 @@ The original bill of materials (BOM) references parts from the electronics suppl
 
 ## Soldering and Assembly ##
 
-This section describes the assembly of the mcHF kit bought 2021 from Chris (M0NKA), SMD parts soldered, with metal enclosure. The kit is the actual version 0.6.3 (UI board: 11 March 2019, RF board: 25 March 2019) with green boards.
+This section describes the assembly of the **mcHF** kit bought 2021 from **Chris (M0NKA)**, SMD parts soldered, with metal enclosure. The kit is the actual **version 0.6.3** (UI board: 11 March 2019, RF board: 25 March 2019) with green boards.
 
 ### What you get and what you'll need ###
 The mcHF 0.6.3 kit comes well packed and contains:
@@ -83,7 +83,7 @@ Here my recommendation:
 - ... of course this [Wiki](https://github.com/df8oe/UHSDR/wiki) ...!
 
 ### Preparing the Metal Shield ###
-If you are still waiting for necessary parts, you could start working on the metal shield plate, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
+If you are still waiting for necessary parts, you could start working on the **metal shield plate**, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
 The following picture shows the "ready to use" metal shield.
 
 ![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
@@ -144,7 +144,7 @@ These are the soldered parts:
 - A red LED LD2
 - Two female precision headers 2mm 20-pin (for LCD1 socket)
 
-Soldering the **SMD buttons and encoders** is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) later. There are other possibilities to mount the LCD than with the shown female precision headers, have a look at [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-lcd)!
+Soldering the **SMD buttons and encoders** is easy,- of course you don't have to use a type with button for E3 as shown in the picture, if you don't plan to install the [ATU](https://github.com/df8oe/UHSDR/wiki/Supported-Hardware#mchf-autotuner-add-on-board-by-alexey-ut0um) later. There are other possibilities to mount the LCD than with the shown **female precision headers**, have a look at [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-lcd)!
 
 The **LEDs** have to be mounted in a certain height above the UI board. As a rule of thumb there should be 7 mm between the UI board and the LED's plastic body. The best way I found to mount the LEDs fitting into their holes in the enclosure is to mark the 7 mm on the LEDs wires, solder only ONE wire of each LED (longer wire is +) in the marked distance to the UI board, cut the LED wires to 3 mm on the UI board back side, mount both boards with metal shield plate into the enclosure as if they were ready to use (with all screws and nuts). Then close the enclosure's front plate and bend the LEDs to fit in their holes. HINT: While you're at it measure the distance between the mounted UI board and the enclosure's front plate. This will be useful later to mount the LCD. I measured 9,5 mm here. Now unmount the UI board (and all other parts) without touching the LEDs and solder the 2nd pins.
 
@@ -153,7 +153,7 @@ Done (and by the way already learned to mount the whole radio)!
 Plug **P4** (MCU direct programming/debugging connector) stays unpopulated for now.
 
 ##### Mounting the LCD #####
-You'll find many forum threads dealing with mounting the mcHF LCD. The following picture shows the height of the two male header strips of the HY28B LCD.
+You'll find many forum threads dealing with mounting the mcHF **LCD**. The following picture shows the height of the two male header strips of the HY28B LCD.
 
 ![Display_MaleHeader](https://user-images.githubusercontent.com/63248534/111874727-cbaacc00-8996-11eb-95d7-29cf51c7e47a.jpg)
 <br>
