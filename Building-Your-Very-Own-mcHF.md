@@ -128,7 +128,7 @@ If you have populated the above parts, you'll still see some empty soldering foo
 1. As another stabilizing "distance holder" between both boards (like P1 and P7).
 2. For modifications: if you need up to 4 additional electrical connections between UI and RF board, you could lead them over P8.
 
-The jumper **P6** is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. You have the choice ...
+The jumper **P6** is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. This recommendation is called "UI-04-N-020" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. You have the choice ...
 
 #### UI Board - Front Side ####
 The finished UI board front side (still without LCD) should look like this picture.
