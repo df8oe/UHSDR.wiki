@@ -219,11 +219,12 @@ T5 is the central transformer of the PA driver section. Modifying this transform
 
 The choke RFC8 is a part of the PA section and has one turn of enameled copper wire (CuL) 0,450 mm on a BN-43-2402 ferrite core, if you look at page 9 of the RF board schematic. The "LPF Torroid winding guide.pdf" document mentions 3-4 windings for RFC8. So with the "standard" PA design anything between 1 and 4 turns should be ok for RFC8. This choke is a small RF resistor and there are some mods for it: The suggestions reach from "1 turn" to "as many turns as possible". There is no proof whether any of these mods improves anything.
 
-The winding of **T6** is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
+The winding of **T6** is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound bifilar with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
 The winding of **T7** is described in chapter "Winding of T7 (original mcHF transformer)" in the "transformers_winding.pdf" document. T7 has 2 turns on the primary and 3 turns on the secondary side, wound with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
 
 Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years in order to reach more TX power.
+
 TBW
 
 ##### Part 2 #####
