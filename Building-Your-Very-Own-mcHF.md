@@ -225,8 +225,14 @@ The winding of **T7** is described in chapter "Winding of T7 (original mcHF tran
 
 Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years (for different mcHF board versions!) in order to reach more TX power and/or to improve signal quality.
 
+If we talk about the options to modify the mcHF PA, we must first clarify what we are talking about. The following picture shows 3 schematic versions of the PA.
+
 ![mcHF_PA_0 6 3_w](https://user-images.githubusercontent.com/63248534/115393379-e95f9100-a1e1-11eb-918b-4674165de62a.PNG)
 <br>
+
+The left part of the picture "PA Schematic" is copied from the original version 0.6.3 schematic. This is a "principle schematic" used to route the RF board PCB with T6 and T7 with center tap.
+In the middle of the picture "PA Standard" you see the standard PA schematic with P6, P7 realized as described above. This is the PA you get when you follow this article and Chris' recommendations for a "Standard mcHF".
+The right part of the picture "PA Symmetrical" is also a "principle schematic" showing the main modification: the PA is rebuilt in a symmetrical push-pull version.
 
 TBW
 
