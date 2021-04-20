@@ -237,6 +237,7 @@ The right part of the picture "PA Symmetrical" is also a "principle schematic" s
 Here are some links to PA modifications:
 - [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Here Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
 - [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf). Clint (KA7OEI) shows here on pages 7, 8 and 9, how he made his PA mod.
+- [T7_Measurements_M1BXF_030116.pdf](http://archive.retro.co.za/archive/YahooGroups/Attachments/M0NKA-mcHF/T7_Measurements_M1BXF_030116.pdf).
 
 TBW
 
