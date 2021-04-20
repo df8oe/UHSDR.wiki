@@ -215,8 +215,6 @@ Soldering the 4 plugs **J1, J2, J3, P2** should be no problem. Your mcHF kit mig
 The winding of **T5** is described in chapter "Winding of T5 (rev 0.5 and up)" in the "transformers_winding.pdf" document. T5 has 4 turns on the primary and 2 turns with center tap on the secondary side, wound with enameled copper wire (CuL) 0,315 mm on a BN-43-2402 ferrite core.
 T5 is the central transformer of the PA driver section. Modifying this transformer T5 could possibly give more TX power. A recommendation for such a mod is named "RF-04-N-015" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. This mod (originally for the version 0.4 mcHF boards) implements another winding of T5 (5:2-2T with CuL 0,3 mm).
 
-**HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
-
 The choke **RFC8** is a part of the PA section and has one turn of enameled copper wire (CuL) 0,450 mm on a BN-43-2402 ferrite core, if you look at page 9 of the RF board schematic. The "LPF Torroid winding guide.pdf" document mentions 3-4 turns for RFC8. So with the "standard" PA design anything between 1 and 4 turns should be ok for RFC8. This choke is a small RF resistor and there are some mods for it: The suggestions reach from "1 turn" to "as many turns as possible". User "Gab" reported [here](https://groups.io/g/mcHF/message/2339), that compared with a RFC8 with 1 turn a RFC8 with 3 turns resulted in 0,1 to 0,8 W more TX power. I think there is no certain proof, that RFC8 mods alone (without other PA mods) are useful. 
 
 The winding of **T6** is described in chapter "Winding of T6 (original mcHF transformer)" in the "transformers_winding.pdf" document. T6 has 2 turns on the primary and 2 turns on the secondary side, wound bifilar with enameled copper wire (CuL) 0,450 mm on a BN-43-202 ferrite core.
@@ -225,22 +223,23 @@ The winding of **T7** is described in chapter "Winding of T7 (original mcHF tran
 
 Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years (for different mcHF board versions!) in order to reach more TX power and/or to improve signal quality.
 
-If we talk about the options to modify the mcHF PA, we must first clarify what we are talking about. The following picture shows 3 schematic versions of the PA.
+If we discuss the options to modify the mcHF PA, we must first clarify what we are talking about. The following picture shows 3 schematic versions of the PA.
 
 ![mcHF_PA_0 6 3_w](https://user-images.githubusercontent.com/63248534/115393379-e95f9100-a1e1-11eb-918b-4674165de62a.PNG)
 <br>
 
-The left part of the picture "PA Schematic" is copied from the original version 0.6.3 schematic. This is a "principle schematic" obviously used to route the RF board PCB with T6 and T7 with center tap.
-In the middle of the picture "PA Standard" you see the standard PA schematic with RFC8, P6, P7 realized as described above. This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF.
-The right part of the picture "PA Symmetrical" is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
+The left part of the picture ***"PA Schematic"*** is copied from the original version 0.6.3 schematic. This is a "principle schematic" obviously used to route the RF board PCB with T6 and T7 with center tap.
+In the middle of the picture ***"PA Standard"*** you see the standard PA schematic with RFC8, P6, P7 realized as described above. _This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF._
+The right part of the picture ***"PA Symmetrical"*** is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
 
 Some links to "PA Symmetrical" modifications:
 - [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
 - [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf). Clint (KA7OEI) shows on pages 7, 8 and 9, how he made his PA mod.
 - [T7_Measurements_M1BXF_030116.pdf](http://archive.retro.co.za/archive/YahooGroups/Attachments/M0NKA-mcHF/T7_Measurements_M1BXF_030116.pdf). Gavin (M1BXF) compares the two above mods of Paolo and Clint.
-- [Here](https://groups.io/g/mcHF/message/2334) Karl (DK4ARL) shows his variant of the Paolo mod.
+- [Here](https://groups.io/g/mcHF/message/2334) Karl (DK4ARL) shows his PA mod variant.
+- ...
 
-TBW
+**HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
 
 ##### Part 2 #####
 
