@@ -235,7 +235,8 @@ In the middle of the picture "PA Standard" you see the standard PA schematic wit
 The right part of the picture "PA Symmetrical" is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
 
 Here are some links to PA modifications:
-- [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Here Paolo (IZ6MAF) describes his PA mod on pages 4, 5 and 6.
+- [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Here Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
+
 
 
 TBW
