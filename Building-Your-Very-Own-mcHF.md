@@ -230,7 +230,7 @@ If we discuss the options to modify the mcHF PA, we must first clarify what we a
 
 The left part of the picture ***"PA Schematic"*** is copied from the original version 0.6.3 schematic. This is a "principle schematic" obviously used to route the RF board PCB with T6 and T7 with center tap.
 In the middle of the picture ***"PA Standard"*** you see the standard PA schematic with RFC8, P6, P7 realized as described above. _This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF._
-The right part of the picture ***"PA Symmetrical"*** is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
+The right part of the picture ***"PA Symmetrical"*** is also a "principle schematic" showing the main modification: The PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
 
 Some links to "PA Symmetrical" modifications:
 - [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
