@@ -234,6 +234,10 @@ The left part of the picture "PA Schematic" is copied from the original version 
 In the middle of the picture "PA Standard" you see the standard PA schematic with RFC8, P6, P7 realized as described above. This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF.
 The right part of the picture "PA Symmetrical" is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
 
+Here are some links to PA modifications:
+[IZ6MAF_RF_TX_-_SWR_notes.doc](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.doc)
+
+
 TBW
 
 ##### Part 2 #####
