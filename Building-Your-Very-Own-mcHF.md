@@ -225,6 +225,9 @@ The winding of **T7** is described in chapter "Winding of T7 (original mcHF tran
 
 Both transformers **T6** and **T7** are belonging together and are important parts of the power amplifier (PA) section. Many mods of these transformers were suggested and published over the years (for different mcHF board versions!) in order to reach more TX power and/or to improve signal quality.
 
+![mcHF_PA_0 6 3_w](https://user-images.githubusercontent.com/63248534/115393379-e95f9100-a1e1-11eb-918b-4674165de62a.PNG)
+<br>
+
 TBW
 
 ##### Part 2 #####
