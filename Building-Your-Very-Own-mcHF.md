@@ -234,10 +234,11 @@ The left part of the picture "PA Schematic" is copied from the original version 
 In the middle of the picture "PA Standard" you see the standard PA schematic with RFC8, P6, P7 realized as described above. This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF.
 The right part of the picture "PA Symmetrical" is also a "principle schematic" showing the main modification: the PA is rebuilt as a symmetrical push-pull version. For this version T6 is no longer needed.
 
-Here are some links to PA modifications:
-- [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Here Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
-- [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf). Clint (KA7OEI) shows here on pages 7, 8 and 9, how he made his PA mod.
-- [T7_Measurements_M1BXF_030116.pdf](http://archive.retro.co.za/archive/YahooGroups/Attachments/M0NKA-mcHF/T7_Measurements_M1BXF_030116.pdf).
+Some links to "PA Symmetrical" modifications:
+- [IZ6MAF_RF_TX_-_SWR_notes.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/IZ6MAF_mcHF_RF_TX_-_SWR_notes.pdf). Paolo (IZ6MAF) describes his PA mod on pages 3, 4 and 5.
+- [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf). Clint (KA7OEI) shows on pages 7, 8 and 9, how he made his PA mod.
+- [T7_Measurements_M1BXF_030116.pdf](http://archive.retro.co.za/archive/YahooGroups/Attachments/M0NKA-mcHF/T7_Measurements_M1BXF_030116.pdf). Gavin (M1BXF) compares the two above mods of Paolo and Clint.
+
 
 TBW
 
