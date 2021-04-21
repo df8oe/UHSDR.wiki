@@ -239,7 +239,9 @@ Some links to "PA Symmetrical" modifications:
 - [Here](https://groups.io/g/mcHF/message/2334) Karl (DK4ARL) shows his PA mod variant.
 - ...
 
-**HINT: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
+HINT 1: The TX mixer (with T4) and PA driver (with T5) are also parts of the TX chain. Their mods will also have an influence on the PA! 
+
+**HINT 2: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
 
 ##### Part 2 #####
 
