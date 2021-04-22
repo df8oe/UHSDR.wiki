@@ -6,7 +6,7 @@ Builders of the mcHF should have access to a quality soldering iron.  Good tempe
 
 Soldering the main CPU and other multipin small form factor components can be accomplished using drag soldering techniques.  Chris has a great [video](https://www.youtube.com/watch?v=IlJGA8yfrwE) he put together specifically on soldering the STM32F407 to the mcHF.  Andreas DF8OE also has a [video](https://www.youtube.com/watch?v=6wA8F7sm8VI) - he shows a different method of soldering. The eevblog has an entire [series](https://www.youtube.com/watch?v=J5Sb21qbpEQ) on SMT soldering techniques with the drag solder technique covered in episode [#186](https://www.youtube.com/watch?v=b9FC9fAlfQE).
 
-After the winding of toroids it is necessary to remove the enamel from the wires in order to solder them to the PCB. Here is a [Howto](https://electronics.stackexchange.com/questions/53028/how-to-remove-enamel-from-wire).
+After the winding of toroids it is necessary to remove the enamel from the wires in order to solder them to the PCB. Here is a [howto](https://electronics.stackexchange.com/questions/53028/how-to-remove-enamel-from-wire).
 
 ## Ordering the parts and compiling a bill of materials (BOM)
 
