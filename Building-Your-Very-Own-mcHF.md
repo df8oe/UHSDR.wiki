@@ -252,8 +252,8 @@ The finished RF board back side (Parts 1 and 2) should look like this picture.
 <br>
 
 These are the soldered parts of Part 2:
-- 12 inductors L13..L24 (0,45 mm CuL wire on T37-2 toroids)
-- Two transformers T2, T3 (0,45 mm CuL and RG-316 coax wire on FT50-43 toroids)
+- 12 inductors L13..L24 (0,45 mm CuL wire on T37-2 ferrite toroids)
+- Two transformers T2, T3 (0,45 mm CuL and RG-316 coax wire on FT-50-43 ferrite toroids)
 - A relais K1 (SMD G6KU-2FY_3DC)
 - A voltage regulator U3 (LM2941CT)
 - A voltage regulator U4 (MC7805BTG)
