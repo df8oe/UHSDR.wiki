@@ -261,6 +261,19 @@ These are the soldered parts of Part 2:
 
 The neon lamp **DS1** will be soldered later on the RF board front side.
 
+###### Lowpass Filters (LPF) ######
+
+TBW
+
+###### SWR/PWR Meter ######
+
+TBW
+
+###### Voltage Regulators ######
+
+TBW
+
+###### MOSFET Transistors ######
 
 TBW
 
