@@ -248,15 +248,18 @@ HINT 1: The TX mixer (with T4) and PA driver (with T5) are also parts of the TX 
 ##### Part 2 #####
 The finished RF board back side (Part 1 and 2) should look like this picture.
 
-These are the soldered parts of Part 1:
-- 12 toroids (inductors) L13..L24
-- Two transformers T2, T3
-- A relais K1
-- A voltage regulator U3
-- A voltage regulator U4
-- Two MOSFET transistors Q5, Q6
+==> Missing picture (will follow soon, I hope...) <==
+<br>
 
-The lamp DS1 will be soldered on the RF board front side.
+These are the soldered parts of Part 2:
+- 12 toroids (inductors) L13..L24 (0,45 mm CuL wire on T37-2 ferrite toroids)
+- Two transformers T2, T3 (0,45 mm CuL and coax wire on FT50-43 toroids)
+- A relais K1 (SMD, G6KU-2FY_3DC)
+- A voltage regulator U3 (LM2941CT)
+- A voltage regulator U4 (MC7805BTG)
+- Two MOSFET transistors Q5, Q6 (RD16HHF1)
+
+The neon lamp **DS1** will be soldered later on the RF board front side.
 
 
 TBW
