@@ -269,7 +269,7 @@ TBW
 
 TBW
 
-###### Voltage Regulators ######
+###### DC Power Supply ######
 
 TBW
 
