@@ -246,15 +246,15 @@ HINT 1: The TX mixer (with T4) and PA driver (with T5) are also parts of the TX 
 **HINT 2: _My recommendation is to build all transformers first at all as suggested! If your mcHF is running, adjusted and tested with all functions, you can decide later to make mods, if you are not satisfied with certain aspects. Then every future mod has to prove, whether it implements these aspects better than the "stock mcHF" without worsening other properties of the radio._**
 
 ##### Part 2 #####
-The finished RF board back side (Part 1 and 2) should look like this picture.
+The finished RF board back side (Parts 1 and 2) should look like this picture.
 
-==> Missing picture (will follow soon, I hope...) <==
+==> Missing picture (... will follow soon, I hope ...) <==
 <br>
 
 These are the soldered parts of Part 2:
-- 12 toroids (inductors) L13..L24 (0,45 mm CuL wire on T37-2 ferrite toroids)
-- Two transformers T2, T3 (0,45 mm CuL and coax wire on FT50-43 toroids)
-- A relais K1 (SMD, G6KU-2FY_3DC)
+- 12 inductors L13..L24 (0,45 mm CuL wire on T37-2 toroids)
+- Two transformers T2, T3 (0,45 mm CuL and RG-316 coax wire on FT50-43 toroids)
+- A relais K1 (SMD G6KU-2FY_3DC)
 - A voltage regulator U3 (LM2941CT)
 - A voltage regulator U4 (MC7805BTG)
 - Two MOSFET transistors Q5, Q6 (RD16HHF1)
