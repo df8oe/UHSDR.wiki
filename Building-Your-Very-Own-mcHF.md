@@ -305,8 +305,7 @@ Now let's start to wind all 12 inductors! Please watch the mentioned [mcHF Build
 TBW
 
 ###### SWR/PWR Meter ######
-
-TBW
+Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:44m.
 
 ###### DC Power Supply ######
 
