@@ -300,6 +300,7 @@ The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are 
 - L20: 0,32 uH - 9T
 - L24: 0,26 uH - 8T
 
+Now let's start to wind all 12 inductors! Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 09:44m.
 
 TBW
 
