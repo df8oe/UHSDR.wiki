@@ -302,10 +302,16 @@ The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are 
 
 Now let's start to wind all 12 inductors! Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 09:44m.
 
+HINT 1: Use the number of turns of the above list, NOT the number of turns mentioned in the video!
+
+HINT 2: If you have the equipment and want to measure the LPFs' function, then DON'T solder the toroids definitely to the RF board and follow the next section "Measuring the LPFs"! Else you can solder the toroids and may skip the next section.
+
+####### Measuring the LPFS #######
+
 TBW
 
 ###### SWR/PWR Meter ######
-Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:44m.
+Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:47m.
 
 ###### DC Power Supply ######
 
