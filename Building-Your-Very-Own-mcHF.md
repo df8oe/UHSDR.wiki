@@ -296,9 +296,9 @@ HINT 1: Use the number of turns of the above list, NOT the number of turns menti
 HINT 2: If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section "Measuring the LPFs"! Else you can solder the toroids as shown in the video and may skip the next section.
 
 ###### Measuring the LPFs ######
-First of all: you don't have to test the properties of the LPFs. You can wind all toroids with the turns Chris defined in his documents, e.g. the schematic. Without any testing I found 2 LPFs completely as intended and the other 2 with only slight deviations.
+First of all: _You don't have to test the properties of the LPFs. You can wind all toroids with the turns Chris defined in his documents, e.g. the schematic. Without any testing I found 2 LPFs completely as intended and the other 2 with only slight deviations._
 
-But if you want to be sure, that your LPFs are fine, a good way to measure RF filters is to use a VNA (Vektor Network Analyzer). A simple and cheap VNA is the NanoVNA. It is sold for ...
+But if you want to be sure, that your LPFs are fine, a good way to measure RF filters is to use a VNA (Vektor Network Analyzer). A simple and low-priced VNA is the [NanoVNA](https://nanovna.com/). 
 
 ![mcHF_LPF_80m_w](https://user-images.githubusercontent.com/63248534/115965705-a4fa2b00-a52a-11eb-9037-167b45287a05.jpg)
 <br>
