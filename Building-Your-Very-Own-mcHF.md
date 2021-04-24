@@ -179,7 +179,7 @@ HINT 1: For options 2 and 3 you have to shorten the LCD's header pins to fit int
 
 HINT 2: Here I often mentioned 9,5 mm as the height between UI board and the enclosure's front panel. This measured height can only be reached with the newer UI and RF boards delivered, which are 1,0 mm thick. Earlier boards were thicker (about 1,5 mm). With those boards you will probably measure the maximum height for the LCD in the enclosure as 8,0..8,5 mm. In this case the above options 2 and 3 will perhaps not function as described. What to do? It is possible to use option 3 and file the female precision headers down to about 3,2 mm (in total minus 1,0 mm). Then the LCD with socket should also fit into your enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this method beginning at 1h 52m.
 
-<br><br>
+<br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the complete soldering of the UI board, beginning at 1h 20m.
 
 Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
@@ -206,7 +206,7 @@ These are the soldered parts of Part 1:
 - A transformer 1:1 T6 (2:2T bifilar on BN-43-202 ferrite core)
 - A transformer 2:3 T7 (2:3T on BN-43-202 ferrite core)
 
-Since December 2018 **U10** (MCP9801) is an optional part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the LO frequency in order to stabilize it. This calculation is supported by the firmware, so adding U10 is a good choice. If U10 is not detected automatically by the firmware, the LO correction function can be activated in the radio's settings with "TCXO On". Then the temperature (°C or F) will be shown in the upper left corner of the LCD. If U10 is not populated or doesn't work properly, you will see "SENSOR!" in red in this area.
+Since December 2018 **U10** (MCP9801) is an optional part of the mcHF kit and the mcHF will work without U10. The task of U10 is to measure the temperature of U8, the local oszillator (LO). The temperature can be used to calculate a temperature-dependant correction value for the LO frequency in order to stabilize it, see this [test](https://groups.io/g/mcHF/message/1571). This calculation is supported by the firmware, so adding U10 is a good choice. If U10 is not detected automatically by the firmware, the LO correction function can be activated in the radio's settings with "TCXO On". Then the temperature (°C or F) will be shown in the upper left corner of the LCD. If U10 is not populated or doesn't work properly, you will see "SENSOR!" in red in this area.
 U10 will work best with a thermal coupling to U8. This can be done with a thin piece of copper or aluminium as shown in the 1st post [here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=330;start=30).
 Another possibility would be to mount U10 directly on top of U8, see [here](https://groups.io/g/mcHF/message/1554).
 
