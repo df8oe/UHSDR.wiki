@@ -178,8 +178,7 @@ If you have a height in your enclosure of 9,5 mm for the display, option 3 is th
 HINT 1: For options 2 and 3 you have to shorten the LCD's header pins to fit into the socket. After the shortening sometimes the LCD cannot be pushed into the socket. If you look at the LCD header pins on the above picture, you'll see them a bit sharpened at the top. If you file the shortened pins the same way, the LCD will fit into the socket easily. In addition it can be helpful for the precision headers to push a single wire (about 0,3 mm diameter) once into each female contact. Be very careful to clean the LCD from the swarf after filing, especially between the header pins!
 
 HINT 2: Here I often mentioned 9,5 mm as the height between UI board and the enclosure's front panel. This measured height can only be reached with the newer UI and RF boards delivered, which are 1,0 mm thick. Earlier boards were thicker (about 1,5 mm). With those boards you will probably measure the maximum height for the LCD in the enclosure as 8,0..8,5 mm. In this case the above options 2 and 3 will perhaps not function as described. What to do? It is possible to use option 3 and file the female precision headers down to about 3,2 mm (in total minus 1,0 mm). Then the LCD with socket should also fit into your enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this method beginning at 1h 52m.
-
-<br>
+<br><br>
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the complete soldering of the UI board, beginning at 1h 20m.
 
 Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
