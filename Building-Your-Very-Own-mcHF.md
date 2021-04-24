@@ -271,19 +271,34 @@ The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are 
 
 1. 80m:
 
-**L13, L17 and L21** are the inductors for the 80 m LPF.
+**L13, L17 and L21** are the inductors for the 80m LPF.
+- L13: 2,4 uH - 24T
+- L17: 3 uH - 27T
+- L21: 2,4 uH - 24T
 
 2. 40m:
 
-**L14, L18 and L22** are the inductors for the 80 m LPF.
+**L14, L18 and L22** are the inductors for the 40m LPF.
+- L14: 1,4 uH - 19T
+- L18: 1,7 uH - 21T
+- L22: 1,4 uH - 19T
+
 
 3. 20/30m:
 
-**L15, L19 and L23** are the inductors for the 80 m LPF.
+**L15, L19 and L23** are the inductors for the 20/30m LPF.
+- L15: 0,58 uH - 12T
+- L19: 0,78 uH - 14T
+- L23: 0,58 uH - 12T
+
 
 4. 10..17m:
 
-**L16, L20 and L24** are the inductors for the 80 m LPF.
+**L16, L20 and L24** are the inductors for the 10..17m LPF.
+- L16: 0,26 uH - 8T
+- L20: 0,32 uH - 9T
+- L24: 0,26 uH - 8T
+
 
 TBW
 
