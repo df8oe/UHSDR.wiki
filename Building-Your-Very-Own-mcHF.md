@@ -269,31 +269,20 @@ The neon lamp **DS1** will be soldered later on the RF board front side.
 ###### Lowpass Filters (LPF) ######
 The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are four LPFs for the 80m, 40m, 20/30m and 10..17m bands. The inductors (3 for each LPF) have to be wound on T37-2 toroids with CuL 0,315mm. You'll find the number of turns for each inductor on page 5 of the RF board schematic.
 
-1. 80m LPF:
-
 **L13, L17 and L21** are the inductors for the 80m LPF.
 - L13: 2,4 uH - 24T
 - L17: 3,0 uH - 27T
 - L21: 2,4 uH - 24T
-
-
-2. 40m LPF:
 
 **L14, L18 and L22** are the inductors for the 40m LPF.
 - L14: 1,4 uH - 19T
 - L18: 1,7 uH - 21T
 - L22: 1,4 uH - 19T
 
-
-3. 20/30m LPF:
-
 **L15, L19 and L23** are the inductors for the 20/30m LPF.
 - L15: 0,58 uH - 12T
 - L19: 0,78 uH - 14T
 - L23: 0,58 uH - 12T
-
-
-4. 10..17m LPF:
 
 **L16, L20 and L24** are the inductors for the 10..17m LPF.
 - L16: 0,26 uH - 8T
@@ -306,7 +295,7 @@ HINT 1: Use the number of turns of the above list, NOT the number of turns menti
 
 HINT 2: If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section "Measuring the LPFs"! Else you can solder the toroids as shown in the video and may skip the next section.
 
-Measuring the LPFs
+###### Measuring the LPFs ######
 
 
 
