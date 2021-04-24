@@ -267,6 +267,23 @@ These are the soldered parts of Part 2:
 The neon lamp **DS1** will be soldered later on the RF board front side.
 
 ###### Lowpass Filters (LPF) ######
+The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are four LPFs for the 80m, 40m, 20/30m and 10..17m band. The inductors (3 for each LPF) have to be wound on T37-2 toroids with CuL 0,450mm.
+
+1. 80m:
+
+**L13, L17 and L21** are the inductors for the 80 m LPF.
+
+2. 40m:
+
+**L14, L18 and L22** are the inductors for the 80 m LPF.
+
+3. 20/30m:
+
+**L15, L19 and L23** are the inductors for the 80 m LPF.
+
+4. 10..17m:
+
+**L16, L20 and L24** are the inductors for the 80 m LPF.
 
 TBW
 
