@@ -297,7 +297,8 @@ HINT 2: If you have the equipment and want to measure the LPFs' function after w
 
 ###### Measuring the LPFs ######
 
-
+![mcHF_LPF_80m_w](https://user-images.githubusercontent.com/63248534/115965705-a4fa2b00-a52a-11eb-9037-167b45287a05.jpg)
+<br>
 
 TBW
 
