@@ -307,7 +307,9 @@ The picture below shows the setup of the measurements with NanoVNA, example: 80m
 <br>
 
 These are the steps to measure the 80m band LPF:
-- Solder the toroids L13, L17, L21 ...
+- Solder the toroids L13, L17, L21 to their positions as shown on the left side of the picture.
+- Solder the NanoVNA wires CH0, CH1 and GND to the positions on the RF board front side as shown on the lower right side of the picture. 
+- 
 TBW
 
 ###### SWR/PWR Meter ######
