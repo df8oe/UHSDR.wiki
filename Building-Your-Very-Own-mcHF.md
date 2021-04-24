@@ -257,7 +257,7 @@ The finished RF board back side (Parts 1 and 2) should look like this picture.
 <br>
 
 These are the soldered parts of Part 2:
-- 12 inductors L13..L24 (0,45 mm CuL wire on T37-2 ferrite toroids)
+- 12 inductors L13..L24 (0,315 mm CuL wire on T37-2 ferrite toroids)
 - Two transformers T2, T3 (0,45 mm CuL and RG-316 coax wire on FT-50-43 ferrite toroids)
 - A relais K1 (SMD G6KU-2FY_3DC)
 - A voltage regulator U3 (LM2941CT)
@@ -267,7 +267,7 @@ These are the soldered parts of Part 2:
 The neon lamp **DS1** will be soldered later on the RF board front side.
 
 ###### Lowpass Filters (LPF) ######
-The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are four LPFs for the 80m, 40m, 20/30m and 10..17m band. The inductors (3 for each LPF) have to be wound on T37-2 toroids with CuL 0,315mm. You'll find the number of turns for each inductor on page 5 of the RF board schematic.
+The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are four LPFs for the 80m, 40m, 20/30m and 10..17m bands. The inductors (3 for each LPF) have to be wound on T37-2 toroids with CuL 0,315mm. You'll find the number of turns for each inductor on page 5 of the RF board schematic.
 
 1. 80m LPF:
 
