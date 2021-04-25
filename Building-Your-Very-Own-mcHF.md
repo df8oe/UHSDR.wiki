@@ -322,8 +322,8 @@ So all LPFs can be measured the same way with these parameters:
 - 20/30m: sweep range 10 MHz to 30 MHz, desired cutoff frequency 16 MHz
 - 10..17m: sweep range 10 MHz to 70 MHz, desired cutoff frequency 33 MHz
 
-Now what to do, if the measured cutoff frequency far off the desired cutoff frequency?
-As I measured my 80m LPF for the first time, the cutoff frequency was about 4,8 MHz. So I removed 1 turn of each toroid (L13: 23T, L17: 26T, L21: 23T,- you can count these number of turns on the picture abowe!) and repeated the measurement. Now the desired cutoff frequency could be reached.
+Now what to do, if the measured cutoff frequency is far off the desired cutoff frequency?
+As I measured my 80m LPF for the first time, the cutoff frequency was about 4,8 MHz. So I removed 1 turn of each toroid (L13: 23T, L17: 26T, L21: 23T,- you can count these number of turns on the picture above!) and repeated the measurement. Now the desired cutoff frequency could be reached.
 
 So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then reapeat the measurement. This way you should be able to reach the desired value for each LPF.
 
