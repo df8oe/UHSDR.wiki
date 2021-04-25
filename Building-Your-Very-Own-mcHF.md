@@ -325,7 +325,7 @@ So all LPFs can be measured the same way with these parameters:
 Now what to do, if the measured cutoff frequency is far off the desired cutoff frequency?
 As I measured my 80m LPF for the first time, the cutoff frequency was about 4,8 MHz. So I removed 1 turn of each toroid (L13: 23T, L17: 26T, L21: 23T,- you can count these number of turns on the picture above!) and repeated the measurement. Now the desired cutoff frequency could be reached.
 
-So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then reapeat the measurement with the turns of all toroids spread over about 2/3 of the toroid's diameter (default). This way you should be able to reach the desired value for each LPF.
+So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then reapeat the measurement with the turns of all toroids spread over about 2/3 of the toroid's diameter (default). This way you should be able to reach the desired value for each LPF. Then solder all toroids to the RF board.
 
 ###### SWR/PWR Meter ######
 Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:47m.
