@@ -291,7 +291,9 @@ The 12 inductors **L13..L24** are parts of the lowpass filters (LPF). There are 
 
 Now let's start to wind all 12 inductors! Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 09:44m.
 
-HINT: Use the number of turns of the above list, NOT the number of turns mentioned in the video!
+HINT 1: The number of turns of a toroid are all turns to be counted at the INSIDE of the toroid!
+
+HINT 2: Use the number of turns of the above list, NOT the number of turns mentioned in the video!
 
 If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section "Measuring the LPFs"! Else you can solder the toroids as shown in the video and may [skip the next section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#swrpwr-meter).
 
@@ -320,7 +322,10 @@ So all LPFs can be measured the same way with these parameters:
 - 20/30m: sweep range 10 MHz to 30 MHz, desired cutoff frequency 16 MHz
 - 10..17m: sweep range 10 MHz to 70 MHz, desired cutoff frequency 33 MHz
 
-TBW
+Now what to do, if the measured cutoff frequency far off the desired cutoff frequency?
+As I measured my 80m LPF for the first time, the cutoff frequency was about 4,8 MHz. So I removed 1 turn of each toroid (L13: 23T, L17: 26T, L21: 23T,- you can count these number of turns on the picture abowe!) and repeated the measurement. Now the desired cutoff frequency could be reached.
+
+So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then reapeat the measurement. This way you should be able to reach the desired value for each LPF.
 
 ###### SWR/PWR Meter ######
 Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:47m.
