@@ -309,15 +309,16 @@ The picture below shows the setup of the measurements with NanoVNA, example: 80m
 These are the steps to measure the 80m band LPF:
 - Solder the toroids L13, L17, L21 to their positions as shown on the left side of the picture.
 - Calibrate the NanoVNA for a sweep range of 1 MHz to 10 MHz.
-- Solder the NanoVNA measuring wires CH0, CH1 and GND to the positions for the 80m band on the RF board front side as shown on the lower right side of the picture. 
+- Solder the NanoVNA measuring wires CH0, CH1 and GND to the positions for the 80m band on the RF board front side as shown on the lower middle and right side of the picture. 
 - Start the S21 measurement.
 - Identify the -3dB value on the S21 curve and read the frequency of this "cutoff point".
 - For the 80m LPF the cutoff frequency should be 5 MHz, see the S21 printout on the upper right side of the picture (green marker).
 
-The other LPFs can be measured the same way:
-- 40m: sweep range 1 MHz to 15 MHz, cutoff frequency 8 MHz
-- 20/30m: sweep range 10 MHz to 30 MHz, cutoff frequency 16 MHz
-- 10..17m: sweep range 10 MHz to 70 MHz, cutoff frequency 33 MHz
+So all LPFs can be measured the same way with these parameters:
+- 80m: sweep range 1 MHz to 10 MHz, desired cutoff frequency 5 MHz
+- 40m: sweep range 1 MHz to 15 MHz, desired cutoff frequency 8 MHz
+- 20/30m: sweep range 10 MHz to 30 MHz, desired cutoff frequency 16 MHz
+- 10..17m: sweep range 10 MHz to 70 MHz, desired cutoff frequency 33 MHz
 
 TBW
 
