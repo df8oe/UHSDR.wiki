@@ -299,7 +299,7 @@ HINT 2: If you have the equipment and want to measure the LPFs' function after w
 First of all: _You don't have to test the properties of the LPFs. You can wind all toroids with the turns Chris defined in his documents, e.g. the schematic. Without any modification I found 2 LPFs completely as intended and the other 2 with only slight deviations._
 
 But if you want to be sure, that the LPFs (with your self-wound toroids) are fine, a good way to measure RF filters is to use a VNA (Vektor Network Analyzer). A simple and low-priced VNA is the [NanoVNA](https://nanovna.com/). Of course: if you own a professional, expensive VNA, you may use it as well. ;-)  
-I will not write a "how to use a VNA" here, but learning to measure with the NanoVNA is quite easy and help can be found on the net.
+I will not write a "how to use a VNA" here, but learning to measure with the NanoVNA is quite easy and [help](https://www.youtube.com/watch?v=F17mN5uuzGY) can be found on the net.
 
 The picture below shows the setup of the measurements with NanoVNA, example: 80m band LPF.
 
