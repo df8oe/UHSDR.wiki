@@ -330,7 +330,8 @@ HINT: _The mcHF will also work with an 80m LPF cutoff frequency of 4,8 MHz._
 So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then repeat the measurement with all turns of the toroids spread again over about 2/3 of the toroid's diameter (default!). This way you should be able to reach the desired value for each LPF. Then solder all toroids to the RF board.
 
 ###### SWR/PWR Meter ######
-Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:47m.
+The two transformers **T2** and **T3** are the main parts of the SWR/PWR Meter. They have to be wound on FT-50-43 ferrite toroids with 0,45 mm CuL and RG-316 coax wire. First have a look at pages 10, 11 of the "mcHF_board_modifications_20150928.pdf" document. The picture on page 10 "Winding 'sense' details of T2 and T3" shows, that T2 and T3 both have 10 "secondary" turns of CuL 0,45mm, BUT _T3 is wound clockwise and T2 counterclockwise_. So take care that you wind T2 and T3 exactly as shown on that picture! The "primary" side of both toroids consists of only 1 turn of RG-316 coax wire as shown on page 11 of the mentioned document.
+Other than shown on the pictures of page 11, I would mount T2 and T3 LYING on the RF board (like L13..L24), because then the optional ATU will fit into the enclosure below the RF board.
 
 ###### DC Power Supply ######
 
