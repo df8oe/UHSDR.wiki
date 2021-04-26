@@ -327,7 +327,7 @@ As I measured my 80m LPF for the first time, the cutoff frequency was about 4,8 
 
 HINT: _The mcHF will also work with an 80m LPF cutoff frequency of 4,8 MHz._
 
-So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then repeat the measurement with the turns of all toroids spread again over about 2/3 of the toroid's diameter (default!). This way you should be able to reach the desired value for each LPF. Then solder all toroids to the RF board.
+So if the cutoff frequency is way off, the first thing you can do is to spread or condense the turns on your toroids. If you cannot reach the desired cutoff frequency with this method, you can try to reduce the turns of all 3 toroids by 1 turn, if the measured cutoff freqency was too low. Then repeat the measurement with all turns of the toroids spread again over about 2/3 of the toroid's diameter (default!). This way you should be able to reach the desired value for each LPF. Then solder all toroids to the RF board.
 
 ###### SWR/PWR Meter ######
 Please watch the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) first. It shows the toroid winding, beginning at 0h 21:47m.
