@@ -301,7 +301,7 @@ If you have the equipment and want to measure the LPFs' function after winding t
 First of all: _You don't have to test the properties of the LPFs. You can wind all toroids with the turns Chris defined in his documents, e.g. the schematic. Without any modification I found 2 LPFs completely as intended and the other 2 with only slight deviations._
 
 But if you want to be sure, that the LPFs (with your self-wound toroids) are fine, a good way to measure RF filters is to use a VNA (Vektor Network Analyzer). A simple and low-priced VNA is the [NanoVNA](https://nanovna.com/). Of course: if you own a professional, expensive VNA, you may use it as well. ;-)  
-I will not write a "how to use a VNA" here, but learning to measure with the NanoVNA is quite easy and [help](https://www.youtube.com/watch?v=F17mN5uuzGY) can be found on the net.
+I will not write a "how to use a VNA" here, but learning to measure with the NanoVNA is quite easy and a help [video](https://www.youtube.com/watch?v=F17mN5uuzGY) can be found on the net.
 
 The picture below shows the setup of the measurements with NanoVNA, example: 80m band LPF.
 
@@ -314,7 +314,7 @@ These are the steps to measure the 80m band LPF:
 - Solder the NanoVNA measuring wires CH0, CH1 and GND to the positions for the 80m band on the RF board front side as shown on the lower middle and right side of the picture. 
 - Start the S21 measurement.
 - Identify the _-3dB value_ on the S21 lowpass curve and read the frequency of this "cutoff point".
-- For the 80m LPF the cutoff frequency should be 5 MHz, see the S21 printout on the upper right side of the picture (green marker).
+- For the 80m LPF the cutoff frequency should be 5 MHz, see the S21 printout (derived from the [NanoVNASaver](https://nanovna.com/?page_id=90) program) on the upper right side of the picture (green marker).
 
 So all LPFs can be measured the same way with these parameters:
 - 80m: sweep range 1 MHz to 10 MHz, desired cutoff frequency 5 MHz
