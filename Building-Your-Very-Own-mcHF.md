@@ -251,9 +251,9 @@ HINT 1: The TX mixer (with T4) and PA driver (with T5) are also parts of the TX 
 
 
 ##### Part 2 #####
-The finished RF board back side (Parts 1 and 2) should look like this picture.
+The finished RF board back side (Parts 1 and 2) should look like this picture (still without U3, U4, Q5, Q6).
 
-==> Missing picture (... will follow soon, I hope ...) <==
+![mcHF_RF-Back_Ready_wa](https://user-images.githubusercontent.com/63248534/116383885-91471100-a817-11eb-9358-f47ec3078216.jpg)
 <br>
 
 These are the soldered parts of Part 2:
