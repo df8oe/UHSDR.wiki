@@ -191,7 +191,7 @@ Now if you want to test the finished UI board stand-alone and to install the act
 Let's divide the work on the back side of the RF board into three parts.
 
 ##### Part 1 #####
-After soldering all parts, your RF board back side should look like this picture.
+The RF board back side (soldered Part 1) should look like this picture.
 
 ![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115120551-5985d100-9fae-11eb-8641-4b5f6650072e.jpg)
 <br>
