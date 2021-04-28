@@ -349,6 +349,8 @@ TBW
 
 TBW
 
+The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the mounting of the voltage regulators U3, U4 and the final MOSFET transistors Q5, Q6, beginning at 1h 10:22m.
+
 #### RF Board - Front Side ####
 
 TBW
