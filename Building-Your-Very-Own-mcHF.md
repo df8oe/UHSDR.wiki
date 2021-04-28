@@ -188,7 +188,7 @@ Now if you want to test the finished UI board stand-alone and to install the act
 ### Building the RF Board ###
 
 #### RF Board - Back Side ####
-Let's divide the work on the back side of the RF board into two parts.
+Let's divide the work on the back side of the RF board into three parts.
 
 ##### Part 1 #####
 After soldering all parts, your RF board back side should look like this picture.
@@ -260,9 +260,6 @@ These are the soldered parts of Part 2:
 - 12 inductors L13..L24 (0,315 mm CuL wire on T37-2 ferrite toroids)
 - Two transformers T2, T3 (0,45 mm CuL and RG-316 coax wire on FT-50-43 ferrite toroids)
 - A relais K1 (SMD G6KU-2FY_3DC)
-- A voltage regulator U3 (LM2941CT)
-- A voltage regulator U4 (MC7805BTG)
-- Two MOSFET transistors Q5, Q6 (RD16HHF1)
 
 The neon lamp **DS1** will be soldered later on the RF board front side.
 
@@ -337,6 +334,12 @@ By some users a possible design error of the SWR/PWR Meter, keyword [_Stockton P
 <br>
 
 Now we can solder the relais **K1** (G6KU-2FY_3DC) to it's position.
+
+##### Part 3 #####
+These are the soldered parts of Part 3:
+- A voltage regulator U3 (LM2941CT)
+- A voltage regulator U4 (MC7805BTG)
+- Two MOSFET transistors Q5, Q6 (RD16HHF1)
 
 ###### DC Power Supply ######
 
