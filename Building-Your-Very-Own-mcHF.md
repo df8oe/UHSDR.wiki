@@ -232,7 +232,7 @@ If we discuss the options to modify the mcHF PA, we must first clarify what we a
 ![mcHF_PA_0 6 3_w](https://user-images.githubusercontent.com/63248534/115393379-e95f9100-a1e1-11eb-918b-4674165de62a.PNG)
 <br>
 
-The left part of the picture ***"PA Schematic"*** is copied from the original version 0.6.3 schematic. This is a "principle schematic" obviously used to route the RF board PCB with T6 and T7 with center tap in order to make PA mods possible on this PCB.
+The left part of the picture ***"PA Schematic"*** is copied from the original version 0.6.3 schematic. This is a "principle schematic" obviously used to route the RF board PCB with T6 and T7 with primary center tap in order to make PA mods easier on this PCB.
 In the middle of the picture ***"PA Standard"*** you see the standard PA schematic with RFC8, T6, T7 realized as described above. _This is the fully functional PA you get when you follow this article and Chris' description of the original mcHF._
 The right part of the picture ***"PA Symmetrical"*** is also a "principle schematic" showing the main modification: The PA is built as a symmetrical push-pull version with DC power supply at the center tap of the output transformer's primary side. For this version T6 is no longer needed.
 
