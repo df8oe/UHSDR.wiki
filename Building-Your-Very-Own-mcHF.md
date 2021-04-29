@@ -49,9 +49,7 @@ Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSF
 
 2. Necessary external parts:
 
-Of course you will need a microfone with PTT and optional also an external speaker.
-
-Mike/PTT/Speaker: --> Loudspeaker Handheld Microfone (e.g. BAOFENG Emote)
+Of course you will need a microfone with PTT and optional also an external speaker. Mike/PTT/Speaker: --> Loudspeaker Handheld Microfone (e.g. BAOFENG Emote)
 
 The audio jack on most microfones will not fit to the mcHF, so you'll have to build an adaptor: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
 
@@ -77,7 +75,7 @@ If you are now waiting for some additional parts to arrive, you have plenty of t
 
 Here my recommendation:
 - [Chris' Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
-- From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. Necessary documents here are "transformers_winding.pdf" and "LPF Torroid winding guide.pdf".
+- From his [Download Page](http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. Necessary documents in the "assembly" folder are "transformers_winding.pdf" and "LPF Torroid winding guide.pdf".
 - Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary mod(ification)s, mostly relevant for the older mcHF versions.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
 - Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
