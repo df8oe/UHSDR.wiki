@@ -191,7 +191,7 @@ Now if you want to test the finished UI board stand-alone and to install the act
 Let's divide the work on the back side of the RF board into three parts.
 
 ##### Part 1 #####
-The RF board back side (soldered Part 1) should look like this picture.
+The RF board back side (completed Part 1) should look like this picture.
 
 ![mcHF_RF-Back_Step-1_wa](https://user-images.githubusercontent.com/63248534/115120551-5985d100-9fae-11eb-8641-4b5f6650072e.jpg)
 <br>
@@ -251,7 +251,7 @@ HINT 1: The TX mixer (with T4) and PA driver (with T5) are also parts of the TX 
 
 
 ##### Part 2 #####
-The RF board back side (soldered Parts 1 and 2) should look like this picture.
+The RF board back side (completed Parts 1 and 2) should look like this picture.
 
 ![mcHF_RF-Back_Ready_wa](https://user-images.githubusercontent.com/63248534/116383885-91471100-a817-11eb-9358-f47ec3078216.jpg)
 <br>
