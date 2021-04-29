@@ -290,7 +290,7 @@ HINT 1: The number of turns of a toroid are all turns to be counted at the INSID
 
 HINT 2: Use the number of turns of the above list, NOT the number of turns mentioned in the video!
 
-If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section "Measuring the LPFs"! Else you can solder the toroids as shown in the video and may [skip the next section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#swrpwr-meter).
+If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section _Measuring the LPFs_! Else you can solder the toroids as shown in the video and may [skip the next section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#swrpwr-meter).
 
 ###### Measuring the LPFs ######
 First of all: _You don't have to test the properties of the LPFs. You can wind all toroids with the turns Chris defined in his documents, e.g. the schematic. Without any modification I found 2 LPFs completely as intended and the other 2 with only slight deviations._
