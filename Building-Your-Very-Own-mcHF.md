@@ -350,7 +350,8 @@ The power supply of the mcHF consists of three voltage regulators U3, U4 and U5 
 The 8V voltage is supplied by **U3** (LM2941CT). This is a variable voltage regulator, which is adjusted to 8V with the voltage divider R11 and R12. U3 has to be fastened to the enclosure.
 
 The 5V voltage is supplied by **U4** (MC7805BTG). U4 also has to be fastened to the enclosure.
-[Here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=1511) it was discussed whether the 7805 should be replaced by a DC-DC-... in order to reduce the supply current of the whole radio as well as the temperature of the enclosure.
+[Here](https://www.amateurfunk-sulingen.de/forum/index.php?board=15;action=display;threadid=1511) it was discussed whether the 7805 should be replaced by a [OKI-78SR-5/1.5-W36-C](
+https://de.farnell.com/murata-power-solutions/oki-78sr-5-1-5-w36-c/dc-dc-wandler-7-5w-single-ausgang/dp/2102101) in order to reduce the supply current of the whole radio as well as the temperature of the enclosure.
 
 ###### MOSFET Transistors ######
 The two MOSFET transistors **Q5, Q6** are the active parts of the [Power Amplifier (PA)](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#power-amplifier-pa). They have to be fastened to the enclosure as well.
