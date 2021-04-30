@@ -345,12 +345,14 @@ These are the soldered parts of Part 3:
 - Two MOSFET transistors Q5, Q6 (RD16HHF1)
 
 ###### DC Power Supply ######
+The power supply of the mcHF consists of three voltage regulators U3, U4 and U5 (KA78RM33RTF). With these ICs the mcHF is supplied with four voltages: 12V, 8V, 5V and 3,3V,- have a look at the RF board schematic, page 3!
 
-TBW
+The 8V voltage is supplied by **U3** (LM2941CT). This is a variable voltage regulator, which is adjusted to 8V with the voltage divider R11 and R12. U3 has to be fastened to the enclosure.
+
+The 5V voltage is supplied by **U4** (MC7805BTG). U4 also has to be fastened to the enclosure.
 
 ###### MOSFET Transistors ######
-
-TBW
+The two MOSFET transistors **Q5, Q6** are the active parts of the power amplifier (PA). They have to be fastened to the enclosure as well.
 
 <br>
 
