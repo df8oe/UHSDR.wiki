@@ -352,7 +352,7 @@ The 8V voltage is supplied by **U3** (LM2941CT). This is a variable voltage regu
 The 5V voltage is supplied by **U4** (MC7805BTG). U4 also has to be fastened to the enclosure.
 
 ###### MOSFET Transistors ######
-The two MOSFET transistors **Q5, Q6** are the active parts of the power amplifier (PA). They have to be fastened to the enclosure as well.
+The two MOSFET transistors **Q5, Q6** are the active parts of the [Power Amplifier (PA)](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#power-amplifier-pa). They have to be fastened to the enclosure as well.
 
 <br>
 
