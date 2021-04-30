@@ -334,7 +334,7 @@ By some users a possible design error of the SWR/PWR Meter, keyword [_Stockton P
 Now we can solder the relais **K1** (G6KU-2FY_3DC) to it's position.
 
 ##### Part 3 #####
-The finished RF board back side (Parts 1, 2 and 3) should look like this picture.
+The finished RF board back side (completed Parts 1, 2 and 3) should look like this picture.
 
 ![mcHF_RF-Back_Ready_2_wa](https://user-images.githubusercontent.com/63248534/116658362-1ead7100-a990-11eb-8886-5b4212c72fc4.jpg)
 <br>
