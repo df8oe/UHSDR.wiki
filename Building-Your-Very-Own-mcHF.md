@@ -357,7 +357,7 @@ The two MOSFET transistors **Q5, Q6** are the active parts of the [Power Amplifi
 <br>
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the mounting of the voltage regulators U3, U4 and the final MOSFET transistors Q5, Q6 better than I could describe it, beginning at 1h 10:22m.
-After soldering U3, U4 Q5, Q6 you can again unmount the RF board and start working on the front side.  
+After soldering U3, U4, Q5, Q6 you can again unmount the RF board and start working on the front side.  
 
 #### RF Board - Front Side ####
 
