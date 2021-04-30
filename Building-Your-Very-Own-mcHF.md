@@ -354,7 +354,7 @@ The 5V voltage is supplied by **U4** (MC7805BTG). U4 also has to be fastened to 
 https://de.farnell.com/murata-power-solutions/oki-78sr-5-1-5-w36-c/dc-dc-wandler-7-5w-single-ausgang/dp/2102101) in order to reduce the supply current of the whole radio as well as the temperature of the enclosure.
 
 ###### MOSFET Transistors ######
-The two MOSFET transistors **Q5, Q6** (RD16HHF1) are the active parts of the [Power Amplifier (PA)](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#power-amplifier-pa). They have to be fastened to the enclosure as well. If you quite accidentally have more than two RD16HHF1 transistors lying around, then you could "pair" two of them for the use in the mcHF. Though they are the same transistors, their properties are varying widely. This may become a problem for the mcHF PA, because both final transistors are driven identically. So if Q5 and Q6 had rather  
+The two MOSFET transistors **Q5, Q6** (RD16HHF1) are the active parts of the [Power Amplifier (PA)](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#power-amplifier-pa). They have to be fastened to the enclosure as well. If you quite accidentally have more than two RD16HHF1 transistors lying around, then you could "pair" two of them for the use in the mcHF. Though they are the same transistors, their properties are varying widely. This may become a problem for the mcHF PA, because both final transistors are driven identically. So if Q5 and Q6 would have very similar properties, the PA would become more efficient. In this [thread](https://groups.io/g/mcHF/topic/pairing_pa_mosfets/81668795) the possibilities were discussed, how these transistors can be paired.
 
 <br>
 
