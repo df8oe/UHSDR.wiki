@@ -183,10 +183,10 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows t
 
 Now it's a good idea to test the finished UI board stand-alone and to install the actual bootloader and firmware!
 
-#### Running Just The UI Board ####
+#### Running just the UI Board ####
 It is possible to install bootloader and firmware with just the UI board finished. Please note, these instructions do not apply to the mcHF 0.7 hardware (they apply to all hardware featuring the original 30pin connector between UI and RF board). The mcHF uses 3 PCB and has different connectors. 
  
-##### Powering The UI Board #####
+##### Powering the UI Board #####
 Approach 1 - For all board revisions:
 
 You will need a reliable source for 5V DC. 
@@ -204,7 +204,7 @@ You should see a few milliamps without display, with 2,8" display around 60 to 7
 ##### Installing Bootloader and Firmware #####
 Just follow the instructions for first time bootloader installation given [here](Bootloader-Installation), then install the firmware using your preferred method. See [Firmware Upgrades](Firmware-Upgrades).
 
-##### Running The Firmware With Just The UI Board #####
+##### Running the Firmware with just the UI Board #####
 Please be aware that due to missing power supply the EEPROM and also the Audio Codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3,3V from the RF board. If you don't believe this, connect a 3,3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
 
 ### Building the RF Board ###
