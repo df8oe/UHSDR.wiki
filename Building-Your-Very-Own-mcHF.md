@@ -196,7 +196,7 @@ You will need a reliable source for 5V DC.
 
 Approach 2 - For board revision 0.6: 
 
-You may populate R43b (or it is populated). This connects the 5V from the Mini-USB to the internal 3,3V regulator and allows to run the board from USB power. That works fine for a standalone UI board test. Remove this resistor before using the UI board and RF board together. Not all PC USB ports will be happy if they receive the 5V from the USB device! 
+You may populate R43b (or it is populated). This connects the 5V from the Mini-USB (J11) to the internal 3,3V regulator and allows to run the board from USB power. That works fine for a standalone UI board test. Remove this resistor before using the UI board and RF board together. Not all PC USB ports will be happy if they receive the 5V from the USB device! 
 
 ##### Power Usage #####
 You should see a few milliamps without display, with 2,8" display around 60 to 70mA. These numbers are only valid if no bootloader or firmware is installed and running. In this case you will measure around 240mA.
