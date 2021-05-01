@@ -393,9 +393,9 @@ HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF bo
 
 #### RF Board - Front Side ####
 These are the soldered parts:
-- A neon lamp DS1
+- A neon lamp DS1 (16/30HB)
 - A balun T4
-- Three relais K2, K3, K4
+- Three relais K2, K3, K4 (SMD G6KU-2FY_3DC)
 - A header P1
 - A header P7
 
