@@ -356,12 +356,14 @@ https://de.farnell.com/murata-power-solutions/oki-78sr-5-1-5-w36-c/dc-dc-wandler
 ###### MOSFET Transistors ######
 The two MOSFET transistors **Q5, Q6** (RD16HHF1) are the active parts of the [Power Amplifier (PA)](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#power-amplifier-pa). They have to be fastened to the enclosure as well. If you quite accidentally have more than two RD16HHF1 transistors lying around, then you could "pair" two of them for the use in the mcHF. Though they are the same transistors, their properties are varying widely. This may become a problem for the mcHF PA, because both final transistors are driven identically. So if Q5 and Q6 would have very similar properties, the PA would become more efficient. In this [thread](https://groups.io/g/mcHF/topic/pairing_pa_mosfets/81668795) the possibilities were discussed, how these transistors can be paired.
 
-HINT: There is no stringent necessity to pair the final MOSFETs. The two ones which came with your mcHF kit are certainly ok.
+HINT: _There is no stringent necessity to pair the final MOSFETs. The two ones which came with your mcHF kit are certainly ok._
 
 <br>
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the mounting of the voltage regulators U3, U4 and the final MOSFET transistors Q5, Q6 better than I could describe it, beginning at 1h 10:22m.
-After soldering U3, U4, Q5, Q6 you can again unmount the RF board and start working on the front side.  
+After soldering U3, U4, Q5, Q6 you can again unmount the RF board and start working on the front side.
+
+HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF board front side. It's up to you!
 
 #### RF Board - Front Side ####
 
