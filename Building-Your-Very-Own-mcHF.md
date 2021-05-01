@@ -392,6 +392,10 @@ After soldering U3, U4, Q5, Q6 you can again unmount the RF board and start work
 HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF board front side, because they are a bit bulky. It's up to you!
 
 #### RF Board - Front Side ####
+The finished RF board front side should look like this picture.
+
+==> still missing picture <==
+
 These are the soldered parts:
 - A neon lamp DS1 (16/30HB)
 - A balun 1:4 1-500 MHz T4 (SMD CX2074NL)
