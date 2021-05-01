@@ -31,7 +31,7 @@ Now, what else do I need to start assembling my mcHF?
 
 1. Necessary parts:
 
-If you want to use an electret microfone with your mcHF you'll have to solder the missing resistor R8 (UI board) used for the microfone bias:
+If you want to use an electret microphone with your mcHF you'll have to solder the missing resistor R8 (UI board) used for the microphone bias:
 --> Resistor SMD 0805 680 Ohm (e.g. Farnell 933-3460)
 
 You should also add the missing temperature sensor U10 (RF board), used for measuring the temp of U8:
