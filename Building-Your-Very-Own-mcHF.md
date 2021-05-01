@@ -191,7 +191,7 @@ Approach 1 - For all board revisions:
 
 You will need a reliable source for 5V DC. 
 * Connect the GND to Pin 30 and 5V to Pin 28 of the 30 pin connector P1.
-* Double check you did 30 and 28, and not 1 and 3. Triple check. Remember, if you look on the back pcb side, Pin 30 and 28 are on the right side, if you look from the front side, the pins are left, always assuming the P1 connector is on the top side of the PCB.
+* Double check you did 30 and 28, and not 1 and 3. Triple check. Remember, if you look on the back PCB side, Pin 30 and 28 are on the right side, if you look from the front side, the pins are left, always assuming the P1 connector is on the top side of the PCB.
 * Power on. Check if the connections are stable. Backlight of LCD goes on.
 
 Approach 2 - For board revision 0.6: 
@@ -206,6 +206,8 @@ Just follow the instructions for first time bootloader installation given [here]
 
 ##### Running the Firmware with just the UI Board #####
 Please be aware that due to missing power supply the EEPROM and also the Audio Codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3,3V from the RF board. If you don't believe this, connect a 3,3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
+
+Let's put the finished and tested UI board aside and start with the RF board!
 
 ### Building the RF Board ###
 
