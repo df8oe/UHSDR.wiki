@@ -396,8 +396,8 @@ These are the soldered parts:
 - A neon lamp DS1 (16/30HB)
 - A balun T4
 - Three relais K2, K3, K4 (SMD G6KU-2FY_3DC)
-- A header P1
-- A header P7
+- A 2-pin male header socket strip 2,54 mm P7. This plug is used as the speaker connection to the UI board.
+- A 30-pin male header socket strip 2,54 mm P1. This plug is used as the main connection between the RF and UI boards.
 
 TBW
 
