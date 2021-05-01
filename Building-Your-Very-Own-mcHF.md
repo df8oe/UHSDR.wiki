@@ -389,7 +389,7 @@ HINT: _There is no stringent necessity to pair the final MOSFETs. The two ones w
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the mounting of the voltage regulators U3, U4 and the final MOSFET transistors Q5, Q6 better than I could describe it, beginning at 1h 10:22m.
 After soldering U3, U4, Q5, Q6 you can again unmount the RF board and start working on the front side.
 
-HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF board front side. It's up to you!
+HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF board front side, because they are a bit bulky. It's up to you!
 
 #### RF Board - Front Side ####
 
