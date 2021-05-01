@@ -181,35 +181,29 @@ HINT 2: Here I often mentioned 9,5 mm as the height between UI board and the enc
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the complete soldering of the UI board, beginning at 1h 20m.
 
-Now if you want to test the finished UI board stand-alone and to install the actual bootloader and firmware, continue reading [this section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board)!
+Now it's a good idea to test the finished UI board stand-alone and to install the actual bootloader and firmware!
 
-
-
-### Running Just The UI Board
+#### Running Just The UI Board ####
 It is possible to install bootloader and firmware with just the UI board finished. Please note, these instructions do not apply to the mcHF 0.7 hardware (they apply to all hardware featuring the original 30pin connector between UI and RF board). The mcHF uses 3 PCB and has different connectors. 
  
-#### Powering The UI Board
-##### Approach 1: For all board revisions
+##### Powering The UI Board
+###### Approach 1: For all board revisions
 You will need a reliable source for 5V DC. 
 * Connect the GND to Pin 30 and 5V to Pin 28 of the 30 pin connector P1.
 * Double check you did 30 and 28, and not 1 and 3. Triple check. Remember, if you look on the back pcb side, Pin 30 and 28 are on the right side, if you look from the front side, the pins are left, always assuming the P1 connector is on the top side of the PCB.
 * Power on. Check if the connections are stable. Backlight of LCD goes on.
 
-##### Approach 2: For board revision 0.6 
+###### Approach 2: For board revision 0.6 
 You may populate R43b (or it is populated). This connects the 5V from the Mini-USB to the internal 3.3V regulator and allows to run the board from USB power. That works fine for a standalone UI board test. Remove this resistor before using the UI board and RF board together. Not all PC USB ports will be happy if they receive the 5V from the USB device! 
 
-##### Power Usage
+###### Power Usage
 You should see a few milliamps without display, with 2.8" display around 60 to 70mA. These numbers are only valid if no bootloader or firmware is installed and running. In this case you will measure around 240mA.
 
-#### Installing Bootloader and Firmware
+###### Installing Bootloader and Firmware
 Just follow the instructions for first time bootloader installation given [here](Bootloader-Installation), then install the firmware using your preferred method. See [Firmware Upgrades](Firmware-Upgrades).
 
-#### Running The Firmware With Just The UI Board
+###### Running The Firmware With Just The UI Board
 Please be aware that due to missing power supply the EEPROM and also the audio codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3.3V from the RF board. If you don't believe this, connect a 3.3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
-
-
-
-
 
 ### Building the RF Board ###
 
