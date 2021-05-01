@@ -403,6 +403,8 @@ These are the soldered parts:
 - A 2-pin male header socket strip 2,54 mm P7. This plug is used as the speaker connection to the UI board.
 - A 30-pin male header socket strip 2,54 mm P1. This plug is used as the main connection between the RF and UI boards.
 
+The 2x2-pin header **P8** stays unpopulated.
+
 TBW
 
 ### Mounting the Radio in it's Enclosure ###
