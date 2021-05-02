@@ -412,6 +412,12 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the so
 
 HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the video and also see the above picture for soldering the neon lamp to the right position. The lamp's wires cannot be soldered "through hole", because the BNC plug P2 obstructs these holes on the RF board back side.
 
+<br>
+
+**If you are here now, all soldering has been done. Congratulation! It's time now for Testing and Adjusting.**
+
+<br>
+
 ### Mounting the Radio in it's Enclosure ###
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
 
