@@ -412,7 +412,7 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the so
 
 HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the video and also see the above picture for soldering the neon lamp to the right position. The lamp's wires cannot be soldered "through hole", because the BNC plug P2 obstructs these holes on the RF board back side.
 
-After you soldered **P7**, it is also a good time to solder the speaker cable to the two pins of P7 (RF board back side!) and to mount the **loudspeaker** in the enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this, beginning at 1h 14:32m.
+After you soldered **P7**, it is the right time to solder the speaker cable to the two pins of P7 (RF board back side!) and to mount the **loudspeaker** in the enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this, beginning at 1h 14:32m.
 
 <br>
 
