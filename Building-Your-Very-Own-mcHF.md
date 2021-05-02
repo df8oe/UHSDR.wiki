@@ -414,14 +414,12 @@ HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the
 
 <br>
 
-**If you are here now, all soldering has been done. Congratulation! It's time now for [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
+**If you are here now, the soldering of all parts on the BCBs has been done. Congratulation! It's time now for the first [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
 
 <br>
 
 ### Mounting the Radio in it's Enclosure ###
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
-
-TBW
 
 ## Testing and Adjusting ##
 
