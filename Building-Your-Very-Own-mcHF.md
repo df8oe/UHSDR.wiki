@@ -407,7 +407,10 @@ These are the soldered parts:
 
 The 2x2-pin header **P8** stays unpopulated.
 
-The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m. The other parts can be soldered easily.
+There is not much to do on this side.
+The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m.
+
+HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the video and also see the above picture for soldering the neon lamp to the right position. The lamp's wires cannot be soldered "through hole", because the BNC plug P2 obstructs these holes on the RF board back side.
 
 ### Mounting the Radio in it's Enclosure ###
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
