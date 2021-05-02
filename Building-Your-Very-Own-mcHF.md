@@ -407,7 +407,7 @@ These are the soldered parts:
 
 The 2x2-pin header **P8** stays unpopulated.
 
-TBW
+The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m. The other parts can be soldered easily.
 
 ### Mounting the Radio in it's Enclosure ###
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
