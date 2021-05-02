@@ -414,7 +414,7 @@ HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the
 
 <br>
 
-**If you are here now, all soldering has been done. Congratulation! It's time now for Testing and Adjusting.**
+**If you are here now, all soldering has been done. Congratulation! It's time now for [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
 
 <br>
 
