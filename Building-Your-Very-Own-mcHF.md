@@ -163,6 +163,8 @@ So far there are three options to mount the LCD to the UI board,- two of them us
 ###### Option 1 - Direct Mount ######
 Of course you may solder the LCD directly without socket. I cannot recommend this, because exchanging the LCD in case of a malfunction is quite difficult. But the direct soldering is the easiest way to mount the LCD. If you go this way, you should not solder the LCD with the black plastic stripes of the LCD headers lying directly on the UI board. If you mount it with a distance of about 1,5 or 2 mm between the black stripes and the UI board, you could eventually cut the pins one by one for removing a broken LCD. If you have a height of 9,5 mm above the UI board in your enclosure, this kind of mounting should be well possible.
 
+HINT: Be sure how you want to use P4, P6 and P8 BEFORE you mount the LCD without socket!
+
 ###### Option 2 - Samtec CLT12001FD Socket ######
 The samtec [CLT12001FD](https://www.mouser.com/ProductDetail/200-CLT12001FD/) socket is a 2-row 20-pin socket with the advantage of a height of only 2,13 mm. As you see on the above picture, the LCD's height without pins is about 7,5 mm, so LCD and socket together have a height of 9,6 mm, fitting very good.
 Because the CLT12001FD sockets are 2-row, you have to pull out all contacts of the 2nd row. If you solder them to the UI board, their "empty" rows have to be positioned to the same (e.g. to the right) side.
