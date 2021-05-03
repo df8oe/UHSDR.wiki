@@ -396,7 +396,8 @@ HINT: It is also possible to solder U3, U4, Q5, Q6 not until finishing the RF bo
 #### RF Board - Front Side ####
 The finished RF board front side should look like this picture.
 
-==> still missing picture <==
+![RF-Front_Ready_w](https://user-images.githubusercontent.com/63248534/116848490-08e8b780-abed-11eb-92f5-41e63beed704.jpg)
+<br>
 
 These are the soldered parts:
 - A neon lamp DS1 (16/30HB)
