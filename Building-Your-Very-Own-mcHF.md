@@ -424,6 +424,10 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the co
 
 HINT: If you just finished building your new mcHF, the _first_ testing and adjusting is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
 
+### Preparing a Mike/PTT/Speaker ###
+
+TBW
+
 ## Testing and Adjusting ##
 
 TBW
