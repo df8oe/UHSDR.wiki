@@ -167,7 +167,7 @@ HINT: Be sure how you want to use P4, P6 and P8 BEFORE you mount the LCD without
 
 ###### Option 2 - Samtec CLT12001FD Socket ######
 The samtec [CLT12001FD](https://www.mouser.com/ProductDetail/200-CLT12001FD/) socket is a 2-row 20-pin socket with the advantage of a height of only 2,13 mm. As you see on the above picture, the LCD's height without pins is about 7,5 mm, so LCD and socket together have a height of 9,6 mm, fitting very good.
-Because the CLT12001FD sockets are 2-row, you have to pull out all contacts of the 2nd row OR you can carefully cut the socket lengthwise and use only one half. If you solder them to the UI board, their "empty" rows (or removed half) have to be positioned to the same (e.g. to the right) side.
+Because the CLT12001FD sockets are 2-row, you have to pull out all contacts of the 2nd rows OR you can carefully cut the sockets lengthwise and use only one half. If you solder them to the UI board, their "empty" rows (or removed halves) have to be positioned to the same (e.g. to the right) side.
 The LCD's header pins have to be shortened to fit completely into the socket.
 If you have a height in your enclosure of 9,5 mm for the display, option 2 is the best choice for installing the LCD on a socket.
 
