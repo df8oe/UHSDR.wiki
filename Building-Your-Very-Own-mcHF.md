@@ -130,6 +130,8 @@ If you have populated the above parts, you'll still see some empty soldering foo
 
 The jumper **P6** is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. This recommendation is called "UI-04-N-020" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. You have the choice ...
 
+HINT: The height between the UI board back side and the metal shield plate is 4 mm. A "normal" angled 2-pin male header is too high. Solution: The pins of a _straight_ 2-pin male header are bent to 90° directly above it's black plastik strip. This self-made angled header nevertheless has a height of nearly 4 mm. **So it is necessary to isolate both pins e.g. with heat shrink tubing after use and before mounting the radio.**
+
 #### UI Board - Front Side ####
 The finished UI board front side (still without LCD) should look like this picture.
 
