@@ -428,6 +428,9 @@ HINT: If you just finished building your new mcHF, the _first_ testing and adjus
 
 ### Preparing a Mike/PTT/Speaker ###
 
+![mcHF_Mikrofon_PTT_w](https://user-images.githubusercontent.com/63248534/117266960-10f76000-ae56-11eb-98b9-3389200468fb.jpg)
+<br>
+
 TBW
 
 ## Testing and Adjusting ##
