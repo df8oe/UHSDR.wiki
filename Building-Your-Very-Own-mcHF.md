@@ -434,9 +434,9 @@ The following picture shows the connections:
 ![mcHF_Mikrofon_PTT_w](https://user-images.githubusercontent.com/63248534/117266960-10f76000-ae56-11eb-98b9-3389200468fb.jpg)
 <br>
 
-You should cut off the 2-pin jack of the BAOFENG Emote and solder the red (MIC), black (PTT) and white (GND) wires to a 3,5 mm male audio jack for Mic/PTT, like shown in the picture. If you also want to use the speaker, you could split the BAOFENG Emote's cable and solder the green (SP) and white (GND) wires to a second 3,5 mm male audio jack for the phones. Done!
+You should cut off the 2-pin jack of the BAOFENG Emote and solder the red (MIC), black (PTT) and white (GND) wires (colours may vary!) to a 3,5 mm male audio jack for "MIC" and PTT, like shown in the picture. If you also want to use the speaker, you could split the BAOFENG Emote's cable and solder the green (SP) and white (GND) wires to a second 3,5 mm male audio jack for "PHONE". Done!
 
-HINT: The sound quality of the electret microphone in the BAOFENG Emote can be improved by enlarging the microphone hole in the housing to about 1,5 mm. In addition you should build a small tube (height 5-6 mm) of duct tape around the microphone in order to isolate it from the speaker and the PTT click sounds.
+HINT: The sound quality of the electret microphone in the BAOFENG Emote can be improved by enlarging the microphone hole in the housing to about 1,5 mm. In addition you should build a small tube (length 5-6 mm) of duct tape around the microphone in order to acoustically isolate it a bit from the speaker and the PTT click sounds.
 
 ## Testing and Adjusting ##
 
