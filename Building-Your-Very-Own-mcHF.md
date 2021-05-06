@@ -427,7 +427,7 @@ The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the co
 HINT: If you just finished building your new mcHF, the _first_ testing and adjusting is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
 
 ### Preparing a Mike/PTT/Speaker ###
-A handheld mike, PTT and speaker isn't a part of the mcHF kit. If you have a good mike/PTT, then you can build an adapter to connect it with the mcHF. If you want to buy a low-cost mike/PTT only for the mcHF, a choice would be the BAOFENG Emote for the BAOFENG UV-5R transceivers. It is a mass product and quite cheap. The quality isn't great, but can be improved.
+A handheld mike, PTT, speaker isn't a component of the mcHF kit. If you have a good mike/PTT, then you can build an adapter to connect it with the mcHF. If you want to buy a low-cost mike/PTT only for the mcHF, a choice would be the [BAOFENG Emote](https://www.aliexpress.com/i/32833698391.html) built for the BAOFENG UV-5R transceivers. It is a mass product and quite cheap. The quality isn't great, but can be improved.
 
 The following picture shows the connections:
 
