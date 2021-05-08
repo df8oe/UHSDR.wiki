@@ -441,8 +441,10 @@ HINT: The sound quality of the electret microphone in the BAOFENG Emote can be i
 ## Testing and Adjusting ##
 
 ### P1-Adapter ###
+For testing, adjusting and repairs it is necessary to connect the UI and RF boards with the P1 header without beeing stacked on top of each other. One possibility to do this is to build an adapter as shown in this picture.
 
 ![P1-Adapter_w](https://user-images.githubusercontent.com/63248534/117488411-a9800400-af6c-11eb-8364-19efcd02bc15.jpg)
 <br>
 
-TBW
+It consists of a 30-pin male and female header socket strip 2,54 mm and a strip board 2,54 mm with min. 30 parallel copper stripes.
+For installing the firmware it is necessary to press and hold the POWER button (S17) constantly. Because this may be buggy, you can add a PWR S17 jumper like shown in the picture. With this jumper you can short-circuit the POWER button during the firmware installation. The jumper connects pin 19 of P1 with GND.
