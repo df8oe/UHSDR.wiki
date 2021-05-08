@@ -441,7 +441,7 @@ HINT: The sound quality of the electret microphone in the BAOFENG Emote can be i
 ## Testing and Adjusting ##
 
 ### P1-Adapter ###
-For testing, adjusting and repairs it is necessary to connect the UI and RF boards with the P1 header without beeing stacked on top of each other. One possibility to do this is to build an adapter as shown in this picture.
+For testing, adjusting and repairs it is necessary to connect the UI and RF boards with the P1 header without being stacked on top of each other. One possibility to do this is to build an adapter as shown in this picture.
 
 ![P1-Adapter_w](https://user-images.githubusercontent.com/63248534/117488411-a9800400-af6c-11eb-8364-19efcd02bc15.jpg)
 <br>
