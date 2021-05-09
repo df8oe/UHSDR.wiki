@@ -457,8 +457,6 @@ Now we are ready for the first startup.
 If you don't have already run just the UI board with success, then you should do it now. Connect only the UI board to the P1-adapter and follow the instructions [here](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board) to launch the UI board and install the actual bootloader and firmware.
 The supply current (@ 5V DC) should read about 220mA to 240mA.
 
-If everything is fine with the UI board, remove the 5V power supply and attach the RF board. Connect a 12V DC power supply to J1 "9-15V DC IN" on the RF board. Press the POWER button (S17) until the LCD comes up like with the UI board alone.
-
-**REMEMBER: external heatsink necessary for U3, U4, Q5, Q6!**
+If everything is fine with the UI board at first glance, remove the 5V power supply and attach the RF board. Connect a 12V DC power supply to J1 "9-15V DC IN" on the RF board. **REMEMBER: external heatsink necessary for U3, U4, Q5, Q6!** Press the POWER button (S17) until the LCD comes up like with the UI board alone.
 
 TBW
