@@ -459,6 +459,6 @@ The supply current (@ 5V DC) should read about 220mA to 240mA.
 
 If everything is fine with the UI board, remove the 5V power supply and attach the RF board. Connect a 12V DC power supply to J1 "9-15V DC IN" on the RF board. Press the POWER button (S17) until the LCD comes up like with the UI board alone.
 
-HINT: **Remember: heatsink for U3, U4, Q5, Q6!**
+**REMEMBER: external heatsink necessary for U3, U4, Q5, Q6!**
 
 TBW
