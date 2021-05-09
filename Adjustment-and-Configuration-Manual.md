@@ -225,9 +225,9 @@ You will need a good power meter or oscilloscope in order to measure the true po
 The power supply voltage is measured and displayed in the lower left corner of the LCD. Calibrating can be done, if the displayed value isn't correct.
 
 1. Measure the supply voltage with a digital voltmeter or use a power supply with known output voltage.
-2. Choose _Voltmeter Cal._ in the Configuration Menu.
+2. Choose "Voltmeter Cal." in the "Configuration Menu".
 3. If the displayed voltage is higher than the known supply voltage, reduce the setting (default: 100) until the correct voltage is displayed.
-4. If the displayed voltage is higher then the supply voltage, increase the setting until the correct voltage is displayed.
+4. If the displayed voltage is higher then the known supply voltage, increase the setting until the correct voltage is displayed.
 
 ## Frequency Calibration
 The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to fine tune the calibration. 
