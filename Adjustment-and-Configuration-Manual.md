@@ -221,6 +221,8 @@ You will need a good power meter or oscilloscope in order to measure the true po
 1. Press Tune. Align as closely as possible the displayed mW value for forward power and measured power by changing the setting.
 1. Repeat this for 40m (60m), 20m (30m), 15m (10m, 12m, 17m). Bands in parentheses are using the same coupling factor.
 
+## Voltmeter Calibration ##
+
 ## Frequency Calibration
 The Si570 is fairly well calibrated, yet even 10ppm accuracy mean 100 Hz @ 10Mhz and almost 300Hz at 28Mhz. The mcHF firmware permits to fine tune the calibration. 
 Equipment needed: 
