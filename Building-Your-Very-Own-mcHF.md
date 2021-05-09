@@ -429,6 +429,8 @@ HINT: If you just finished building your new mcHF, the _first_ testing and adjus
 ### Preparing a Mike/PTT/Speaker ###
 A handheld mike, PTT, speaker isn't a component of the mcHF kit. If you have a good mike/PTT, then you can build an adapter to connect it with the mcHF. If you want to buy a low-cost mike/PTT only for the mcHF, a choice would be the [BAOFENG Emote](https://www.aliexpress.com/i/32833698391.html) built for the BAOFENG UV-5R transceivers. It is a mass product and quite cheap. The quality isn't great, but can be improved.
 
+HINT: For the BAOFENG Emote with it's electret microphone the resistor R8 has to be populated on the [UI board back side](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#ui-board---back-side).
+
 The following picture shows the connections:
 
 ![mcHF_Mikrofon_PTT_w](https://user-images.githubusercontent.com/63248534/117266960-10f76000-ae56-11eb-98b9-3389200468fb.jpg)
