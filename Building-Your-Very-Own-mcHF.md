@@ -453,5 +453,9 @@ https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/boo
 HINT: If you also want to use the speaker, you will have to connect it to P7 on the UI board or build an adapter cable between the P7 headers of the UI and RF board!
 
 ### First Startup ###
+Now we are ready for the first startup.
+If you don't have already run just the UI board with success, then you should do it now. Connect only the UI board to the P1-adapter and follow the instructions [here](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#running-just-the-ui-board) to launch the UI board and install the actual bootloader and firmware.
+
+If everything is fine with the UI board, you can now also connect the RF board. 
 
 TBW
