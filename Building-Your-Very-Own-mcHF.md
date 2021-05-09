@@ -452,3 +452,6 @@ https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/boo
 
 HINT: If you also want to use the speaker, you will have to connect it to P7 on the UI board or build an adapter cable between the P7 headers of the UI and RF board!
 
+### First Startup ###
+
+TBW
