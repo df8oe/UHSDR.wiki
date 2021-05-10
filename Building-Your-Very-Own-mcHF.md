@@ -452,7 +452,7 @@ It consists of a 30-pin male and female header socket strip 2,54 mm and a strip 
 For installing bootloader and firmware it can be necessary to press and _hold_ the POWER button (S17) constantly. Because this may be buggy, you can add a "PWR S17" jumper like shown in the picture. The jumper connects pin 19 of P1 to GND. With this jumper you can short-circuit the POWER button as needed for the [firmware and bootloader upgrade with the DFU method](
 https://github.com/df8oe/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/bootloader_doc.md#firmware-and-bootloader-upgrade-procedures-using-a-usb-cable-and-dfu-upgrade). Instead of "4. Press and hold Power" in the installation instructions you simply close the "PWR S17" jumper.
 
-HINT: If you also want to use the speaker, you will have to connect it to P7 on the UI board or build a 2-pin adapter cable between the P7 headers of the UI and RF board!
+HINT: If you also want to use the speaker, you will have to connect it to P7 on the UI board or build a two-core adapter cable between the P7 headers of the UI and RF board!
 
 ### First Startup ###
 Now we are ready for the first startup.
@@ -463,5 +463,8 @@ If everything is fine with the UI board at first glance, remove the 5V power sup
 The supply current (@ 12V DC) should be about 400mA to 420mA. Switched off, the mcHF draws a current of about 3,4mA.
 
 ### First Settings ###
+Now we have to make the first settings in the mcHF's menu. You'll find important informations about the menu in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
+
+
 
 TBW
