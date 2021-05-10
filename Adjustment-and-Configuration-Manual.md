@@ -222,10 +222,10 @@ You will need a good power meter or oscilloscope in order to measure the true po
 1. Repeat this for 40m (60m), 20m (30m), 15m (10m, 12m, 17m). Bands in parentheses are using the same coupling factor.
 
 ## Voltmeter Calibration ##
-The power supply voltage is measured and displayed in the lower left corner of the mcHF's LCD. Calibrating can be done, if the displayed value isn't correct.
+The power supply voltage (12V DC) is measured and displayed in the lower left corner of the mcHF's LCD. Calibrating can be done, if the displayed value isn't correct.
 
 1. Measure the supply voltage with a digital voltmeter or use a power supply with known output voltage.
-2. Choose "Voltmeter Cal." in the "Configuration Menu".
+2. Choose "Voltmeter Cal." in the "Configuration Menu"
 3. If the displayed voltage is higher than the known supply voltage, decrease the setting (default: 100) until the correct voltage is displayed.
 4. If the displayed voltage is lower than the known supply voltage, increase the setting until the correct voltage is displayed.
 5. Save configuration by long press on "MENU" or "EXIT" button (F1)
