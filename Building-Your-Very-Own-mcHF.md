@@ -467,4 +467,6 @@ We have to make some first settings in the menu, before the mcHF can be used. Yo
 
 The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the necessary steps. **Follow ALL OF THEM carefully!**
 
+HINT: **For all TX settings/adjustments you have to use a 50 Ohm dummy load (> 10W) attached to the BNC "ANT" connector P2!**
+
 TBW
