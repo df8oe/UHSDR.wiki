@@ -463,8 +463,8 @@ If everything is fine with the UI board at first glance, remove the 5V power sup
 The supply current (@ 12V DC) should be about 400mA to 420mA. Switched off, the mcHF draws a current of about 3,4mA.
 
 ### First Settings ###
-Now we have to make the first settings in the mcHF's menu. You'll find important informations about the menu in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
+We have to make some first settings in the mcHF's menu. You'll find important informations about the menu (structure, handling ...) in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
 
-
+The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the necessary steps. _Follow all of them carefully!_
 
 TBW
