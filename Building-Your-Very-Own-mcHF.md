@@ -465,8 +465,7 @@ The supply current (@ 12V DC) should be about 400mA to 420mA. Switched off, the 
 ### First Settings ###
 We have to make some first settings in the menu, before the mcHF can be used. You'll find informations about the menu itself (structure, handling...) in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
 
-The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the necessary steps. _Follow ALL OF THEM carefully!_
+The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the 9 necessary steps. _Follow ALL OF THEM carefully!_
 
 **HINT: For TX settings/adjustments you have to use a 50 Ohm dummy load (> 10W) OR a properly tuned antenna connected to the BNC "ANT" plug P2!!!**
 
-TBW
