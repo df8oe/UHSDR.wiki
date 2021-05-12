@@ -34,7 +34,7 @@ Now, what else do I need to start assembling my mcHF?
 If you want to use an electret microphone with your mcHF you'll have to solder the missing resistor R8 (UI board) used for the microphone bias:
 --> Resistor SMD 0805 680 Ohm (e.g. Farnell 933-3460)
 
-You should also add the missing temperature sensor U10 (RF board), used for measuring the temp of U8:
+You should also add the missing temperature sensor U10 (RF board), used for measuring the temperature of U8:
 --> IC MCP9801 SOIC-8 (e.g. Farnell 143-9486)
 
 The EEPROM U7 is a necessary part. On my UI board, U7 was already soldered. If it is not: --> EEPROM 24LC1025 SOIJ-8 1Mbit I2C (e.g. Farnell 133-1323)
@@ -51,12 +51,12 @@ Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSF
 
 Of course you will need a microphone with PTT and optional also an external speaker. Mike/PTT/Speaker: --> Loudspeaker Handheld Microphone (e.g. BAOFENG Emote)
 
-The audio jack on most microphones will not fit to the mcHF, so you'll have to build an adaptor: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
+The audio jack on most microphones will not fit to the mcHF, so you'll have to build an adapter: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
 
-You'll also need a power adaptor DC 12 V, up to 4 A. It should be a "low noise" type:
---> Power adaptor 12 V DC, 4 A, low noise
+You'll also need a power adapter DC 12 V, up to 4 A. It should be a "low noise" type:
+--> Power adapter 12 V DC, 4 A, low noise
 
-If this power adaptor has another DC power jack than needed for the mcHF:
+If this power adapter has another DC power jack than needed for the mcHF:
 --> DC male coaxial power jack, angled, 5,5 mm x 2,1 mm (for soldering)
 
 3. External parts for testing and tuning of the mcHF:
