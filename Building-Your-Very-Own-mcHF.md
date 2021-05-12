@@ -211,6 +211,10 @@ Just follow the instructions for first time bootloader installation given [here]
 ##### Running the Firmware with just the UI Board #####
 Please be aware that due to missing power supply the EEPROM and also the Audio Codec will not be detected, if you just connect 5V. This does not indicate an error, these components get their 3,3V from the RF board. If you don't believe this, connect a 3,3V power source to pin 27. Now the Codec and EEPROM should be recognized during startup.
 
+Because the RF board is not connected, the (normal) startup error messages will be "Local Oszillator NOT detected!", "MCP9801 Temp Sensor NOT detected!" and "SWR bridge resistor mod NOT completed!".
+
+<br>
+
 Let's put the finished and tested UI board aside and start with the RF board!
 
 ### Building the RF Board ###
