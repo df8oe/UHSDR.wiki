@@ -475,6 +475,9 @@ The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Ad
 
 #### Measuring Advice ####
 
+##### HF Power #####
+It is necessary to measure HF power.
+
 ![mcHF_HF-Power_DC_w](https://user-images.githubusercontent.com/63248534/118293603-1a2da000-b4da-11eb-9c4e-3fa7c4fff6f1.jpg)
 <br>
 
