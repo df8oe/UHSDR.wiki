@@ -474,8 +474,8 @@ The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Ad
 **HINT: For TX settings/adjustments you have to use a 50 Ohm dummy load (> 10W) OR -second best- a properly tuned antenna connected to the BNC "ANT" plug P2!!!**
 
 #### Measuring Advice ####
-If you would like to adjust all details of the mcHF, you would need more measuring equipment than a multimeter. What you would need:
-- Multimeter (current up to 2 A, resolution 10 mA; voltage up to 30 V, resolution 10 mV)
+If you would like to adjust all details of the mcHF, that can be adjusted, you would need more measuring equipment than a multimeter. What you would need:
+- Multimeter (current up to 3 A, resolution 10 mA; voltage up to 30 V, resolution 10 mV)
 - HF Power Meter (up to 25 W)
 - SWR Meter
 - Oscilloscope
@@ -484,6 +484,7 @@ If you would like to adjust all details of the mcHF, you would need more measuri
 - Frequency Counter
 - Reference Frequency Signal Generator
 
+Here some advice to adjust as many parameters as possible without an expensive measuring equipment.
 
 ##### HF Power #####
 Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter (yet) and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
