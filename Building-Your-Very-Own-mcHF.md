@@ -481,7 +481,7 @@ Measuring HF power is necessary for a proper adjustment of the mcHF. If you have
 ![mcHF_HF-Power_DC_w](https://user-images.githubusercontent.com/63248534/118293603-1a2da000-b4da-11eb-9c4e-3fa7c4fff6f1.jpg)
 <br>
 
-A diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter (range 30V DC) measures the voltage at the capacitor 100 nF.
+A silicon diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter (range 30V DC) measures the DC voltage at the capacitor 100 nF. This voltage is the peak voltage (Vp) of the HF (@ 50 Ohm).
 
 
 TBW
