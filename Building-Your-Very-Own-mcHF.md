@@ -485,7 +485,7 @@ If you would like to adjust all details of the mcHF, that can be adjusted, you w
 - Reference Frequency Signal Generator
 - ...
 
-Of course you should use this equipment, if it is already in your shack. But if not yet: Here are a few simple advice to adjust as many parameters as possible without an expensive measuring equipment.
+Of course you should use this equipment, if it is already in your shack. But if not (yet): Here are a few simple advice to adjust at least the essential parameters without the most parts of the above measuring equipment.
 
 ##### HF Power #####
 Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
