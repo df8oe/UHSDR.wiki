@@ -485,7 +485,7 @@ If you would like to adjust all details of the mcHF, that can be adjusted, you w
 - Reference Frequency Signal Generator
 - ...
 
-Of course you should use this equipment, if it is already in your shack. But if not: Here a few simple advice to adjust as many parameters as possible without an expensive measuring equipment.
+Of course you should use this equipment, if it is already in your shack. But if not: Here are a few simple advice to adjust as many parameters as possible without an expensive measuring equipment.
 
 ##### HF Power #####
 Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter (yet) and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
@@ -495,6 +495,6 @@ Measuring HF power is necessary for a proper adjustment of the mcHF. If you have
 
 A silicon diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter (range 30V DC) measures the DC voltage at the capacitor 100 nF.
 
-The multimeter in the picture shows a voltage of 21,61 V DC. If you look at the second row of the small embedded table, you have to add the forward voltage (Vf) of the diode (0,7 V) to this value. Then you get about 22,31 V (second column). _This is the rectified peak voltage of the produced HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5 W (last column) is produced.
+The multimeter in the picture shows a voltage of 21,61 V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7 V) to this value and get about 22,31 V (second column). _This is the rectified peak voltage of the produced HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5 W (last column) is produced.
 
 With this simple method you are able to [calibrate your mcHF to 5W HF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#5w-power-adjustments) on all bands by adjusting the peak voltage measured with the above setting to 21,66 V.
