@@ -471,11 +471,11 @@ We have to make some first settings in the menu, before the mcHF can be used. Yo
 
 The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the 9 necessary steps. _Follow ALL OF THEM carefully!_
 
-**HINT: For TX settings/adjustments you have to use a 50 Ohm dummy load (> 10W) OR -second best- a properly tuned antenna connected to the BNC "ANT" plug P2!!!**
+**HINT: For TX settings/adjustments you have to use a 50 Ohm dummy load (> 10W) connected to the BNC "ANT" plug P2!!!**
 
 #### Measuring Advice ####
 If you would like to adjust all details of the mcHF, that can be adjusted, you would need more measuring equipment than a multimeter. What you would need:
-- Multimeter (current up to 3 A, resolution 10 mA; voltage up to 30 V, resolution 10 mV)
+- Multimeter (current up to 3 A, resolution 10 mA; voltage up to 40 V, resolution 10 mV)
 - HF Power Meter (up to 25 W)
 - SWR Meter
 - Oscilloscope
@@ -485,15 +485,15 @@ If you would like to adjust all details of the mcHF, that can be adjusted, you w
 - Reference Frequency Signal Generator
 - ...
 
-Of course you should use this equipment, if it is already in your shack. But if not: Here are a few simple advice to adjust as many parameters as possible without an expensive measuring equipment.
+Of course you should use this equipment, if it is already in your shack. But if not yet: Here are a few simple advice to adjust as many parameters as possible without an expensive measuring equipment.
 
 ##### HF Power #####
-Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter (yet) and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
+Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
 
 ![mcHF_HF-Power_DC_w](https://user-images.githubusercontent.com/63248534/118293603-1a2da000-b4da-11eb-9c4e-3fa7c4fff6f1.jpg)
 <br>
 
-A silicon diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter (range 30V DC) measures the DC voltage at the capacitor 100 nF.
+A silicon diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter measures the DC voltage at the capacitor 100 nF.
 
 The multimeter in the picture shows a voltage of 21,61 V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7 V) to this value and get about 22,31 V (second column). _This is the rectified peak voltage of the produced HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5 W (last column) is produced.
 
