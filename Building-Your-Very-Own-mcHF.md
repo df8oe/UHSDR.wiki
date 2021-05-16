@@ -467,7 +467,7 @@ If everything is fine with the UI board at first glance, remove the 5V power sup
 The supply current (@ 12V DC) should be about 400mA to 420mA. Switched off, the mcHF draws a current of about 3,4mA.
 
 ### First Settings ###
-We have to make some first settings in the menu, before the mcHF can be used. You'll find informations about the menu itself (structure, handling...) in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
+We have to make some essential settings in the menu, before the mcHF can be used. You'll find informations about the menu itself (structure, handling...) in the [Operating Manual Menu](https://github.com/df8oe/UHSDR/wiki/Operating-Manual---Menu#menu-entries-explained)!
 
 The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) describes the 9 necessary steps. _Follow ALL OF THEM carefully!_
 
@@ -485,7 +485,7 @@ If you plan to adjust all details of the mcHF, that can be adjusted, you will ne
 - Reference Frequency Signal Generator
 - ...
 
-Of course you will use this equipment, if it is already in your shack. But if not (yet): Here are a few simple advice to adjust at least the essential parameters without most parts of the above measuring equipment.
+Of course you will use this equipment, if it is already in your shack. But if not (yet): Here are a few simple advice to adjust at least the [essential parameters](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#essential-calibration-and-setup-steps) without most parts of the above measuring equipment.
 
 ##### HF Power #####
 Measuring HF power is necessary for a proper adjustment of the mcHF. If you have no HF power meter and possibly also no oscilloscope, you can simply use your multimeter to measure HF power. The following picture shows the setup.
