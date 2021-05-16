@@ -495,7 +495,7 @@ Measuring HF power is necessary for a proper adjustment of the mcHF. If you have
 
 A silicon diode 1N4148 and a capacitor 100nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter measures the DC voltage at the capacitor 100nF.
 
-The multimeter in the picture shows a voltage of 21,6V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7V) to this value and get about 22,3V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5W (last column) is generated.
+The multimeter in the picture shows a voltage of 21,6V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7V) to this value and get about 22,3V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage 15,8V (3rd column) and the HF power can be calculated. In this example, a HF power of 5W (last column) is generated.
 
 With this simple method you are able to [calibrate your mcHF to 5W HF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#5w-power-adjustments) on all bands by adjusting the peak voltage measured with the above setting to 21,7V.
 
