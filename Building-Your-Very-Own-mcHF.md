@@ -475,8 +475,8 @@ The [Adjustment and Configuration Manual](https://github.com/df8oe/UHSDR/wiki/Ad
 
 #### Measuring Advice ####
 If you plan to adjust all details of the mcHF, that can be adjusted, you will need more measuring equipment than a multimeter. What you will need:
-- Multimeter (current up to 3 A, resolution 10 mA; voltage up to 40 V, resolution 10 mV)
-- HF Power Meter (up to 25 W)
+- Multimeter (current up to 3A, resolution 10mA; voltage up to 40V, resolution 10mV)
+- HF Power Meter (up to 25W)
 - SWR Meter
 - Oscilloscope
 - Additional SSB Receiver
@@ -493,11 +493,11 @@ Measuring HF power is necessary for a proper adjustment of the mcHF. If you have
 ![mcHF_HF-Power_DC_w](https://user-images.githubusercontent.com/63248534/118293603-1a2da000-b4da-11eb-9c4e-3fa7c4fff6f1.jpg)
 <br>
 
-A silicon diode 1N4148 and a capacitor 100 nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter measures the DC voltage at the capacitor 100 nF.
+A silicon diode 1N4148 and a capacitor 100nF in series are connected parallel to the 50 Ohm dummy load used for the TX tests. A multimeter measures the DC voltage at the capacitor 100nF.
 
-The multimeter in the picture shows a voltage of 21,61 V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7 V) to this value and get about 22,31 V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5 W (last column) is generated.
+The multimeter in the picture shows a voltage of 21,61V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7V) to this value and get about 22,31V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage (3rd column) and the HF power can be calculated. In this example, a HF power of 5W (last column) is generated.
 
-With this simple method you are able to [calibrate your mcHF to 5W HF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#5w-power-adjustments) on all bands by adjusting the peak voltage measured with the above setting to 21,66 V.
+With this simple method you are able to [calibrate your mcHF to 5W HF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#5w-power-adjustments) on all bands by adjusting the peak voltage measured with the above setting to 21,66V.
 
 ##### Frequency #####
 
