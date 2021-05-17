@@ -479,6 +479,7 @@ If you plan to adjust all details of the mcHF, that can be adjusted, you will ne
 - HF Power Meter (up to 25W)
 - SWR Meter
 - Oscilloscope
+- VNA
 - Additional SSB Receiver
 - Spectrum Analyzer
 - Frequency Counter
