@@ -497,7 +497,7 @@ A silicon diode 1N4148 and a capacitor 100nF in series are connected parallel to
 
 The multimeter in the picture shows a voltage of 21,6V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7V) to this value and get about 22,3V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage 15,8V (3rd column) and the HF power can be calculated. In this example, a HF power of 5W (last column) is generated.
 
-With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
+With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of it's SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
 
 ##### Frequency #####
 
