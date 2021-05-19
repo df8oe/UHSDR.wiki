@@ -527,6 +527,8 @@ On the upper right screenshot the uncalibrated mcHF transmits (FM-N) on 29,7MHz.
 
 On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz.
 
+HINT: The HF frequency is dependent on the temperature, mainly of the LO (U10). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U8.
+
 ##### HF Spectrum #####
 
 TBW
