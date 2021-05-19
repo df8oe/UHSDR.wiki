@@ -501,6 +501,9 @@ With this simple method you are able to [adjust the mcHF's RF power](https://git
 
 ##### Frequency #####
 
+![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
+<br>
+
 TBW
 
 ##### HF Spectrum #####
