@@ -503,16 +503,16 @@ HINT: The HF power is dependent on the temperature (mostly of the PA) and on the
 
 ##### Frequency #####
 The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
-So what to do if you don't have such a precise frequency measuring and generating device?
+So what to do if you don't have such a precise frequency measuring and signal generating device?
 
 There are two options:
 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
 2. You can use a modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
 
-I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band. There are so called "[RTL-SDR](https://www.rtl-sdr.com/about-rtl-sdr/)" receivers with [R820T](https://www.rtl-sdr.com/tag/r820t/) tuner. They are able to receive from 24 MHz upwards, so adjusting in the 12m or 10m band would be possible.
+I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band. There are cheap so called "[RTL-SDR](https://www.rtl-sdr.com/about-rtl-sdr/)" receivers with [R820T](https://www.rtl-sdr.com/tag/r820t/) tuner on the market. They are able to receive from 24 MHz upwards, so adjusting in the 12m or 10m band would be possible.
 
-With another SDR receiver, the [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/), you can receive the whole SW band, so we choose it for this example.
-The following picture shows 4 screenshots of the SDRSharp (SDR#, [download](https://airspy.com/?ddownload=3130)) software running with the Airspy HF+ Discovery.
+With another very good SDR receiver, the [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/), you can receive the whole SW band, so we choose it for this example.
+The following picture shows 4 screenshots of the SDRSharp (also called SDR#, download [here](https://airspy.com/?ddownload=3130)) software running with the Airspy HF+ Discovery.
 
 ![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
 <br>
