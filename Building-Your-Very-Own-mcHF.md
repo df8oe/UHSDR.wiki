@@ -503,6 +503,11 @@ HINT: The HF power is dependent on the temperature (mostly of the PA) and on the
 
 ##### Frequency #####
 The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
+So what to do if you don't have such a precise frequency measuring and generating device?
+
+There are two options:
+- 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158).
+- 2. You can use the modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
 
 TBW
 
