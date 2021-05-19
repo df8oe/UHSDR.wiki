@@ -506,8 +506,10 @@ The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-C
 So what to do if you don't have such a precise frequency measuring and generating device?
 
 There are two options:
-- 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158).
-- 2. You can use the modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
+1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
+2. You can use a modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
+
+I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band.
 
 TBW
 
