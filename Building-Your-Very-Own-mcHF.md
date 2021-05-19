@@ -509,7 +509,7 @@ There are two options:
 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
 2. You can use a modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
 
-I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band. There are so called USB "RTL-SDR" receivers with R820T tuner. They are able to receive from 24 MHz upwards, so adjusting in the xm band will be possible. With another SDR receiver, the Airspy HF+ Discovery, you can receive the whole SW band, so we choose it for this example.
+I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band. There are so called USB "RTL-SDR" receivers with R820T tuner. They are able to receive from 24 MHz upwards, so adjusting in the 12m or 10m band would be possible. With another SDR receiver, the Airspy HF+ Discovery, you can receive the whole SW band, so we choose it for this example.
 
 TBW
 
