@@ -520,12 +520,12 @@ The following picture shows 4 screenshots of the SDRSharp software (also called 
 ![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
 <br>
 
-The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could already adjust your mcHF's frequency better than 1ppm by simply transmitting a carrier and receiving this signal with the Airspy.
+The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could already adjust your mcHF's frequency better than 1ppm by simply transmitting a carrier and receiving it with the Airspy.
 
 But even the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving a DVOR/DME station at 115,2MHz (DLE) known for a very accurate frequency. The Airspy was calibrated before with this VOR (deviation: 0,16ppm!).
 On the upper right screenshot the uncalibrated mcHF transmits (FM-N) on 29,7MHz. You can see, that the Airspy receives this FM spectrum on a lower frequency. On the lower left screenshot the Airspy was tuned to the mcHF's signal at 29.699.813 Hz. This means: the mcHF transmits 187 Hz (6,3ppm) too low.
 
-On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz.
+On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz. So it is possible to calibrate the mcHF's frequency without an expensive measuring equipment.
 
 HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U10.
 
