@@ -517,7 +517,7 @@ The following picture shows 4 screenshots of the SDRSharp software (also called 
 ![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
 <br>
 
-The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, the mcHF has a TCXO with (about) 10ppm. So you could adjust your mcHF by simply transmitting a carrier and receiving this signal with the Airspy.
+The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could adjust your mcHF by simply transmitting a carrier and receiving this signal with the Airspy.
 But also the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving 
 
 ##### HF Spectrum #####
