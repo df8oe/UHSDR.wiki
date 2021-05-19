@@ -500,11 +500,12 @@ The multimeter in the picture shows a voltage of 21,6V DC. If you look at the se
 With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of it's SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
 
 ##### Frequency #####
+The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
+
+TBW
 
 ![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
 <br>
-
-TBW
 
 ##### HF Spectrum #####
 
