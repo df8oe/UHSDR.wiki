@@ -499,6 +499,8 @@ The multimeter in the picture shows a voltage of 21,6V DC. If you look at the se
 
 With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of it's SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
 
+HINT: The HF power is dependent on the temperature (mostly of the PA) and on the power supply voltage. So it is necessary to adjust the RF power at operating temperature and with the power supply voltage you will normally use.
+
 ##### Frequency #####
 The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
 
