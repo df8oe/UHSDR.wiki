@@ -519,7 +519,8 @@ The following picture shows 4 screenshots of the SDRSharp software (also called 
 
 The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could adjust your mcHF by simply transmitting a carrier and receiving this signal with the Airspy.
 
-But also the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving a VOR station on 115,2MHz known for a very accurate frequency. The Airspy was calibrated before with this VOR. 
+But even the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving a DVOR/DME station on 115,2MHz (DLE) near me known for a very accurate frequency. The Airspy was calibrated before with this VOR.
+
 
 ##### HF Spectrum #####
 
