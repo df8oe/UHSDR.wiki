@@ -509,16 +509,17 @@ There are two options:
 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
 2. You can use a modified [TX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-calibration-approach--from-firmware-158) with additional hardware.
 
-I will describe a possibility to use the 2nd option. You will need a SDR receiver capable of receiving also the SW band. There are cheap so called "[RTL-SDR](https://www.rtl-sdr.com/about-rtl-sdr/)" receivers with [R820T](https://www.rtl-sdr.com/tag/r820t/) tuner like the [Nooelec NESDR SMArt v4](https://www.nooelec.com/store/sdr/sdr-receivers/smart/nesdr-smart-sdr.html) on the market. They are able to receive from 25 MHz upwards, so adjusting in the 10m band would be possible.
+I will describe a possibility to use the 2nd option. You will need an **SDR receiver** capable of receiving also on SW. There are cheap so called "[RTL-SDR](https://www.rtl-sdr.com/about-rtl-sdr/)" receivers with [R820T](https://www.rtl-sdr.com/tag/r820t/) tuner like the [Nooelec NESDR SMArt v4](https://www.nooelec.com/store/sdr/sdr-receivers/smart/nesdr-smart-sdr.html) on the market. They are able to receive from 25 MHz upwards, so adjusting in the 10m band would be possible.
 
-With another very good SDR receiver, the [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/), you can receive the whole SW band, so we choose it for this example.
+With another very good SDR receiver, the [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/), you can receive the whole SW, so we choose it for this example.
 The following picture shows 4 screenshots of the SDRSharp software (also called "SDR#", download [here](https://airspy.com/?ddownload=3130)) running with the Airspy (HF+ Discovery).
 
 ![mcHF_Frequenz_wa](https://user-images.githubusercontent.com/63248534/118786415-14490d80-b892-11eb-80c4-c097a6b41900.PNG)
 <br>
 
 The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could adjust your mcHF by simply transmitting a carrier and receiving this signal with the Airspy.
-But also the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving 
+
+But also the Airspy can be calibrated. The upper left screenshot shows the Airspy receiving a VOR station on 115,2MHz known for a very accurate frequency. The Airspy was calibrated before with this VOR. 
 
 ##### HF Spectrum #####
 
