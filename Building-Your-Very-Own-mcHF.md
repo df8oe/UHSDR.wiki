@@ -522,7 +522,8 @@ The following picture shows 4 screenshots of the SDRSharp software (also called 
 
 The Airspy (like the NESDR SMArt) receiver has a precise built in 0,5ppm clock, this is 20 times better than the TCXO of the mcHF with (about) 10ppm. So you could already adjust your mcHF's frequency better than 1ppm by simply transmitting a carrier and calibrating the frequency with the help of the Airspy.
 
-But the Airspy can be calibrated too. The upper left screenshot shows the Airspy receiving a DVOR/DME station at 115,2MHz (DLE) known for a very accurate frequency. The Airspy was calibrated before with this VOR (deviation was only 0,16ppm!). Of course you can use other reference radio stations or e.g. GSM carriers to [calibrate your RTL-SDR or Airspy](https://youtu.be/pFVS3-NthKM) receiver.
+But the Airspy can be calibrated too. The upper left screenshot shows the Airspy receiving a DVOR/DME station at 115,2MHz (DLE) known for a very accurate frequency. The Airspy was calibrated before with this VOR (deviation was only 0,16ppm!). Of course you can use other reference radio stations or e.g. [GSM base stations](https://cognito.me.uk/computing/2015/06/06/kalibrate-rtl-windows-build-32-bit.html)
+to calibrate your RTL-SDR or Airspy receiver.
 
 On the upper right screenshot the uncalibrated mcHF transmits (FM-N) on 29,7MHz. You can see, that the Airspy receives this FM spectrum on a lower frequency. On the lower left screenshot the Airspy was tuned to the mcHF's signal at 29.699.813 Hz. This means: the mcHF transmits 187 Hz (6,3ppm) too low.
 
