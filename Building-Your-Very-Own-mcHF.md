@@ -506,7 +506,7 @@ HINT: The HF power is dependent on the temperature (mostly of the PA) and on the
 
 ##### Frequency #####
 The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
-So what to do if you don't have such a precise frequency measuring and signal generating device?
+So what to do if you don't have such a precise measuring equipment?
 
 There are two options:
 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
@@ -526,7 +526,7 @@ But the Airspy can be calibrated too. The upper left screenshot shows the Airspy
 
 On the upper right screenshot the uncalibrated mcHF transmits (FM-N) on 29,7MHz. You can see, that the Airspy receives this FM spectrum on a lower frequency. On the lower left screenshot the Airspy was tuned to the mcHF's signal at 29.699.813 Hz. This means: the mcHF transmits 187 Hz (6,3ppm) too low.
 
-On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz. So it is possible to calibrate the mcHF's frequency without an expensive measuring equipment,- and to have an SDR receiver in the shack is useful anyway.
+On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz. So it is possible to calibrate the mcHF's frequency without an expensive measuring equipment,- and: to have an SDR receiver in the shack is useful anyway!
 
 HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U10.
 
