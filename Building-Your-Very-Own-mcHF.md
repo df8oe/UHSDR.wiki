@@ -538,4 +538,8 @@ If you own an [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/) (w
 ![HF-Spectrum_w](https://user-images.githubusercontent.com/63248534/119268684-5bb5fd80-bbf4-11eb-8dbd-c895415c13a6.PNG)
 <br>
 
+On the left screenshot the mcHF transmits (FM-N) at 29,7 MHz. The FM spectrum is shown with the SDRSharp (SDR#) program running with the Airspy. The bandwidth is reduced as far as possible. So the FM spectrum can be evaluated quite well.
+
+The right screenshot shows ...
+
 TBW
