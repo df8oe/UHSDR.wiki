@@ -538,7 +538,7 @@ If you own an [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/) (w
 ![HF-Spectrum_w](https://user-images.githubusercontent.com/63248534/119268684-5bb5fd80-bbf4-11eb-8dbd-c895415c13a6.PNG)
 <br>
 
-The mcHF transmits (FM-N) at 29,7 MHz. On the left screenshot the spectrum is shown with the SDRSharp (SDR#) program running with the Airspy. The bandwidth is reduced as far as possible. So the FM spectrum can be evaluated quite well.
+The mcHF transmits (FM-N) at 29,7 MHz (as an example). On the left screenshot the spectrum is shown with the SDRSharp (SDR#) program running with the Airspy. The bandwidth is reduced as far as possible. So the FM spectrum can be evaluated quite well.
 
 The second setting is realized with the [N1MM-Logger+](https://n1mmwp.hamdocs.com/) program, a known contest logger, and the Airspy. The right screenshot shows  the "[Spectrum Display Window](https://n1mmwp.hamdocs.com/manual-windows/spectrum-display-window/)" of this program. The mcHF's FM spectrum can be observed in this window.
 
