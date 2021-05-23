@@ -532,6 +532,7 @@ On the last (lower right) screenshot you see the transmission of the _calibrated
 HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U10.
 
 ##### HF Spectrum #####
+For the [TX IQ adjustments](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-iq-adjustments-valid-from-152) you will need a second SSB receiver for the 80m and 10m bands or a spectrum analyzer for this frequency range.
 
 ![HF-Spectrum_w](https://user-images.githubusercontent.com/63248534/119268684-5bb5fd80-bbf4-11eb-8dbd-c895415c13a6.PNG)
 <br>
