@@ -505,7 +505,7 @@ With this simple method you are able to [adjust the mcHF's RF power](https://git
 HINT: The HF power is dependent on the temperature (mostly of the PA) and on the power supply voltage. So it is necessary to adjust the HF power at operating temperature and with the power supply voltage you will normally use.
 
 ##### Frequency #####
-The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF is of course possible with a precise frequency counter or a reference frequency signal source.
+The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF is of course possible with a precise frequency counter or a reference frequency signal generator.
 What to do if you don't have such a precise measuring equipment?
 
 There are two options:
