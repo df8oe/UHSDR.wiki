@@ -533,4 +533,7 @@ HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). S
 
 ##### HF Spectrum #####
 
+![HF-Spectrum_w](https://user-images.githubusercontent.com/63248534/119268684-5bb5fd80-bbf4-11eb-8dbd-c895415c13a6.PNG)
+<br>
+
 TBW
