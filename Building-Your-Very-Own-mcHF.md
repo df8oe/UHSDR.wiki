@@ -533,7 +533,7 @@ HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). S
 
 ##### HF Spectrum #####
 For the [TX IQ adjustments](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-iq-adjustments-valid-from-152) you will need a second SSB receiver for the 80m and 10m bands or a spectrum analyzer for this frequency range.
-If you own an [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/) (we used this SDR receiver in the [Frequency](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#frequency) section above!), then you already have _both_: a "second SSB receiver" and also a simple "spectrum analyzer". The following picture shows two possible settings.
+If you own an [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/) (we used this SDR receiver in the [Frequency](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#frequency) section above!), then you already have _both_: a "second SSB receiver" and also a simple "spectrum analyzer". The following picture shows two possible settings to graph the spectrum.
 
 ![HF-Spectrum_w](https://user-images.githubusercontent.com/63248534/119268684-5bb5fd80-bbf4-11eb-8dbd-c895415c13a6.PNG)
 <br>
@@ -541,5 +541,3 @@ If you own an [Airspy HF+ Discovery](https://airspy.com/airspy-hf-discovery/) (w
 The mcHF transmits (FM-N) at 29,7 MHz (as an example). On the left screenshot the spectrum is shown with the SDRSharp (SDR#) program running with the Airspy. The bandwidth is reduced as far as possible. So the FM spectrum can be evaluated quite well.
 
 The second setting is realized with the [N1MM-Logger+](https://n1mmwp.hamdocs.com/) program, a known contest logger, and the Airspy. The right screenshot shows  the "[Spectrum Display Window](https://n1mmwp.hamdocs.com/manual-windows/spectrum-display-window/)" of this program. The mcHF's FM spectrum can be observed in this window.
-
-Both methods cannot replace a spectrum analyzer, but the TX IQ adjustments should be possible. 
