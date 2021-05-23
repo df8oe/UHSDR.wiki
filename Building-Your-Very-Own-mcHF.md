@@ -502,11 +502,11 @@ The multimeter in the picture shows a voltage of 21,6V DC. If you look at the se
 
 With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of it's SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
 
-HINT: The HF power is dependent on the temperature (mostly of the PA) and on the power supply voltage. So it is necessary to adjust the RF power at operating temperature and with the power supply voltage you will normally use.
+HINT: The HF power is dependent on the temperature (mostly of the PA) and on the power supply voltage. So it is necessary to adjust the HF power at operating temperature and with the power supply voltage you will normally use.
 
 ##### Frequency #####
-The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF without a precise frequency counter or a reference frequency source is not possible.
-So what to do if you don't have such a precise measuring equipment?
+The [frequency calibration](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#frequency-calibration) of your mcHF is of course possible with a precise frequency counter or a reference frequency signal source.
+What to do if you don't have such a precise measuring equipment?
 
 There are two options:
 1. You can use the [RX calibration approach](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#rx-calibration-approach-from-firmware-158). No additional hardware is needed for this option.
