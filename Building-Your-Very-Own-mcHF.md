@@ -546,4 +546,4 @@ The second setting is realized with the [N1MM-Logger+](https://n1mmwp.hamdocs.co
 
 <br>
 
-**You have built, tested and calibrated you very own mcHF now. [Mount it in it's enclosure](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-radio-in-its-enclosure) and you are ready for QRP operation!**
+**You have built, tested and calibrated your very own mcHF now. [Mount it in it's enclosure](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-radio-in-its-enclosure) and you are ready for QRP operation!**
