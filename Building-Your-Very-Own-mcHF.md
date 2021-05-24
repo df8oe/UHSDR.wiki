@@ -531,7 +531,7 @@ On the upper right screenshot the _uncalibrated_ mcHF ("Freq. Calibrate" setting
 
 On the last (lower right) screenshot you see the transmission of the _calibrated_ mcHF ("Freq. Calibrate" setting: -6,3ppm) at 29.700.000 Hz. So it is possible to calibrate the mcHF's frequency without an expensive measuring equipment,- and: to have an SDR receiver in the shack is useful anyway!
 
-HINT: The HF frequency is dependent on the temperature, mainly of the LO (U8). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U10.
+HINT: The frequency is dependent on the temperature, mainly of the LO (U8). So it is necessary to adjust the frequency at operating temperature and with installed [temperature sensor](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#temperature-sensor) U10.
 
 ##### HF Spectrum #####
 For the [TX IQ adjustments](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-iq-adjustments-valid-from-152) you will need a second SSB receiver for the 80m and 10m bands or a spectrum analyzer for this frequency range.
