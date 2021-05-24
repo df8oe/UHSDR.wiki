@@ -420,7 +420,7 @@ The 2x2-pin header **P8** stays unpopulated.
 There is not much to do on this side.
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m.
 
-**T4** (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the TX mixer section, which is easy to solder.
+**T4** (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the TX mixer section. Paolo (IZ6MAF) suggested a [modification](https://www.amateurfunk-sulingen.de/forum/attachments/Carrier_suppression_improvements.pdf) of the TX mixer including T4 in order to reach a better carrier suppression.
 
 HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the video and also see the above picture for soldering the neon lamp to the right position. The lamp's wires cannot be soldered "through hole", because the BNC plug P2 obstructs these holes on the RF board back side.
 
