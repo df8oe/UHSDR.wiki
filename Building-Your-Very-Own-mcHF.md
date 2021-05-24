@@ -420,6 +420,8 @@ The 2x2-pin header **P8** stays unpopulated.
 There is not much to do on this side.
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m.
 
+**T4** (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the TX mixer section, which is easy to solder.
+
 HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the video and also see the above picture for soldering the neon lamp to the right position. The lamp's wires cannot be soldered "through hole", because the BNC plug P2 obstructs these holes on the RF board back side.
 
 After you soldered **P7**, it is the right time to solder the speaker cable to the two pins of P7 (RF board back side!) and to mount the **loudspeaker** in the enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this, beginning at 1h 14:32m.
