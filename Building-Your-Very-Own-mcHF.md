@@ -96,7 +96,7 @@ There are four changes to be made (from left to right):
 - For the capacitors **C32** and **C32a** (UI Board) the existing hole must be expanded about 2 mm to the top.
 
 That's all.   
-If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m.
+If you like videos, the mentioned [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) also shows the working on that metal plate, beginning at 1h 34m, 1h 45m and 2h 03m. The last part of the video at 2h 03m also contains the mounting of the two 6 mm distance holders (delivered with the mcHF enclosure) and of an optional rubber seal (height 4 mm) on the front side of the metal plate, attached with a thin double-sided adhesive tape.
 
 ### Building the UI Board ###
 Let's start with the back side.
