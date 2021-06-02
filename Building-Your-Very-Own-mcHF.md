@@ -424,7 +424,7 @@ HINT: There is no silkscreen print for DS1 on this side of the PCB. So watch the
 
 **T4** (CX2074NL) is a "ready to use" SMD balun (or transformer) 1:4 in the TX mixer section. Paolo (IZ6MAF) suggested a [modification](https://www.amateurfunk-sulingen.de/forum/attachments/Carrier_suppression_improvements.pdf) of the TX mixer including T4 in order to reach a better carrier suppression.
 
-After you soldered **P7**, it is the right time to solder the speaker cable (delivered with the mcHF's enclosure) to the two pins of P7 (RF board back side!!) and to the **loudspeaker** and mount the speaker in the enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this, beginning at 1h 14:32m.
+After you soldered **P7**, it is the right time to solder the speaker cable (delivered with the mcHF enclosure) to the two pins of P7 (RF board _back_ side!!) and to the **loudspeaker** and mount the speaker in the enclosure. The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows this, beginning at 1h 14:32m.
 
 <br>
 
