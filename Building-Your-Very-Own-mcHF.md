@@ -327,6 +327,8 @@ HINT 1: The number of turns of a toroid are all turns to be counted at the INSID
 
 HINT 2: Use the number of turns of the above list, NOT the number of turns mentioned in the video!
 
+Many tests and suggestions to improve the LPFs (and also the BPFs) have been made over the years. You'll find a lot of them in the [groups.io file section](https://groups.io/g/mcHF/files), e.g. in the IZ6MAF directory but also in other directories.
+
 If you have the equipment and want to measure the LPFs' function after winding the toroids, then DON'T solder the toroids definitely to the RF board and follow the next section _Measuring the LPFs_! Else you can solder the toroids as shown in the video and may [skip the next section](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#swrpwr-meter).
 
 ###### Measuring the LPFs ######
