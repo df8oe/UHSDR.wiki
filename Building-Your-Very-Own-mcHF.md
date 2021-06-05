@@ -84,7 +84,7 @@ Here my recommendation:
 
 ### Preparing the Metal Shield ###
 If you are still waiting for necessary parts, you could start working on the **metal shield plate**, delivered with the mcHF enclosure. It has to be adapted to the version 0.6.3 boards, and will be mounted between them later.
-The following picture shows the "ready to use" metal shield.
+The following picture shows the front side of the "ready to use" metal shield.
 
 ![Abschirmblech_Front_6b](https://user-images.githubusercontent.com/63248534/110763734-7d892080-8252-11eb-8ff4-340e38cb810f.jpg)
 <br>
