@@ -57,7 +57,7 @@ You'll also need a power adapter DC 12 V, up to 4 A. It should be a "low noise" 
 --> Power adapter 12 V DC, 4 A, low noise
 
 If this power adapter has another DC power jack than needed for the mcHF:
---> DC male coaxial power jack, angled, 5,5 mm x 2,1 mm (for soldering)
+--> DC male coaxial power jack, angled, 5,5 mm x 2,1 mm, mating length >= 12 mm (for soldering)
 
 3. External parts for testing and tuning of the mcHF:
 
