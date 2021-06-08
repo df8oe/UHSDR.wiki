@@ -433,9 +433,13 @@ After you soldered **P7**, it is the right time to solder the speaker cable (del
 **If you have come here, the soldering of all parts of the mcHF kit has been done. Congratulation! It's time now for the first [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
 
 ### Mounting the Radio in it's Enclosure ###
+HINT: If you just finished building your new mcHF, the _first_ testing and adjusting is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
+
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
 
-HINT: If you just finished building your new mcHF, the _first_ testing and adjusting is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
+HINT 1: The three smaller knobs for the incremental encoders E1, E2, E3 are possibly to high (16 mm) to fit on the axis. I had to shorten mine by 3 mm.
+
+HINT 2: Before mounting the RF board be sure to apply thermal compound (e.g. ARCTIC MX-4) to the back side of U3, U4, Q5, Q6!
 
 ### Preparing a Mike/PTT/Speaker ###
 A handheld mike, PTT, speaker isn't a component of the mcHF kit. If you have a good mike/PTT, then you can build an adapter to connect it with the mcHF. If you want to buy a low-cost mike/PTT only for the mcHF, a choice would be the [BAOFENG Emote](https://www.aliexpress.com/i/32833698391.html) built for the BAOFENG UV-5R transceivers. It is a mass product and quite cheap. The quality isn't great, but can be improved.
