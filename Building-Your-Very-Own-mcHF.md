@@ -437,7 +437,7 @@ If you just finished building your new mcHF, the _first_ [testing and adjusting]
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
 
-HINT 1: The three smaller knobs for the incremental encoders E1, E2, E3 are possibly to high (16 mm) to fit on the axis. I had to shorten mine by 3 mm.
+HINT 1: The three smaller knobs for the incremental encoders E1, E2, E3 are possibly too high (16 mm) to fit the encoder axis. I had to shorten mine by 3 mm.
 
 HINT 2: Before mounting the RF board be sure to apply thermal compound (e.g. ARCTIC MX-4) to the back side of U3, U4, Q5, Q6!
 
@@ -446,7 +446,7 @@ A handheld mike, PTT, speaker isn't a component of the mcHF kit. If you have a g
 
 HINT: For the BAOFENG Emote with it's electret microphone the resistor R8 has to be populated on the [UI board back side](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#ui-board---back-side).
 
-The following picture shows the connections:
+The following picture shows the connections.
 
 ![mcHF_Mikrofon_PTT_w](https://user-images.githubusercontent.com/63248534/117266960-10f76000-ae56-11eb-98b9-3389200468fb.jpg)
 <br>
