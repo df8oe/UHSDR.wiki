@@ -433,7 +433,7 @@ After you soldered **P7**, it is the right time to solder the speaker cable (del
 **If you have come here, the soldering of all parts of the mcHF kit has been done. Congratulation! It's time now for the first [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
 
 ### Mounting the Radio in it's Enclosure ###
-HINT: If you just finished building your new mcHF, the _first_ testing and adjusting is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
+If you just finished building your new mcHF, the _first_ [testing and adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting) is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
 
