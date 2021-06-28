@@ -79,7 +79,7 @@ Here my recommendation:
 - Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary mod(ification)s, mostly relevant for the older mcHF versions.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
 - Many problems related to the mcHF assembly are discussed in the [mcHF Groups.io](https://groups.io/g/mcHF/). You will find answers to nearly every question.
-- The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has it's own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
+- The German [DARC Ortsverband-Sulingen I40 Forum](https://www.amateurfunk-sulingen.de/forum/index.php?board=15) contains many useful informations. This "Ortsverband" also has its own [mcHF Project Group](https://www.amateurfunk-sulingen.de/mchf-projekt/).
 - ... of course this [Wiki](https://github.com/df8oe/UHSDR/wiki) ...!
 
 ### Preparing the Metal Shield ###
@@ -130,7 +130,7 @@ If you have populated the above parts, you'll still see some empty soldering foo
 
 The jumper **P6** is also shown unpopulated on the above picture, but you will need it (once) for installing the UHSDR bootloader with the "P6-Jumper Method" described [here](Bootloader-Installation). It is possible to solder an angled 2-pin male header socket strip 2,54 mm for P6 and to short-circuit the 2 pins temporarily for the bootloader installation. EA8ARX recommended [here](https://ea8arx.blogspot.com/2018/06/modification-in-mchf-v06-to-make.html) to make P6 accessible without separating the UI and RF boards by leading it to the lower edge of the UI board. This recommendation is called "UI-04-N-020" in the [Recommended Modifications](https://github.com/df8oe/UHSDR/wiki/Recommended-Modifications) section in this Wiki. You have the choice ...
 
-HINT: The height between the UI board back side and the metal shield plate is 6 mm. A "normal" angled 2-pin male header is possibly too high. Solution: The pins of a _straight_ 2-pin male header are bent to 90° directly above it's black plastik strip. This self-made angled header nevertheless has a height of about 4 mm. **So it is a good idea to isolate both pins e.g. with heat shrink tubing after use and before mounting the radio.**
+HINT: The height between the UI board back side and the metal shield plate is 6 mm. A "normal" angled 2-pin male header is possibly too high. Solution: The pins of a _straight_ 2-pin male header are bent to 90° directly above its black plastic strip. This self-made angled header nevertheless has a height of about 4 mm. **So it is a good idea to isolate both pins e.g. with heat shrink tubing after use and before mounting the radio.**
 
 #### UI Board - Front Side ####
 The finished UI board front side (still without LCD) should look like this picture.
@@ -378,7 +378,7 @@ By some users a possible design error of the SWR/PWR Meter, keyword [_Stockton P
 
 <br>
 
-Now we can solder the relais **K1** (G6KU-2FY_3DC) to it's position.
+Now we can solder the relais **K1** (G6KU-2FY_3DC) to its position.
 
 ##### Part 3 #####
 The finished RF board back side (completed Parts 1, 2 and 3) should look like this picture.
@@ -440,7 +440,7 @@ After you soldered **P7**, it is the right time to solder the speaker cable (del
 
 **If you have come here, the soldering of all parts of the mcHF kit has been done. Congratulation! It's time now for the first [Testing and Adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting).**
 
-### Mounting the Radio in it's Enclosure ###
+### Mounting the Radio in Its Enclosure ###
 If you just finished building your new mcHF, the _first_ [testing and adjusting](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#testing-and-adjusting) is done best without having the PCBs mounted in the enclosure! **Be sure to use a good external heatsink for U3, U4, Q5, Q6 as long as they aren't fixated in the mcHF's enclosure!**
 
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the complete mounting of the radio, beginning at 1h 32:36m, including the works on the metal shield plate and the LCD, as described above.
@@ -452,7 +452,7 @@ HINT 2: Before mounting the RF board be sure to apply thermal compound (e.g. ARC
 ### Preparing a Mike/PTT/Speaker ###
 A handheld mike, PTT, speaker isn't a component of the mcHF kit. If you have a good mike/PTT, then you can build an adapter to connect it with the mcHF. If you want to buy a low-cost mike/PTT only for the mcHF, a choice would be the [BAOFENG Emote](https://www.aliexpress.com/i/32833698391.html) built for the BAOFENG UV-5R transceivers. It is a mass product and quite cheap. The quality isn't great, but can be improved.
 
-HINT: For the BAOFENG Emote with it's electret microphone the resistor R8 has to be populated on the [UI board back side](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#ui-board---back-side).
+HINT: For the BAOFENG Emote with its electret microphone the resistor R8 has to be populated on the [UI board back side](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#ui-board---back-side).
 
 The following picture shows the connections.
 
@@ -516,7 +516,7 @@ A silicon diode 1N4148 and a capacitor 100nF in series are connected parallel to
 
 The multimeter in the picture shows a voltage of 21,6V DC. If you look at the second row of the small embedded table, you'll find this value in the 1st column. You have to add the forward voltage (Vf) of the diode (0,7V) to this value and get about 22,3V (second column). _This is the rectified peak voltage of the generated HF (@ 50 Ohm)._ From this peak voltage the RMS voltage 15,8V (3rd column) and the HF power can be [calculated](https://www.random-science-tools.com/electronics/dBm-Watts-volts.htm). In this example, a HF power of 5W (last column) is generated.
 
-With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of it's SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
+With this simple method you are able to [adjust the mcHF's RF power](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#tx-rf-power-adjustment) and to [calibrate the power coupling of its SWR/Power Meter](https://github.com/df8oe/UHSDR/wiki/Adjustment-and-Configuration-Manual#calibrate-power-coupling).
 
 HINT: The HF power is dependent on the temperature (mostly of the PA) and on the power supply voltage. So it is necessary to adjust the HF power at operating temperature and with the power supply voltage you will normally use.
 
@@ -560,4 +560,4 @@ The second setting is realized with the [N1MM-Logger+](https://n1mmwp.hamdocs.co
 
 <br>
 
-**You have built, tested and calibrated your very own mcHF now. [Mount it in it's enclosure](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-radio-in-its-enclosure) and you are ready for QRP operation!**
+**You have built, tested and calibrated your very own mcHF now. [Mount it in its enclosure](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#mounting-the-radio-in-its-enclosure) and you are ready for QRP operation!**
