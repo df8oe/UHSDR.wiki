@@ -27,7 +27,7 @@ These are all files you need to download. Download all of them ahead of time.
 |Tool|Link|
 |----|----|
 |Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.32.0.windows.2/Git-2.32.0.2-64-bit.exe
-|Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-06/R/eclipse-committers-2021-06-R-win32-x86_64.zip
+|Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-06/R/eclipse-embedcpp-2021-06-R-win32-x86_64.zip
 |Node.js|https://nodejs.org/dist/v16.5.0/node-v16.5.0-win-x64.zip
 
 ## Installation
