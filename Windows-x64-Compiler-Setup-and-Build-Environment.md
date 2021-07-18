@@ -61,7 +61,7 @@ and go to XPM Install but you have been warned. This is not supported by this gu
 * If any of this does not work, do not proceed, seek help.
 
 #### XPM Install
-* type `./npm install xpm` 
+* type ` ./npm install --global xpm@latest` 
 * This should download and install `xpm`
 * You now should see xpm and xpm.cmd inside this folder
 * Keep the Bash window open.
