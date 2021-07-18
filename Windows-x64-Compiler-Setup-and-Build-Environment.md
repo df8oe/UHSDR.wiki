@@ -22,20 +22,19 @@ These are all files you need to download. Download all of them ahead of time.
 * Download latest "Eclipse IDE for Embedded C/C++ Developers"  (https://www.eclipse.org/downloads/packages ) into `downloads`. Use the `Windows x86_64` package. 
 * Download Node.js release ZIP from https://nodejs.org/en/ Select latest LTS Release. Use the 64 bit zip
 
-#### Links at the time of writing
+#### Links at the time of writing (2021-07-18)
 
 |Tool|Link|
 |----|----|
-|Java|https://www.java.com/| 
-|Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/Git-2.20.1-64-bit.exe
+|Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.32.0.windows.2/Git-2.32.0.2-64-bit.exe
 |Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-06/R/eclipse-committers-2021-06-R-win32-x86_64.zip
-
 |Node.js|https://nodejs.org/dist/v16.5.0/node-v16.5.0-win-x64.zip
 
 ## Installation
 
-### Java Install
-If you don't have Java installed, install it using the downloaded installer from Oracle. This needs administrator rights!
+### Java Install (no longer required)
+
+Newer Eclipse releases now include their own Java, hence you will not need to install Java anymore in order to use Eclipse. In fact, an installed Java may even cause Eclipse to fail on startup if Java is too old.
 
 ### Version Control: Git For Windows
 This needs administrator rights.
