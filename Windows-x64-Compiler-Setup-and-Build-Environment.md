@@ -6,7 +6,7 @@ Beginners should use the first guide.
 This guide describes how to setup the enviroment and get the first build of the UHSDR firmware in next to no time.
 It assume you follow the guide exactly. It also assumes that you don't have Git for Windows (or some of the other stuff) already installed with non-default settings. In this case, the guide my or may not work.  
 
-The base for this was the following document: https://github.com/gnu-mcu-eclipse/index 
+The base for this was the following document: https://eclipse-embed-cdt.github.io/plugins/install/ 
 
 ## Preparation
 * Create a dedicated folder for downloading and install everything. I use `C:\Users\micky\uhsdr-dev` in this guide.
@@ -19,7 +19,7 @@ These are all files you need to download. Download all of them ahead of time.
 
 * If you don't have Java installed on your machine, download "Java for Windows" from (https://www.java.com/)
 * Download "64-bit Git for Windows Setup"  (https://git-scm.com/download/win) into `downloads`
-* Download latest "64-bit GNU MCU Eclipse"  (https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases) into `downloads`. Use the `20XXXXX-XXXX-gnumcueclipse-4.X.X-XXXX-XX-X-win32.win32.x86_64.zip`
+* Download latest "Eclipse IDE for Embedded C/C++ Developers"  (https://www.eclipse.org/downloads/packages ) into `downloads`. Use the `Windows x86_64` package. 
 * Download Node.js release ZIP from https://nodejs.org/en/ Select latest LTS Release. Use the 64 bit zip
 
 #### Links at the time of writing
@@ -28,8 +28,9 @@ These are all files you need to download. Download all of them ahead of time.
 |----|----|
 |Java|https://www.java.com/| 
 |Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/Git-2.20.1-64-bit.exe
-|GNU MCU Eclipse|https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases
-|Node.js|https://nodejs.org/dist/v10.15.0/node-v10.15.0-win-x64.zip
+|Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-06/R/eclipse-committers-2021-06-R-win32-x86_64.zip
+
+|Node.js|https://nodejs.org/dist/v16.5.0/node-v16.5.0-win-x64.zip
 
 ## Installation
 
@@ -67,7 +68,7 @@ and go to XPM Install but you have been warned. This is not supported by this gu
 * If any of this does not work, do not proceed, seek help.
 
 
-### GNU MCU packages Install
+### Eclipse Embedded CDT packages Install
 
 In the bash window from the previous step, run the following commands. Do it one by one. These download and install
 required packages just in the right spot!
@@ -75,15 +76,18 @@ required packages just in the right spot!
 * Use the Windows Bash terminal. It must be in `installs\node` (the prompt shows this)
 
 ```
-./xpm install --global @gnu-mcu-eclipse/arm-none-eabi-gcc
-./xpm install --global @gnu-mcu-eclipse/windows-build-tools
-./xpm install --global @gnu-mcu-eclipse/openocd
-./xpm install --global @gnu-mcu-eclipse/qemu
+./xpm install --global @xpack-dev-tools/windows-build-tools@latest --verbose
+./xpm install --global @xpack-dev-tools/arm-none-eabi-gcc@latest --verbose
+./xpm install --global @xpack-dev-tools/qemu-arm@latest --verbose
+./xpm install --global @xpack-dev-tools/openocd@latest --verbose
+./xpm install --global @xpack-dev-tools/cmake@latest --verbose
+./xpm install --global @xpack-dev-tools/ninja-build@latest --verbose
+./xpm install --global @xpack-dev-tools/meson-build@latest --verbose
 ```
 * If any of this does not work, do not proceed, seek help.
 
-### GNU MCU Eclipse Install 
-* Unzip the GNU MCU Eclipse ZIP
+### Eclipse Embedded CDT Install 
+* Unzip the Eclipse Embedded CDT ZIP
 * Move (or copy) the folder `eclipse` to `installs\eclipse` 
 * Start eclipse by running the program `eclipse.exe` or `eclipse` inside `installs\eclipse` 
 * Enter `C:\Users\micky\uhsdr-dev\workspace` when asked for a workspace location
@@ -98,9 +102,10 @@ Contributors should replace the path below with the path to their own forked clo
 See the Contributing.md for more info on this
 
 ### Import the Github repository
-* In Eclipse select "Import", "Git", and use "URI" `https://github.com/df8oe/UHSDR.git`
+* In Eclipse select "Import", "Git", and use "Clone URI" `https://github.com/df8oe/UHSDR.git`
 * In the dialogs do not specify a password or user, even if Eclipse fills these fields.
 * Import at least the branch `active-devel` but you may also import all branches if you like.
+* You will see two projects listed for import into workspace. Select "uhsdr/mchf-eclipse". The other project is not for the Eclipse Embedded CDT.
 * If any of this does not work, do not proceed, seek help.
 
 ### Run the build
@@ -121,7 +126,7 @@ That's all, folks!
 
 
 
-# Guide 2: GNU MCU Eclipse Install
+# Guide 2: GNU MCU Eclipse Install (VERY MUCH OUTDATED)
 
 Sunday, September 17, 2017
 
