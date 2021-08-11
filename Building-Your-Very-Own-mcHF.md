@@ -51,7 +51,7 @@ Later we will have to fasten the voltage regulators U3, U4 and the HF power MOSF
 
 Of course you will need a microphone with PTT and optional also an external speaker. Mike/PTT/Speaker: --> Loudspeaker Handheld Microphone (e.g. BAOFENG Emote)
 
-The audio jack on most microphones will not fit to the mcHF, so you'll have to build an adapter: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
+The audio jack on most microphones will not fit the mcHF, so you'll have to build an adapter: --> 2 pcs. 3,5 mm male audio jack, angled (for soldering)
 
 You'll also need a power adapter DC 12 V, up to 4 A. It should be a "low noise" type:
 --> Power adapter 12 V DC, 4 A, low noise
