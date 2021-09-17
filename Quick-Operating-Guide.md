@@ -4,7 +4,7 @@ This document is useful if you are looking for a very simple guide how to operat
 
 ![mchf quick operating guide](https://github.com/df8oe/mchf-github/raw/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual.png)
 
-The Chinese translate at [here](https://github.com/cql1983/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual-zh.png)
+A Chinese translation can be found [here](https://github.com/cql1983/UHSDR/blob/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual-zh.png)
 
 Also available as [PDF](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual.pdf) and [SVG](https://github.com/df8oe/mchf-github/blob/active-devel/mchf-eclipse/useful_manuals/mcHF-quick-manual.svg). The SVG is the source document and is maintained using [Inkscape](https://inkscape.org).
 
