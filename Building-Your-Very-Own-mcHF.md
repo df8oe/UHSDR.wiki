@@ -429,7 +429,7 @@ These are the soldered parts:
 - A 2-pin male header socket strip 2,54 mm P7. This plug is used as the speaker connection to the UI board.
 - A 30-pin male header socket strip 2,54 mm P1. This plug is used as the main connection between the RF and UI boards.
 
-The 2x2-pin header **P8** stays unpopulated.
+The 2x2-pin header **P8** stays unpopulated, if you don't want to [use it](https://github.com/df8oe/UHSDR/wiki/Building-Your-Very-Own-mcHF#p8).
 
 There is not much to do on this side.
 The [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ) shows the soldering of **DS1**, beginning at 0h 8:48m.
