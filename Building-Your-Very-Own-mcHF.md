@@ -124,7 +124,10 @@ But we have to talk about the two headers. If you read forum threads and this Wi
 
 So you have to decide what to do with P1 and P7 for YOUR mcHF.
 
-If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. Let's have a short look at **P8**: This 2x2-pin header in the middle of both boards seems to make no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
+If you have populated the above parts, you'll still see some empty soldering footprints on the back side of the UI board (R4d, R43b, R44, C32b, C95, C98a, RFC3, U5, U8, P8). These parts are not used and stay unpopulated. 
+
+##### P8 #####
+Let's have a short look at **P8**: This 2x2-pin header in the middle of both boards seems to make no sense, because it has no electrical connections. But,- you could use P8 for two purposes:
 1. As another stabilizing "distance holder" between both boards (like P1 and P7).
 2. For modifications: if you need up to 4 additional electrical connections between UI and RF board, you could lead them over P8.
 
