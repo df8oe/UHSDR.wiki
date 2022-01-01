@@ -70,7 +70,7 @@ Not affected programs (at least): N1MM / N1MM++. This work even under Windows 10
 
 ### SDR Programs for use with IQ Data
 You can configure the mcHF to stream IQ data  to the PC instead of processed audio (default) using the DIG IQ setting in menu 060 TX AUDIO Source. This will also automatically switch the stream from PC to mcHF to use I/Q Data. Technical parameters of the delivered/accepted IQ stream is 48khz sample rate, left channel I, right channel Q. Data is 16 bits. 
-You may want to play with configuration menu 400 which allows you to define the communicated mcHF frequency. This  is either center frequency (default setting), i.e. LO frequency.  Or it is the TUNE frequency, the frequency you see in the mcHF display, this typically 6 or 12 khz off center. Some software needs the lo to be sent via cat but most software use the tune (example all logging software, cluster spotting)
+You may want to play with configuration menu CAT-DIQ-FREQ-XLAT which allows you to define the communicated mcHF frequency. This  is either center frequency (default setting), i.e. LO frequency.  Or it is the TUNE frequency, the frequency you see in the mcHF display, this typically 6 or 12 khz off center. Some software needs the lo to be sent via cat but most software use the tune (example all logging software, cluster spotting)
 
   * SDR# (Linux/Windows): soundcard receive (Linux needs build with MONO)
   * HDSDR (Windows): soundcard receive and transmit, rig control via Omnirig
