@@ -130,7 +130,7 @@ We don't need to add any settings to our Eclipse, GNU MCU will find all tools by
 * If any of this does not work, do not proceed, seek help.
 
 ### Tips
-* You can speed up build time by selecting multiple parallel builds by setting `Project\Project Properties\C/C++ Build\Builder Settings\Builder type:` to `External builder` and then in `Behavior` set `Enable parallel build` to `Use optimal jobs` which usually refers to your physical processors available in Windows. This setting speeds up compiler by increasing number of running compilation instances at the same time.
+* You can speed up build time by selecting multiple parallel builds by setting `Project\Properties\C/C++ Build\Builder Settings\Builder type:` to `External builder` and then in `Behavior` set `Enable parallel build` to `Use optimal jobs` which usually refers to your physical processors available in Windows. This setting speeds up compiler by increasing number of running compilation instances at the same time.
 * Opening in Eclipse some large source files such as ui_driver.c may cause display of syntax highlighting not working poperly, try to increase the scalability limit from default 5000 lines to lets say 25000. You can find the setting in `Window\Preferences\C/C++\Editor\Scalability\Scalability mode detection`.
 
 
