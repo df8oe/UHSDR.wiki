@@ -22,13 +22,14 @@ These are all files you need to download. Download all of them ahead of time.
 * Download latest "Eclipse IDE for Embedded C/C++ Developers"  (https://www.eclipse.org/downloads/packages ) into `downloads`. Use the `Windows x86_64` package. 
 * Download Node.js release ZIP from https://nodejs.org/en/ Select latest LTS Release. Use the 64 bit zip
 
-#### Links at the time of writing (2021-07-18)
+#### Links at the time of writing (2022-11-11)
 
 |Tool|Link|
 |----|----|
-|Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.32.0.windows.2/Git-2.32.0.2-64-bit.exe
-|Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2021-06/R/eclipse-embedcpp-2021-06-R-win32-x86_64.zip
-|Node.js|https://nodejs.org/dist/v16.5.0/node-v16.5.0-win-x64.zip
+|Git for Windows|https://github.com/git-for-windows/git/releases/download/v2.38.1.windows.1/Git-2.38.1-64-bit.exe
+|Eclipse Embedded CDT|https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2022-09/R/eclipse-cpp-2022-09-R-win32-x86_64.zip
+|Node.js|https://nodejs.org/dist/v19.0.1/node-v19.0.1-win-x64.zip
+|Recommended toolchain|https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/gcc-arm-none-eabi-9-2019-q4-major-win32.zip
 
 ## Installation
 
@@ -93,6 +94,14 @@ required packages just in the right spot!
 * You should see a tool opening, with a welcome screen.
 * If any of this does not work, do not proceed, seek help.
 
+### Recommended toolchain setup
+* Goto "downloads" folder.
+* Unzip gcc-arm-none-eabi-xx.ZIP  
+* Copy the contents of the folder to `installs\GCC`
+* Set the path in Eclipse to point recommended toolchan folder `Window\Preferences\MCU\Global Arm Toolchain Paths\Toolchain folder` set to `installs\GCC\bin`
+
+The reason for using somewhat outdated toolchain is to make binaries smallest size possible, also latest version of compiler produces errors during build preventing creation of binaries.
+
 ## Running your first build
 We now run a test build using the "official" github repo directly. This is not really suitable for a contributor, 
 but is the best way to test  the setup.
@@ -119,6 +128,11 @@ We don't need to add any settings to our Eclipse, GNU MCU will find all tools by
 * The resulting firmware binary is inside "DebugMCHF". Click on this folder in Eclipse, open context menu (right click) and 
   click on the button behind the file name, this will open the Windows explorer on this folder.
 * If any of this does not work, do not proceed, seek help.
+
+### Tips
+* You can speed up build time by selecting multiple parallel builds by setting `Project\Project Properties\C/C++ Build\Builder Settings\Builder type:` to `External builder` and then in `Behavior` set `Enable parallel build` to `Use optimal jobs` which usually refers to your physical processors available in Windows. This setting speeds up compiler by increasing number of running compilation instances at the same time.
+* Opening in Eclipse some large source files such as ui_driver.c may cause display of syntax highlighting not working poperly, try to increase the scalability limit from default 5000 lines to lets say 25000. You can find the setting in `Window\Preferences\C/C++\Editor\Scalability\Scalability mode detection`.
+
 
 That's all, folks!
 
