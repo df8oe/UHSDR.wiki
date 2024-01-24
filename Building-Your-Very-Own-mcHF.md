@@ -75,7 +75,7 @@ If you are now waiting for some additional parts to arrive, you have plenty of t
 
 Here my recommendation:
 - [Chris' Homepage](http://www.m0nka.co.uk/): You'll find many useful infos from the creator of the mcHF.
-HINT: Chris' homepage sadly is down since 2023. Here you'll find [the last archived version](https://web.archive.org/web/20230404200259/http://www.m0nka.co.uk/).
+HINT: Chris' homepage sadly is down since 2023. Here is [the last archived version](https://web.archive.org/web/20230404200259/http://www.m0nka.co.uk/).
 - From his (archived) [Download Page](https://web.archive.org/web/20230331210245/http://www.m0nka.co.uk/?page_id=5269) you should download the "mcHF_rev_0.6.2" and "mcHF_rev_0.6.3" release files. From the 0.6.2 file you only need to copy the BOM (bill of materials) in the "bom" folder. The files are called "mchf_rf.xls" and "mchf_ui.xls". All other informations can be found in the 0.6.3 release file. Necessary documents in the "assembly" folder are "transformers_winding.pdf" and "LPF Torroid winding guide.pdf".
 - Another document we will need is the [mcHF_board_modifications_20150825.pdf](https://www.amateurfunk-sulingen.de/forum/attachments/mcHF_board_modifications_20150825.pdf), which contains coil winding tipps and recommended or necessary mod(ification)s, mostly relevant for the older mcHF versions.
 - Watch this very nice [mcHF Build Video](https://www.youtube.com/watch?v=lcS1HGN9yAQ)! It is 2h 26m, but worth every minute.
