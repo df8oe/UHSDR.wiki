@@ -10,7 +10,7 @@ After the winding of toroids it is necessary to remove the enamel from the wires
 
 ## Ordering the parts and compiling a bill of materials (BOM)
 
-The mcHF is composed of two main boards, the RF board and the UI board.  Both are available for sale from Chris (M0NKA) from his [webpage](http://m0nka.co.uk).  He also has complete kits for order so you can avoid having to source all the components yourself and save on shipping.  
+The mcHF is composed of two main boards, the RF board and the UI board.  Both are available for sale from Chris (M0NKA) from his webpage.  He also has complete kits for order so you can avoid having to source all the components yourself and save on shipping.  
 
 The original bill of materials (BOM) references parts from the electronics supplier [Farnell](http://www.farnell.com/), primarily supplying to the European part of the world.  Builders in the US can use Farnell part numbers with the electronics supplier [Newark](http://www.newark.com/).  Clint (KA7OEI) has also provided a BOM giving part numbers from [Mouser](http://www.mouser.com/), another major US electronics part supplier.
 
